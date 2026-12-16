@@ -1,0 +1,198 @@
+{
+  "workday": [
+    {
+      "name": "Roche",
+      "host": "roche.wd3.myworkdayjobs.com",
+      "tenant": "roche",
+      "site": "roche-ext",
+      "priority": true,
+      "run_on": "pc"
+    },
+    {
+      "name": "Danaher",
+      "host": "danaher.wd1.myworkdayjobs.com",
+      "tenant": "danaher",
+      "site": "DanaherJobs",
+      "priority": false
+    },
+    {
+      "name": "Abbott",
+      "host": "abbott.wd5.myworkdayjobs.com",
+      "tenant": "abbott",
+      "site": "abbottcareers",
+      "priority": false
+    },
+    {
+      "name": "Agilent",
+      "host": "agilent.wd5.myworkdayjobs.com",
+      "tenant": "agilent",
+      "site": "Agilent_Careers",
+      "priority": false
+    },
+    {
+      "name": "Thermo Fisher",
+      "host": "thermofisher.wd5.myworkdayjobs.com",
+      "tenant": "thermofisher",
+      "site": "ThermoFisherCareers",
+      "priority": false
+    },
+    {
+      "name": "Illumina",
+      "host": "illumina.wd1.myworkdayjobs.com",
+      "tenant": "illumina",
+      "site": "illumina-careers",
+      "priority": false
+    },
+    {
+      "name": "Qiagen",
+      "host": "qiagen.wd502.myworkdayjobs.com",
+      "tenant": "qiagen",
+      "site": "QIAGEN",
+      "priority": false
+    },
+    {
+      "name": "QuidelOrtho",
+      "host": "orthoclinical.wd1.myworkdayjobs.com",
+      "tenant": "orthoclinical",
+      "site": "Search",
+      "priority": false
+    }
+  ],
+  "oracle": [
+    {
+      "name": "Hologic",
+      "host": "ebwb.fa.us2.oraclecloud.com",
+      "site": "CX",
+      "priority": false
+    }
+  ],
+  "queries": [
+    "technical support",
+    "remote support",
+    "technical assistance",
+    "global customer support",
+    "GCS",
+    "customer support specialist",
+    "remote service engineer",
+    "support engineer",
+    "molecular support",
+    "technical specialist",
+    "hotline",
+    "customer service engineer",
+    "troubleshooting",
+    "instrument support",
+    "associate support specialist"
+  ],
+  "support_title": "technical (support|assistance)|remote (support|service)|customer (technical )?support|\\bGCS\\b|help ?desk|service desk|escalation|tier ?2|level 2|2nd level|product support|global (technical |customer |service )?support|customer care|technical services? (partner|specialist|engineer)|support (engineer|specialist|scientist)",
+  "bad_title": "sales|account manager|marketing|finance|legal|intern\\b|trainee|director|attorney|buyer|payroll|software engineer|data scientist|field service|field support|field application|application (specialist|consultant|scientist)|clinical (specialist|application)|\\bIT\\b|security|network|manager|architect|analyst|project|product (owner|manager)|writer|administrator",
+  "lab_hint": "molecular|PCR|NGS|sequenc|diagnos|hematolog|haemat|coagul|immuno|chemistry|analyzer|laborator|cobas|atellica|alinity|pathology|mass spec|SCIEX|Beckman|Cepheid",
+  "html": [
+    {
+      "name": "Bio-Rad",
+      "base": "https://careers.bio-rad.com",
+      "search": "/jobs/search?query={q}",
+      "link": "^/jobs/[a-z0-9-]+$",
+      "priority": false
+    },
+    {
+      "name": "Revvity",
+      "base": "https://jobs.revvity.com",
+      "search": "/search-jobs?k={q}",
+      "link": "^/job/",
+      "priority": false
+    },
+    {
+      "name": "BD",
+      "base": "https://jobs.bd.com",
+      "search": "/en/search-jobs?k={q}",
+      "link": "^/(en/)?job/",
+      "priority": false
+    }
+  ],
+  "profile": {
+    "base_pct": 15,
+    "years": 2,
+    "needs_sponsorship": true,
+    "languages": [
+      "english",
+      "spanish"
+    ],
+    "keywords": [
+      "2nd level",
+      "Atellica",
+      "BenchMark",
+      "C++",
+      "Global Customer Support",
+      "LIS",
+      "NGS",
+      "PCR",
+      "Python",
+      "Roche",
+      "VENTANA",
+      "automation",
+      "chemiluminescence",
+      "chemistry",
+      "chromatography",
+      "coagulation",
+      "cobas",
+      "connectivity",
+      "diagnostic",
+      "digital pathology",
+      "electrochemiluminescence",
+      "escalation",
+      "firewall",
+      "fluidics",
+      "hardware",
+      "hematology",
+      "immuno",
+      "immunoassay",
+      "immunofluorescence",
+      "laboratory automation",
+      "mass spec",
+      "middleware",
+      "molecular",
+      "network",
+      "photometry",
+      "pneumatic",
+      "pre-analytic",
+      "preanalytic",
+      "remote support",
+      "tier 2",
+      "tissue diagnostics",
+      "troubleshoot"
+    ],
+    "platforms": [
+      "cobas",
+      "Roche",
+      "VENTANA",
+      "BenchMark",
+      "Sysmex",
+      "XN-",
+      "SP-50",
+      "cobas e",
+      "cobas c",
+      "cobas p",
+      "Elecsys",
+      "Cobas Prime",
+      "5800"
+    ],
+    "open_to_travel": true,
+    "years_note": "BMA Group Global desde abril 2025 (unos 1.7 años) más pasantías en 2023 y 2024"
+  },
+  "alert_min_pct": 22,
+  "applied": [
+    "R-32479",
+    "R1323616",
+    "R1322291",
+    "4040928",
+    "31168571",
+    "31163466",
+    "31168787",
+    "202611-128335",
+    "202610-127233",
+    "R1319141",
+    "R1318513"
+  ],
+  "max_detail_per_run": 80,
+  "alert_min_pct_b": 15
+}

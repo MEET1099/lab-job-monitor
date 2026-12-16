@@ -1,0 +1,283 @@
+#!/usr/bin/env python3
+"""Job watcher. Python stdlib only. No LLM, no paid service.
+
+Run daily. It reads public career-site APIs (Workday, Oracle), scores each
+posting with plain rules, alerts on hot ones, and sends a weekly digest.
+State lives in seen.json so each job alerts once.
+"""
+from html.parser import HTMLParser
+import analyze
+import mail
+import json, os, re, sys, time, urllib.error, urllib.request, urllib.parse
+from datetime import datetime, timezone, timedelta
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+STATE = os.path.join(HERE, "seen.json")
+CFG = json.load(open(os.path.join(HERE, "sources.json")))
+SUPPORT = re.compile(CFG["support_title"], re.I)
+BAD = re.compile(CFG["bad_title"], re.I)
+LAB = re.compile(CFG["lab_hint"], re.I)
+GCS = re.compile(r"\bGCS\b|global customer support", re.I)
+L2 = re.compile(r"technical assistance|tier ?2|level 2|2nd level|escalation|remote (support|service)", re.I)
+REMOTE_TEXT = re.compile(r"remote|work from home|home-based|fully remote", re.I)
+UA = {"User-Agent": "Mozilla/5.0 job-watch", "Accept": "application/json, text/html"}
+
+
+def http(url, data=None, timeout=25, raw=False):
+    for attempt in range(4):
+        time.sleep(1.2)
+        req = urllib.request.Request(url, headers=dict(UA, **({"Content-Type": "application/json"} if data else {})),
+                                     data=json.dumps(data).encode() if data else None)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                body = r.read().decode("utf-8", "replace")
+                return body if raw else json.loads(body)
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < 3:
+                time.sleep(6 * (attempt + 1))
+                continue
+            raise
+
+
+def strip(html):
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html or "")).replace("&nbsp;", " ")
+
+
+def fetch_workday(src, queries):
+    base = f"https://{src['host']}/wday/cxs/{src['tenant']}/{src['site']}"
+    found, fails = {}, 0
+    for q in queries:
+        if fails >= 2:
+            print(f"[blocked] {src['name']}: demasiados 429, se omite el resto de esta fuente en este equipo", file=sys.stderr)
+            break
+        for off in (0, 20):
+            try:
+                j = http(base + "/jobs", {"appliedFacets": {}, "limit": 20, "offset": off, "searchText": q})
+                fails = 0
+            except Exception as e:
+                fails += 1
+                print(f"[warn] {src['name']} '{q}': {e}", file=sys.stderr)
+                break
+            page = j.get("jobPostings", [])
+            for p in page:
+                found[p["externalPath"]] = p
+            if len(page) < 20:
+                break
+    jobs = []
+    for path, p in found.items():
+        jobs.append({
+            "id": f"{src['name']}:{path}", "company": src["name"], "title": p.get("title", ""),
+            "loc": p.get("locationsText", ""), "posted": p.get("postedOn", ""),
+            "url": f"https://{src['host']}/{src['site']}{path}", "priority": src["priority"],
+            "remote": bool(REMOTE_TEXT.search(p.get("locationsText", "") + " " + (path.split("/")[2] if path.startswith("/job/") and len(path.split("/")) > 2 else ""))),
+            "detail": f"{base}{path}", "kind": "workday",
+        })
+    return jobs
+
+
+def fetch_oracle(src, queries):
+    found = {}
+    for q in queries:
+        finder = f'findReqs;siteNumber={src["site"]},facetsList=LOCATIONS;WORK_LOCATIONS;TITLES;CATEGORIES,limit=50,keyword="{q}",sortBy=POSTING_DATES_DESC'
+        url = (f"https://{src['host']}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true"
+               f"&expand=requisitionList.secondaryLocations&finder={urllib.parse.quote(finder)}")
+        try:
+            j = http(url)
+        except Exception as e:
+            print(f"[warn] {src['name']} '{q}': {e}", file=sys.stderr)
+            continue
+        for p in ((j.get("items") or [{}])[0].get("requisitionList") or []):
+            found[p["Id"]] = p
+    return [{
+        "id": f"{src['name']}:{i}", "company": src["name"], "title": p.get("Title", ""),
+        "loc": p.get("PrimaryLocation", ""), "posted": p.get("PostedDate", ""),
+        "url": f"https://{src['host']}/hcmUI/CandidateExperience/en/sites/{src['site']}/job/{i}",
+        "priority": src["priority"], "remote": False, "detail": None, "kind": "oracle", "oid": i, "src": src,
+    } for i, p in found.items()]
+
+
+class _A(HTMLParser):
+    def __init__(self):
+        super().__init__(); self.a = []; self.cur = None
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            self.cur = [dict(attrs).get("href", ""), ""]
+    def handle_data(self, d):
+        if self.cur is not None:
+            self.cur[1] += d
+    def handle_endtag(self, tag):
+        if tag == "a" and self.cur:
+            self.a.append((self.cur[0], re.sub(r"\s+", " ", self.cur[1]).strip())); self.cur = None
+
+
+def fetch_html(src, queries):
+    """Generic adapter for server-rendered career sites (anchors in the search page)."""
+    pat = re.compile(src["link"])
+    found = {}
+    for q in queries:
+        url = src["base"] + src["search"].format(q=urllib.parse.quote_plus(q))
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 job-watch"})
+            time.sleep(1.2)
+            html = urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "replace")
+        except Exception as e:
+            print(f"[warn] {src['name']} '{q}': {e}", file=sys.stderr)
+            continue
+        p = _A(); p.feed(html)
+        for href, text in p.a:
+            if text and pat.search(href.replace(src["base"], "")):
+                found[href] = text
+    return [{
+        "id": f"{src['name']}:{h}", "company": src["name"], "title": t, "loc": "",
+        "posted": "", "url": urllib.parse.urljoin(src["base"], h), "priority": src["priority"],
+        "remote": bool(REMOTE_TEXT.search(t + " " + h)), "detail": None, "kind": "html",
+    } for h, t in found.items()]
+
+
+def fetch_detail(job):
+    """Returns (text, posted_iso) for one vacancy. Empty text when the portal refuses."""
+    try:
+        if job["kind"] == "workday":
+            d = http(job["detail"])["jobPostingInfo"]
+            text = analyze.clean(d.get("jobDescription")) + " " + str(d.get("remoteType", "")) + " " + str(d.get("timeType", ""))
+            return text, d.get("startDate")
+        if job["kind"] == "oracle":
+            src = job["src"]
+            finder = urllib.parse.quote(f'ById;Id="{job["oid"]}",siteNumber={src["site"]}')
+            j = http(f"https://{src['host']}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder={finder}")
+            it = (j.get("items") or [{}])[0]
+            text = " ".join(analyze.clean(v) for v in it.values() if isinstance(v, str))
+            return text, it.get("ExternalPostedStartDate")
+        if job["kind"] == "linkedin":
+            return job["text"], None
+        req = urllib.request.Request(job["url"], headers={"User-Agent": "Mozilla/5.0 job-watch"})
+        time.sleep(1.2)
+        return analyze.clean(urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "replace")), None
+    except Exception as e:
+        print(f"[warn] detail {job['company']} {job['title'][:40]}: {e}", file=sys.stderr)
+        return "", None
+
+
+def title_ok(job):
+    t = job["title"]
+    return bool(SUPPORT.search(t)) and not BAD.search(t)
+
+
+def is_applied(job):
+    blob = job["url"] + " " + job["title"]
+    return any(a in blob for a in CFG.get("applied", []))
+
+
+def load_state():
+    try:
+        return json.load(open(STATE))
+    except Exception:
+        return {"jobs": {}, "last_digest": ""}
+
+
+def notify(title, body, url=None, high=False, email=False):
+    topic = os.environ.get("NTFY_TOPIC")
+    if not topic:
+        print(f"[no NTFY_TOPIC] {title}\n{body}\n")
+        return
+    headers = {"Title": title.encode("utf-8", "replace").decode("latin-1", "replace"),
+               "Priority": "high" if high else "default"}
+    if url:
+        headers["Click"] = url
+    if email and os.environ.get("NOTIFY_EMAIL"):
+        headers["Email"] = os.environ["NOTIFY_EMAIL"]
+    req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body.encode("utf-8"), headers=headers)
+    urllib.request.urlopen(req, timeout=20).read()
+
+
+def line(r):
+    pts = "; ".join(r["points"][:6])
+    return f"{r['pct']}% | {r['company']}: {r['title']} ({r['loc'] or 'sin ubicación'})\n  {r['summary']}\n  {pts}\n  {r['url']}"
+
+
+def write_report(seen, run_id):
+    rows = [r for r in seen.values() if r.get("last_seen") == run_id and r.get("pct")]
+    names = {"A": "Remotas (prioridad)", "B": "No remotas pero de 2do nivel o global", "C": "Otras de soporte"}
+    out = ["# Vacantes vigentes", "", "El porcentaje es una estimación por reglas. No es una estadística.", ""]
+    for t in "ABC":
+        grp = sorted((r for r in rows if r.get("tier") == t), key=lambda r: -r["pct"])
+        out += [f"# {names[t]} ({len(grp)})", ""]
+        for r in grp:
+            out += [f"## {r['pct']}% {r['company']}: {r['title']}", f"- Ubicación: {r['loc'] or '-'} | Remoto: {r['remote_state']}",
+                    f"- Enlace: {r['url']}", f"- Resumen: {r['summary'] or '-'}", "- Puntos: " + "; ".join(r["points"]), ""]
+    open(os.path.join(HERE, "report.md"), "w").write("\n".join(out))
+
+
+def main():
+    if os.environ.get("TEST_NOTIFY") == "1":
+        notify("Prueba de vacantes", "Si ves esto en el celular, ntfy funciona.", high=True)
+        notify("Prueba de correo", "Si ves esto en tu correo, el aviso por correo funciona.", email=True)
+        print("test notifications sent")
+        return
+    state = load_state()
+    now = datetime.now(timezone.utc)
+    run_id = now.isoformat()
+    seen = state["jobs"]
+    all_jobs = []
+    runner = os.environ.get("RUNNER", "")
+    mine = lambda s: (runner != "actions" or s.get("run_on") != "pc") and (runner != "pc" or s.get("run_on") == "pc")
+    for s in filter(mine, CFG["workday"]):
+        all_jobs += fetch_workday(s, CFG["queries"])
+        print(f"  {s['name']}: total so far {len(all_jobs)}", flush=True)
+    for s in filter(mine, CFG["oracle"]):
+        all_jobs += fetch_oracle(s, CFG["queries"])
+        print(f"  {s['name']}: total so far {len(all_jobs)}", flush=True)
+    for s in filter(mine, CFG.get("html", [])):
+        all_jobs += fetch_html(s, CFG["queries"])
+        print(f"  {s['name']}: total so far {len(all_jobs)}", flush=True)
+    for m in (mail.fetch_linkedin_mail() if runner != "pc" else []):
+        all_jobs.append({"id": f"LinkedIn:{m['id']}", "company": m["company"], "title": m["title"], "loc": m["loc"], "posted": "",
+                         "url": m["url"], "priority": False, "remote": bool(REMOTE_TEXT.search(m["loc"] + " " + m["title"])),
+                         "detail": None, "kind": "linkedin", "source": "LinkedIn",
+                         "text": f"{m['title']}. {m['company']}. {m['loc']}"})
+    print(f"fetched {len(all_jobs)} postings")
+
+    cand = [j for j in all_jobs if title_ok(j) and not is_applied(j)]
+    cand.sort(key=lambda j: (not j["priority"], not j["remote"], not bool(LAB.search(j["title"]))))
+    new_hot, fetched, cap = [], 0, CFG.get("max_detail_per_run", 80)
+    for j in cand:
+        old = seen.get(j["id"])
+        if old:
+            old["last_seen"] = run_id
+            continue
+        if fetched >= cap:
+            continue
+        fetched += 1
+        text, posted = fetch_detail(j)
+        a = analyze.analyze(j["title"], text, j["remote"], j["loc"], CFG["profile"], posted)
+        gcs = bool(GCS.search(j["title"]))
+        tier = a["tier"] if not (gcs and a["tier"] == "C") else "B"
+        hot = (tier == "A" and a["pct"] >= CFG.get("alert_min_pct", 22)) or (tier == "B" and j["kind"] != "linkedin" and a["pct"] >= CFG.get("alert_min_pct_b", 15))
+        rec = {"company": j["company"], "title": j["title"], "loc": j["loc"], "url": j["url"], "first_seen": run_id,
+               "last_seen": run_id, "remote": a["remote_state"] == "remote", "remote_state": a["remote_state"],
+               "hot": hot, "gcs": gcs, "tier": tier, "source": j.get("source", j["company"]), "pct": a["pct"], "summary": a["summary"], "points": a["points"], "salary": a["salary"]}
+        seen[j["id"]] = rec
+        if hot and os.environ.get("SKIP_FIRST_RUN_ALERTS") != "1":
+            new_hot.append(rec)
+    print(f"analyzed {fetched} new postings (cap {cap})")
+
+    for r in new_hot:
+        tag = "REMOTA" if r["tier"] == "A" else "NO remota, 2do nivel o global"
+        notify(f"{tag} {r['pct']}% {r['company']}: {r['title']}", line(r), r["url"], high=(r["tier"] == "A" and r["pct"] >= 35), email=(r["tier"] == "A"))
+
+    weekly = now.weekday() == 0 and state.get("last_digest", "")[:10] != now.date().isoformat()
+    if weekly or os.environ.get("FORCE_DIGEST") == "1":
+        cut = (now - timedelta(days=7)).isoformat()
+        rows = [r for r in seen.values() if r["first_seen"] >= cut and r.get("tier") in ("A", "B") and r.get("last_seen") == run_id]
+        rows.sort(key=lambda r: (r["tier"], -r["pct"]))
+        body = "\n\n".join(("[REMOTA] " if r["tier"] == "A" else "[no remota] ") + line(r) for r in rows[:10]) or "Sin vacantes nuevas esta semana."
+        notify("Resumen semanal de vacantes", body, email=True)
+        state["last_digest"] = now.isoformat()
+
+    write_report(seen, run_id)
+    json.dump(state, open(STATE, "w"), indent=1, ensure_ascii=False)
+    print(f"new hot: {len(new_hot)}  tracked: {len(seen)}")
+
+
+if __name__ == "__main__":
+    main()

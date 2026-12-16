@@ -1,0 +1,41 @@
+name: job-watch
+on:
+  schedule:
+    - cron: "17 12 * * *"
+  workflow_dispatch:
+    inputs:
+      force_digest:
+        description: "Enviar resumen ahora"
+        required: false
+        default: "0"
+      test_notify:
+        description: "Enviar prueba de celular y correo (1 = si)"
+        required: false
+        default: "0"
+permissions:
+  contents: write
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run watcher
+        env:
+          RUNNER: actions
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          FORCE_DIGEST: ${{ github.event.inputs.force_digest }}
+          TEST_NOTIFY: ${{ github.event.inputs.test_notify }}
+          NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          SKIP_FIRST_RUN_ALERTS: ${{ hashFiles('seen.json') == '' && '1' || '0' }}
+        run: python watch.py && python dashboard.py
+      - name: Save state
+        run: |
+          git config user.name "job-watch"
+          git config user.email "job-watch@users.noreply.github.com"
+          for f in seen.json report.md docs; do [ -e "$f" ] && git add "$f"; done; true
+          git diff --cached --quiet || (git commit -m "update seen" && git push)

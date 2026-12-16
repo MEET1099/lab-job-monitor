@@ -134,6 +134,39 @@ def fetch_html(src, queries):
     } for h, t in found.items()]
 
 
+def _ddo(url):
+    """Phenom career sites embed their data as phApp.ddo = {...} in the page."""
+    html = http(url, raw=True, timeout=30)
+    i = html.index("phApp.ddo = ") + len("phApp.ddo = ")
+    return json.JSONDecoder().raw_decode(html[i:])[0]
+
+
+def fetch_phenom(src, queries):
+    """Phenom ignores keyword params, so read every page (10 per page) and let title_ok filter."""
+    found, fails, off, total = {}, 0, 0, 1
+    while off < total and fails < 2:
+        try:
+            e = _ddo(f"{src['base']}/search-results?from={off}&s=1")["eagerLoadRefineSearch"]
+            fails, total = 0, e.get("totalHits", 0)
+        except Exception as ex:
+            fails += 1
+            print(f"[warn] {src['name']} from={off}: {ex}", file=sys.stderr)
+            continue
+        page = e["data"]["jobs"]
+        if not page:
+            break
+        for p in page:
+            found[p["reqId"]] = p
+        off += len(page)
+    return [{
+        "id": f"{src['name']}:{r}", "company": src["name"], "title": p.get("title", ""),
+        "loc": p.get("location", ""), "posted": (p.get("postedDate") or "")[:10],
+        "url": p.get("applyUrl", "").removesuffix("/apply") or f"{src['base']}/job/{p['jobSeqNo']}",
+        "priority": src["priority"], "src": src, "seq": p["jobSeqNo"], "kind": "phenom",
+        "remote": bool(REMOTE_TEXT.search(p.get("title", "") + " " + p.get("location", ""))), "detail": None,
+    } for r, p in found.items()]
+
+
 def fetch_detail(job):
     """Returns (text, posted_iso) for one vacancy. Empty text when the portal refuses."""
     try:
@@ -150,6 +183,9 @@ def fetch_detail(job):
             return text, it.get("ExternalPostedStartDate")
         if job["kind"] == "linkedin":
             return job["text"], None
+        if job["kind"] == "phenom":
+            d = _ddo(f"{job['src']['base']}/job/{job['seq']}")["jobDetail"]["data"]["job"]
+            return analyze.clean(d.get("description")) + " " + str(d.get("type", "")), d.get("postedDate")
         req = urllib.request.Request(job["url"], headers={"User-Agent": "Mozilla/5.0 job-watch"})
         time.sleep(1.2)
         return analyze.clean(urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "replace")), None
@@ -226,6 +262,9 @@ def main():
         print(f"  {s['name']}: total so far {len(all_jobs)}", flush=True)
     for s in filter(mine, CFG["oracle"]):
         all_jobs += fetch_oracle(s, CFG["queries"])
+        print(f"  {s['name']}: total so far {len(all_jobs)}", flush=True)
+    for s in filter(mine, CFG.get("phenom", [])):
+        all_jobs += fetch_phenom(s, CFG["queries"])
         print(f"  {s['name']}: total so far {len(all_jobs)}", flush=True)
     for s in filter(mine, CFG.get("html", [])):
         all_jobs += fetch_html(s, CFG["queries"])

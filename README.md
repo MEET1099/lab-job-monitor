@@ -1,6 +1,6 @@
 # job-watch
 
-Monitor gratis de vacantes remotas de soporte de laboratorio. Sin IA y sin Claude Pro.
+Monitor gratis de vacantes remotas de soporte de laboratorio. 
 
 **Qué hace**
 - Cada día lee las APIs públicas de empleo de Roche, Danaher, Abbott, Agilent, Thermo Fisher, Illumina, Qiagen (Workday) y Hologic (Oracle).

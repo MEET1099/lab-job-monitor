@@ -132,19 +132,19 @@ function card(j){
   j.gcs?'<span class="bd B">GCS</span>':'',
   j.live?'':'<span class="bd">Ya no aparece en el portal</span>',
   '<span class="bd">Vista '+esc((j.first_seen||"").slice(0,10))+'</span>'].join("");
- return `<article class="card t${{j.tier}">
- <div class="head"><div class="ring ${{cls(j.pct)}" style="--p:${{Math.min(100,j.pct*1.7)}"><b>${{j.pct}%</b></div>
- <div class="ttl"><h3>${{esc(j.title)}</h3><p>${{esc(j.company)} · ${{esc(j.loc)||"sin ubicación"}</p></div></div>
- <div class="badges">${{badges}</div>
- ${{sum?`<div class="sum"><i>Resumen</i>${{esc(sum)}</div>`:`<div class="sum none"><i>Resumen</i>El portal no entregó la descripción. Abre la vacante para leerla. Se reintenta en la próxima corrida.</div>`}
- <dl class="facts">${{facts(j).map(f=>`<div class="fact ${{f[2]}"><dt>${{f[0]}</dt><dd>${{esc(f[1])}</dd></div>`).join("")}</dl>
- ${{tags(j).length?`<div class="tags">${{tags(j).map(t=>`<span class="tag">${{esc(t)}</span>`).join("")}</div>`:""}
- ${{why.length?`<details class="why"><summary>Por qué ${{j.pct}%</summary><ul>${{why.map(w=>{const m=String(w).match(/^([+-]\d+) (.*)/);return m?`<li class="${{m[1][0]==="+"?"pos":"neg"}"><b>${{m[1]}</b> ${{esc(m[2])}</li>`:`<li>${{esc(w)}</li>`}).join("")}</ul></details>`:""}
- <a class="go" href="${{esc(j.url)}" target="_blank" rel="noopener">Abrir vacante</a></article>`;
+ return `<article class="card t${j.tier}">
+ <div class="head"><div class="ring ${cls(j.pct)}" style="--p:${Math.min(100,j.pct*1.7)}"><b>${j.pct}%</b></div>
+ <div class="ttl"><h3>${esc(j.title)}</h3><p>${esc(j.company)} · ${esc(j.loc)||"sin ubicación"}</p></div></div>
+ <div class="badges">${badges}</div>
+ ${sum?`<div class="sum"><i>Resumen</i>${esc(sum)}</div>`:`<div class="sum none"><i>Resumen</i>El portal no entregó la descripción. Abre la vacante para leerla. Se reintenta en la próxima corrida.</div>`}
+ <dl class="facts">${facts(j).map(f=>`<div class="fact ${f[2]}"><dt>${f[0]}</dt><dd>${esc(f[1])}</dd></div>`).join("")}</dl>
+ ${tags(j).length?`<div class="tags">${tags(j).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>`:""}
+ ${why.length?`<details class="why"><summary>Por qué ${j.pct}%</summary><ul>${why.map(w=>{const m=String(w).match(/^([+-]\d+) (.*)/);return m?`<li class="${m[1][0]==="+"?"pos":"neg"}"><b>${m[1]}</b> ${esc(m[2])}</li>`:`<li>${esc(w)}</li>`}).join("")}</ul></details>`:""}
+ <a class="go" href="${esc(j.url)}" target="_blank" rel="noopener">Abrir vacante</a></article>`;
 }
 function render(){
  const n=k=>DATA.jobs.filter(j=>k==="ALL"||j.tier===k).length;
- $("#seg").innerHTML=Object.keys(NAMES).map(k=>`<button class="${{tier===k?"on":""}" data-k="${{k}">${{NAMES[k]} (${{n(k)})</button>`).join("");
+ $("#seg").innerHTML=Object.keys(NAMES).map(k=>`<button class="${tier===k?"on":""}" data-k="${k}">${NAMES[k]} (${n(k)})</button>`).join("");
  document.querySelectorAll("#seg button").forEach(b=>b.onclick=()=>{tier=b.dataset.k;render()});
  const q=$("#q").value.toLowerCase(),src=$("#src").value,min=+$("#min").value,ord=$("#ord").value;
  const rows=DATA.jobs.filter(j=>(tier==="ALL"||j.tier===tier)&&(!src||(j.source||j.company)===src)&&j.pct>=min&&(!q||(j.company+" "+j.title+" "+j.loc).toLowerCase().includes(q)))
@@ -154,8 +154,8 @@ function render(){
 }
 const J=DATA.jobs;
 $("#sub").textContent="Actualizado "+(DATA.updated||"").slice(0,16).replace("T"," ")+" UTC. El porcentaje es una estimación por reglas, no una estadística.";
-$("#stats").innerHTML=[[J.filter(j=>j.tier==="A").length,"Remotas"],[J.filter(j=>j.tier==="B").length,"2do nivel"],[J.filter(isNew).length,"Nuevas"],[J.length,"Historial"]].map(s=>`<div class="stat"><b>${{s[0]}</b><span>${{s[1]}</span></div>`).join("");
-$("#src").innerHTML+=[...new Set(J.map(j=>j.source||j.company))].sort().map(s=>`<option>${{esc(s)}</option>`).join("");
+$("#stats").innerHTML=[[J.filter(j=>j.tier==="A").length,"Remotas"],[J.filter(j=>j.tier==="B").length,"2do nivel"],[J.filter(isNew).length,"Nuevas"],[J.length,"Historial"]].map(s=>`<div class="stat"><b>${s[0]}</b><span>${s[1]}</span></div>`).join("");
+$("#src").innerHTML+=[...new Set(J.map(j=>j.source||j.company))].sort().map(s=>`<option>${esc(s)}</option>`).join("");
 ["q","src","min","ord"].forEach(i=>$("#"+i).oninput=render);
 try{$("#topic").value=localStorage.getItem("jw_topic")||"";$("#mail").value=localStorage.getItem("jw_mail")||""}catch(e){}
 async function send(extra){

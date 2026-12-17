@@ -4,15 +4,15 @@ El porcentaje es una estimación por reglas. No es una estadística.
 
 # Remotas (prioridad) (4)
 
+## 39% Abbott: Informatics Technical Service Specialist UKI
+- Ubicación: United Kingdom - Remote | Remoto: remote
+- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Remote/Informatics-Technical-Service-Specialist-UKI_31160995
+- Resumen: We’re looking for an AlinIQ Informatics Technical Specialist to deliver and support complex IT infrastructure solutions spanning Abbott's Digital Health applications. In this field-based position, you’ll play a key role throughout the full project lifecycle — from implementation and configuration to optimisation, training, and ongoing customer support.
+- Puntos: Remoto confirmado; Menciona LATAM o global; Palabras clave: LIS, diagnostic, hardware, middleware; Abierta hace 57 días
+
 ## 20% Bio-Rad: Technical Support Engineer – Clinical Diagnostics (Remote)
 - Ubicación: - | Remoto: remote
 - Enlace: https://careers.bio-rad.com/jobs/technical-support-engineer-clinical-diagnostics-remote-texas-united-states
-- Resumen: -
-- Puntos: Remoto confirmado; Patrocinio no mencionado
-
-## 20% Abbott: Informatics Technical Service Specialist UKI
-- Ubicación: United Kingdom - Remote | Remoto: remote
-- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Remote/Informatics-Technical-Service-Specialist-UKI_31160995
 - Resumen: -
 - Puntos: Remoto confirmado; Patrocinio no mencionado
 
@@ -28,7 +28,7 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Application Support: Lead Application Specialists in delivering pre-installation, installation, method validation, assay configuration, and post-installation support for assigned diagnostic platforms. KPI Management & Data Analytics: Continuously monitor operational effectiveness and drive targeted service improvements.
 - Puntos: Remoto confirmado; Pide 5 años (te faltan 3); Patrocinio no mencionado; Pide idioma: czech; Palabras clave: Global Customer Support, Roche, diagnostic, escalation, hardware, network; Conoces la plataforma: Roche; Publicada hace 0 días
 
-# No remotas pero de 2do nivel o global (11)
+# No remotas pero de 2do nivel o global (14)
 
 ## 42% Hologic: Technical Support Specialist 1
 - Ubicación: San Diego, CA, United States | Remoto: hybrid
@@ -54,6 +54,12 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: will span routine maintenance, troubleshooting, and system installation, while providing exceptional technical service that aligns with Roche’s commitment to quality, compliance, and customer satisfaction. 您將負責羅氏診斷儀器的安裝、維護及問題排解，透過專業的技術支援與跨部門協作，確保設備穩定運行，並提供符合公司品質與合規標準的客戶服務體驗。 Role scope You will provide engineering expertise in system installation, start-up, and field validation
 - Puntos: No dice remoto en el texto; Pide 2 años de experiencia; Patrocinio no mencionado; Palabras clave: Roche, diagnostic; Conoces la plataforma: Roche; Turnos, fines de semana o guardias; Abierta hace 61 días; Soporte de 2do nivel o global
 
+## 29% Agilent: Product Support Engineer, LC/MS
+- Ubicación: US-CA-Santa Clara | Remoto: unknown
+- Enlace: https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Santa-Clara/Product-Support-Engineer_4039252-1
+- Resumen: to accommodate the existing need for Acquisition Software support while accommodating future needs to meet customer diagnostic software expectations. Providing tier 3 technical support, developing/implementing software features and defect resolutions, and creating technical training content.
+- Puntos: No dice remoto en el texto; Menciona LATAM o global; Palabras clave: Python, diagnostic; Viaje 20%; Salario USD 163,008; Abierta hace 56 días; Soporte de 2do nivel o global
+
 ## 24% Hologic: Clinical Apps Technical Support Specialist
 - Ubicación: Marlborough, MA, United States | Remoto: unknown
 - Enlace: https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12765
@@ -78,10 +84,10 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: • Participate in early, late, weekend, holiday, and on-call support rotations as required. Independently manage and resolve incidents, service requests, and technical issues from assigned work queues, adhering to established priorities and service commitments.
 - Puntos: No dice remoto en el texto; Exige autorización de trabajo en el país; Palabras clave: 2nd level, connectivity, remote support, troubleshoot; Viaje 25%; Turnos, fines de semana o guardias; Salario EUR 49,100; Soporte de 2do nivel o global
 
-## 16% Abbott: Remote Support Specialist
-- Ubicación: China > Shanghai : Caohejing SBP Phase III, No. 1016 Tian Lin Road | Remoto: unknown
-- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/China--Shanghai--Caohejing-SBP-Phase-III-No-1016-Tian-Lin-Road/Remote-Support-Specialist_31168514
-- Resumen: -
+## 16% Agilent: Services & Support Specialist
+- Ubicación: India-Manesar | Remoto: unknown
+- Enlace: https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/India-Manesar/Services---Support-Specialist_4040738
+- Resumen: Travel Required: Occasional Shift: Day Duration: No End Date Job Function: Services & Support Full time
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: remote support; Soporte de 2do nivel o global
 
 ## 15% BD: Customer Support Specialist
@@ -96,7 +102,19 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Tier-2 Technical Escalation & On-Market Support : Delivering Tier-2 hotline support to reduce system downtime and drive rapid resolution of issues. Applies deep technical expertise in assay performance, troubleshooting, and domain practices to offer guidance and direction across cross-functional teams.
 - Puntos: Híbrido o presencial (no es 100% remoto); Pide 5 años (te faltan 3); Patrocinio no mencionado; Palabras clave: Global Customer Support, NGS, Python, Roche, chemistry, escalation; Conoces la plataforma: Roche; Viaje 25%; Salario USD 90,800 a 168,600; Publicada hace 2 días; Soporte de 2do nivel o global
 
-# Otras de soporte (20)
+## 8% Abbott: Remote Support Specialist
+- Ubicación: China > Shanghai : Caohejing SBP Phase III, No. 1016 Tian Lin Road | Remoto: unknown
+- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/China--Shanghai--Caohejing-SBP-Phase-III-No-1016-Tian-Lin-Road/Remote-Support-Specialist_31168514
+- Resumen: provide remote technical support to customers by telephone or network; monitor the customers’ instrument status by remote diagnostic software and investigate if necessary;
+- Puntos: No dice remoto en el texto; Pide 4 años (te faltan 2); Patrocinio no mencionado; Palabras clave: diagnostic, firewall, hardware, network, remote support; Soporte de 2do nivel o global
+
+## 6% Roche: Technical Services Partner
+- Ubicación: Athens, Attiki, Greece | Remoto: unknown
+- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Athens/Technical-Services-Partner_202612-131780
+- Resumen: may be available, we will provide the relevant compensation details later in the hiring process. Information about the compensation package for this position will be provided ahead of any interview.
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Pide idioma: greek; Palabras clave: LIS, Roche, automation, chemistry, diagnostic, hardware; Conoces la plataforma: Roche; Turnos, fines de semana o guardias; Soporte de 2do nivel o global
+
+# Otras de soporte (24)
 
 ## 41% BD: Integration Support Engineer - HL7
 - Ubicación: - | Remoto: unknown
@@ -122,23 +140,17 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: With your dedicated work, you contribute continuously to the improvement of the performance of Roche. Prepare and share knowledge base documents in timely manner or for the requested deadline Employees are responsible for performing their duties in line with the SHE (Safety, Security, Health and Environmental Protection) Guidelines and the applicable law.
 - Puntos: No dice remoto en el texto; Pide 1 años de experiencia; Patrocinio no mencionado; Palabras clave: Roche; Conoces la plataforma: Roche
 
-## 25% Roche: T&E User Services & Support Specialist - Japanese Speaker
-- Ubicación: Petaling Jaya, Selangor, Malaysia | Remoto: unknown
-- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Petaling-Jaya/T-E-User-Services---Support-Specialist---Japanese-Speaker_202612-131736
-- Resumen: Strong organizational skills, time management, and ability to prioritize Communicate effectively both verbally and in writing in English. Our efforts result in more than 26 million people treated with our medicines and over 30 billion tests conducted using our Diagnostics products.
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: Roche; Conoces la plataforma: Roche
+## 24% Abbott: Technical Service Specialist
+- Ubicación: Singapore | Remoto: unknown
+- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Singapore/Technical-Service-Specialist_31168209
+- Resumen: We’re empowering smarter medical and economic decision making to help transform the way people manage their health at all stages of life. Every day, more than 10 million tests are run on Abbott’s diagnostics instruments, providing lab results for millions of people.
+- Puntos: No dice remoto en el texto; Pide 1 años de experiencia; Patrocinio no mencionado; Palabras clave: automation, hardware
 
 ## 20% BD: Tech I, Product Support/Repair – (1st Shift – 5:30am to 2:00pm)
 - Ubicación: - | Remoto: unknown
 - Enlace: https://jobs.bd.com/en/job/san-diego/tech-i-product-support-repair-1st-shift-5-30am-to-2-00pm/159/104001573776
 - Resumen: listed are the only duties or responsibilities to be performed or that the position may not change or be eliminated. Employees are always expected to follow their supervisors’ instructions and to perform the tasks requested by their supervisors.
 - Puntos: No dice remoto en el texto; Pide 1 años de experiencia; Exige autorización de trabajo en el país
-
-## 19% Abbott: Technical Support Associate
-- Ubicación: Philippines - Taguig City | Remoto: unknown
-- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Philippines---Taguig-City/Technical-Support-Associate_31165726
-- Resumen: -
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado
 
 ## 19% Abbott: Technical Support Associate
 - Ubicación: Philippines - Taguig City | Remoto: unknown
@@ -152,11 +164,11 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Technical Support Engineer I.
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado
 
-## 17% Roche: Area Customer Support Lead - Application 地区客户支持负责人 - 应用支持
-- Ubicación: Urumqi, Xinjiang, China's Mainland | Remoto: unknown
-- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Urumqi/Area-Customer-Support-Lead---Application----_202611-130749
-- Resumen: Our efforts result in more than 26 million people treated with our medicines and over 30 billion tests conducted using our Diagnostics products.
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: Roche; Conoces la plataforma: Roche
+## 17% Abbott: Technical Service Specialist – Core Lab (Eastern Nova Scotia)
+- Ubicación: Canada - Nova Scotia | Remoto: unknown
+- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Canada---Nova-Scotia/Technical-Service-Specialist---Core-Lab--Eastern-Nova-Scotia-_31169203
+- Resumen: We’re empowering smarter medical and economic decision making to help transform the way people manage their health at all stages of life. Every day, more than 10 million tests are run on Abbott’s diagnostics instruments, providing lab results for millions of people.
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Viaje 30%; Turnos, fines de semana o guardias; Salario USD 63,750
 
 ## 14% Applied Systems: Customer Support Specialist
 - Ubicación: Estados Unidos | Remoto: unknown
@@ -170,21 +182,9 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Customer Support Operations Specialist.
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado
 
-## 14% Agilent: Product Support Engineer, LC/MS
-- Ubicación: US-CA-Santa Clara | Remoto: unknown
-- Enlace: https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Santa-Clara/Product-Support-Engineer_4039252-1
-- Resumen: -
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado
-
 ## 14% Agilent: Product Support Engineer
 - Ubicación: US-CA-Santa Clara | Remoto: unknown
 - Enlace: https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Santa-Clara/Product-Support-Engineer_4040034
-- Resumen: -
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado
-
-## 14% Agilent: Services & Support Specialist
-- Ubicación: India-Manesar | Remoto: unknown
-- Enlace: https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/India-Manesar/Services---Support-Specialist_4040738
 - Resumen: -
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado
 
@@ -194,11 +194,41 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Clinician Support Specialist (Contract).
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado
 
+## 14% Abbott: Сервисный инженер / Technical Service Specialist
+- Ubicación: Russia - Moscow | Remoto: unknown
+- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Russia---Moscow/----Technical-Service-Specialist_31146556
+- Resumen: -
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado
+
+## 14% Abbott: Technical Service Specialist
+- Ubicación: Australia > Doncaster : 666 Doncaster Road | Remoto: unknown
+- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Australia--Doncaster--666-Doncaster-Road/Technical-Service-Specialist_31164561
+- Resumen: -
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado
+
+## 14% Abbott: Technical Services Specialist (Karlovy Vary, Most, Ústí nad Labem)
+- Ubicación: Czech Republic - Usti nad Labem | Remoto: unknown
+- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Czech-Republic---Usti-nad-Labem/Technical-Services-Specialist--Karlovy-Vary--Most--st-nad-Labem-_31160671
+- Resumen: -
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado
+
+## 13% Abbott: Technical Support Associate
+- Ubicación: Philippines - Taguig City | Remoto: hybrid
+- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Philippines---Taguig-City/Technical-Support-Associate_31165726
+- Resumen: while sharing knowledge within the ARDx Technical Support team. Assume responsibility and accountability for daily tasks and escalate risks to the Technical Support Team Lead or Supervisor.
+- Puntos: Híbrido o presencial (no es 100% remoto); Pide 1 años de experiencia; Patrocinio no mencionado; Abierta hace 52 días
+
 ## 9% BD: Technical Support Specialist
 - Ubicación: - | Remoto: unknown
 - Enlace: https://jobs.bd.com/en/job/kuala-lumpur/technical-support-specialist/159/104326998032
 - Resumen: &#xa;&#xa; Job Description Technical Support Specialist Why Join Us? Join us and enjoy a culture where face-to-face collaboration supports your learning, your progress, and your success.
 - Puntos: No dice remoto en el texto; Exige autorización de trabajo en el país
+
+## 8% Abbott: Сервисный инженер / Technical Service Specialist
+- Ubicación: Russia - Krasnodar | Remoto: unknown
+- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Russia---Krasnodar/----Technical-Service-Specialist_31114092
+- Resumen: JOB DESCRIPTION: Компания Abbott является мировым лидером в области медицины и помогает людям жить полной жизнью на всех ее этапах. Наши технологии, меняющие жизнь людей, охватывают широкий спектр инновационных продуктов и решений, включая диагностику, медицинские устройства, питание и лекарственные препараты.
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Abierta hace 617 días
 
 ## 6% Revvity: Customer Support Engineer Sacramento, California
 - Ubicación: - | Remoto: unknown
@@ -217,3 +247,15 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Enlace: https://jobs.revvity.com/job/montgomery/customer-support-engineer-prattville-al/20539/104700411600
 - Resumen: We provide competitive and comprehensive benefits to our employees. Log-In instructions are provided towards the bottom of the Bswift page.
 - Puntos: No dice remoto en el texto; Pide 5 años (te faltan 3); Patrocinio no mencionado; Palabras clave: chromatography, network, troubleshoot
+
+## 5% Abbott: Technical Support Scientist
+- Ubicación: United States - California - Pomona | Remoto: unknown
+- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---California---Pomona/Technical-Support-Scientist_31165798-1
+- Resumen: Connect with us at www.abbott.com , on Facebook at www.facebook.com/Abbott and on Twitter &#64;AbbottNews. The base pay for this position is $81,500.00 – $141,300.00 In specific locations, the pay range may vary from the range posted.
+- Puntos: No dice remoto en el texto; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: chemistry, diagnostic; Salario USD 81,500; Abierta hace 51 días
+
+## 2% Abbott: Technical Service Specialist - Core Diagnotics - Karlstad
+- Ubicación: Sweden - Solna | Remoto: unknown
+- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Sweden---Solna/Technical-Service-Specialist---Core-Diagnotics---Karlstad_31164982
+- Resumen: is measured by customer satisfaction (NPS), achievement of service key performance indicators, and regional economic growth and profitability. Proven track record in a similar position supported by management and customer references is preferred; however, we also encourage recent graduates to apply.
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Pide idioma: swedish; Palabras clave: diagnostic, hardware, troubleshoot; Abierta hace 58 días

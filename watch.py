@@ -194,6 +194,12 @@ def fetch_detail(job):
         return "", None
 
 
+def needs_retry(rec):
+    """A posting saved without its description is read again on the next run."""
+    ok = rec.get("detail_ok")
+    return ok is False or (ok is None and not rec.get("summary") and rec.get("source") != "LinkedIn")
+
+
 def title_ok(job):
     t = job["title"]
     return bool(SUPPORT.search(t)) and not BAD.search(t)
@@ -281,10 +287,12 @@ def main():
     new_hot, fetched, cap = [], 0, CFG.get("max_detail_per_run", 80)
     for j in cand:
         old = seen.get(j["id"])
-        if old:
+        if old and not needs_retry(old):
             old["last_seen"] = run_id
             continue
         if fetched >= cap:
+            if old:
+                old["last_seen"] = run_id
             continue
         fetched += 1
         text, posted = fetch_detail(j)
@@ -294,9 +302,12 @@ def main():
         hot = (tier == "A" and a["pct"] >= CFG.get("alert_min_pct", 22)) or (tier == "B" and j["kind"] != "linkedin" and a["pct"] >= CFG.get("alert_min_pct_b", 15))
         rec = {"company": j["company"], "title": j["title"], "loc": j["loc"], "url": j["url"], "first_seen": run_id,
                "last_seen": run_id, "remote": a["remote_state"] == "remote", "remote_state": a["remote_state"],
-               "hot": hot, "gcs": gcs, "tier": tier, "source": j.get("source", j["company"]), "pct": a["pct"], "summary": a["summary"], "points": a["points"], "salary": a["salary"]}
+               "hot": hot, "gcs": gcs, "tier": tier, "source": j.get("source", j["company"]), "pct": a["pct"], "summary": a["summary"], "points": a["points"], "salary": a["salary"],
+               "reasons": a["reasons"], "detail_ok": bool(text) or j["kind"] == "linkedin"}
+        if old:
+            rec["first_seen"] = old["first_seen"]
         seen[j["id"]] = rec
-        if hot and os.environ.get("SKIP_FIRST_RUN_ALERTS") != "1":
+        if hot and not old and os.environ.get("SKIP_FIRST_RUN_ALERTS") != "1":
             new_hot.append(rec)
     print(f"analyzed {fetched} new postings (cap {cap})")
 

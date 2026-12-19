@@ -8,7 +8,8 @@ State lives in seen.json so each job alerts once.
 from html.parser import HTMLParser
 import analyze
 import mail
-import json, os, re, sys, time, urllib.error, urllib.request, urllib.parse
+import json, os, re, smtplib, sys, time, urllib.error, urllib.request, urllib.parse
+from email.message import EmailMessage
 from datetime import datetime, timezone, timedelta
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -217,6 +218,26 @@ def load_state():
         return {"jobs": {}, "last_digest": ""}
 
 
+def send_email(subject, body):
+    # ntfy.sh no longer sends email anonymously, so mail goes out through Gmail SMTP.
+    to = (os.environ.get("NOTIFY_EMAIL") or "").strip()
+    user = (os.environ.get("GMAIL_USER") or "").strip()
+    pw = (os.environ.get("GMAIL_APP_PASSWORD") or "").replace(" ", "").strip()
+    if not (to and user and pw):
+        print("[warn] email: missing NOTIFY_EMAIL, GMAIL_USER or GMAIL_APP_PASSWORD", file=sys.stderr)
+        return
+    msg = EmailMessage()
+    msg["Subject"], msg["From"], msg["To"] = subject, user, to
+    msg.set_content(body)
+    try:
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as s:
+            s.login(user, pw)
+            s.send_message(msg)
+        print("email sent")
+    except Exception as e:
+        print(f"[warn] email: {type(e).__name__}: {str(e)[:200]}", file=sys.stderr)
+
+
 def notify(title, body, url=None, high=False, email=False):
     topic = os.environ.get("NTFY_TOPIC")
     if not topic:
@@ -226,9 +247,8 @@ def notify(title, body, url=None, high=False, email=False):
                "Priority": "high" if high else "default"}
     if url:
         headers["Click"] = url
-    mail = (os.environ.get("NOTIFY_EMAIL") or "").strip()
-    if email and mail:
-        headers["Email"] = mail
+    if email:
+        send_email(title, body + (f"\n\n{url}" if url else ""))
     req = urllib.request.Request(f"https://ntfy.sh/{topic.strip()}", data=body.encode("utf-8"), headers=headers)
     try:
         urllib.request.urlopen(req, timeout=20).read()

@@ -111,6 +111,12 @@ class _A(HTMLParser):
             self.a.append((self.cur[0], re.sub(r"\s+", " ", self.cur[1]).strip())); self.cur = None
 
 
+def _loc_from_url(url):
+    """City from links like /job/kuala-lumpur/<title>/..., the only place these portals list it."""
+    m = re.search(r"/job/([a-z][a-z-]+)/[^/]+/", url)
+    return m.group(1).replace("-", " ").title() if m else ""
+
+
 def fetch_html(src, queries):
     """Generic adapter for server-rendered career sites (anchors in the search page)."""
     pat = re.compile(src["link"])
@@ -129,7 +135,7 @@ def fetch_html(src, queries):
             if text and pat.search(href.replace(src["base"], "")):
                 found[href] = text
     return [{
-        "id": f"{src['name']}:{h}", "company": src["name"], "title": t, "loc": "",
+        "id": f"{src['name']}:{h}", "company": src["name"], "title": t, "loc": _loc_from_url(h),
         "posted": "", "url": urllib.parse.urljoin(src["base"], h), "priority": src["priority"],
         "remote": False, "detail": None, "kind": "html",
     } for h, t in found.items()]
@@ -232,6 +238,13 @@ ALIASES = {"BD": ["bdx", "becton"], "Thermo Fisher": ["thermo"], "Bio-Rad": ["bi
 
 def _norm(t):
     return re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
+
+
+def portal_names(company):
+    """Configured portal sources that a company name from LinkedIn refers to."""
+    low = company.lower()
+    return [s["name"] for kind in ("workday", "oracle", "phenom", "html") for s in CFG.get(kind, [])
+            if s["name"].lower() in low or any(a in low for a in ALIASES.get(s["name"], []))]
 
 
 def mark_applications(seen, apps):
@@ -352,7 +365,14 @@ def main():
         print(f"  {s['name']}: total so far {len(all_jobs)}", flush=True)
     alerts = mail.fetch_linkedin_mail() if runner != "pc" else []
     print(f"  LinkedIn alerts in Gmail: {len(alerts)}", flush=True)
+    portal = {(j["company"], _norm(j["title"])) for j in all_jobs}
+    twins = [m for m in alerts if any((name, _norm(m["title"])) in portal for name in portal_names(m["company"]))]
+    for m in twins:
+        seen.pop(f"LinkedIn:{m['id']}", None)
+    print(f"  LinkedIn alerts found on the company's own portal: {len(twins)}", flush=True)
     for m in alerts:
+        if m in twins:
+            continue
         all_jobs.append({"id": f"LinkedIn:{m['id']}", "company": m["company"], "title": m["title"], "loc": m["loc"], "posted": "",
                          "url": m["url"], "priority": False, "remote": bool(REMOTE_TEXT.search(m["loc"])),
                          "detail": None, "kind": "linkedin", "source": "LinkedIn",
@@ -388,7 +408,7 @@ def main():
     mine = set(CFG["profile"].get("languages", ["english", "spanish"]))
     for rec in seen.values():
         if "blocker" not in rec:
-            rec["blocker"] = analyze.blocker(rec["title"], rec.get("text") or "", rec["loc"], rec.get("remote_state"), mine)[0]
+            rec["blocker"] = analyze.blocker(rec["title"], rec.get("text") or "", rec["loc"], mine)[0]
         if rec.get("last_seen") != run_id:
             rec.pop("text", None)
     apps = mail.fetch_applications() if runner != "pc" else []

@@ -275,7 +275,8 @@ function detail(){
   '<div class="blk"><h4>Datos clave</h4><div class="fg">'+facts(j).map(f=>'<div class="f '+f[2]+'"><span>'+f[0]+'</span><b>'+esc(f[1])+'</b></div>').join("")+'</div></div>'+
   (tg.length?'<div class="blk"><h4>Coincidencias con tu perfil</h4><div class="tg">'+tg.map(t=>'<span>'+esc(t)+'</span>').join("")+'</div></div>':'')+
   (rs.length?'<div class="blk"><h4>Desglose del score</h4>'+rs.map(x=>'<div class="br '+(x.n>0?"p":"n")+'"><span class="t">'+esc(x.t)+'</span><span class="bar"><u style="width:'+Math.min(100,Math.abs(x.n)*4)+'%"></u></span><span class="v">'+(x.n>0?"+":"")+x.n+'</span></div>').join("")+'</div>':'')+
-  '<div class="acts"><a class="go" href="'+esc(j.url)+'" target="_blank" rel="noopener">Abrir vacante</a><button class="sv'+(isStar(j.url)?' on':'')+'" data-a="star" data-v="'+esc(j.url)+'">'+(isStar(j.url)?'Guardada':'Guardar')+'</button>'+
+  '<div class="acts"><a class="go" href="'+esc(j.url)+'" target="_blank" rel="noopener">Abrir vacante</a>'+
+   (/linkedin\.com/.test(j.url)?'<a class="sv" href="https://www.google.com/search?q='+encodeURIComponent('"'+j.title+'" '+j.company+' careers OR jobs OR workday')+'" target="_blank" rel="noopener">Buscar en la empresa</a>':'')+'<button class="sv'+(isStar(j.url)?' on':'')+'" data-a="star" data-v="'+esc(j.url)+'">'+(isStar(j.url)?'Guardada':'Guardar')+'</button>'+
   (j.app?'<span class="sv on" style="display:flex;align-items:center">'+(j.app.status==="rejected"?"Descartada":"Aplicada")+' el '+esc(j.app.date)+'</span>':
    '<button class="sv'+(MARK[j.url]==="applied"?' on':'')+'" data-a="apply" data-v="'+esc(j.url)+'">'+(MARK[j.url]==="applied"?'Aplicada':'Marcar aplicada')+'</button>')+'</div></div>';
  d.scrollTop=0;

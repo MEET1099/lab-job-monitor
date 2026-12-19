@@ -43,11 +43,13 @@ BLOCKS = [
     ("Technical Support Specialist, PPA", EN, "Beijing, China", "remote", "horario"),
     ("Remote Support Engineer", EN + "You will cover APAC business hours.", "", "remote", "horario"),
     ("Remote Support Engineer", EN, "Remote, Germany", "remote", None),
-    ("Technical Support Engineer", EN, "Sydney, Australia", "hybrid", None),
+    ("Technical Support Engineer", EN, "Sydney, Australia", "hybrid", "horario"),
+    ("Customer Support Specialist", EN, "Kuala Lumpur", "unknown", "horario"),
+    ("Technical Support Service Desk Specialist", EN, "Vienna", "unknown", None),
 ]
 bad = 0
 for title, text, loc, state, want in BLOCKS:
-    got = analyze.blocker(title, text, loc, state, MINE)[0]
+    got = analyze.blocker(title, text, loc, MINE)[0]
     if got != want:
         bad += 1
         print("FAIL blocker", title, loc, "->", got, "want", want)

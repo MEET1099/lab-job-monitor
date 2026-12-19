@@ -4,7 +4,7 @@ Pure functions. No network. The percentage is a hand-tuned heuristic, not a stat
 """
 import re
 
-RULES = 3  # bump when the rules change so saved postings are scored again
+RULES = 4  # bump when the rules change so saved postings are scored again
 from datetime import datetime, timezone
 
 OTHER_LANGS = ["german", "french", "italian", "portuguese", "dutch", "polish", "japanese", "chinese",
@@ -35,7 +35,7 @@ STOPWORDS = {"english": "the and to of for with you we are our will is in",
 FAR_TZ = re.compile(r"\b(china|beijing|shanghai|shenzhen|guangzhou|hong kong|taiwan|taipei|japan|tokyo|osaka|korea|seoul|india|bengaluru|bangalore|"
                     r"hyderabad|pune|chennai|mumbai|gurugram|gurgaon|noida|manesar|delhi|singapore|malaysia|kuala lumpur|penang|thailand|bangkok|"
                     r"vietnam|ho chi minh|hanoi|philippines|manila|taguig|cebu|indonesia|jakarta|australia|sydney|melbourne|brisbane|perth|"
-                    r"new zealand|auckland|apac|asia[- ]pacific|anz)\b", re.I)
+                    r"new zealand|auckland|apac|asia[- ]pacific|anz|macquarie park|yokohama|petaling jaya|selangor|urumqi|xinjiang|kaohsiung|taichung)\b", re.I)
 FAR_HOURS = re.compile(r"\b(apac|asia[- ]pacific|aest|aedt|sgt|jst|ist|anz)\b[^.\n]{0,30}\b(time ?zones?|hours|business hours|shift)\b|"
                        r"\b(time ?zones?|hours|shift)\b[^.\n]{0,30}\b(apac|asia[- ]pacific|aest|aedt|sgt|jst|anz)\b", re.I)
 
@@ -53,10 +53,10 @@ def written_in(text):
     return max(counts, key=counts.get) if max(counts.values()) >= 15 else None
 
 
-def blocker(title, text, loc, state, mine):
+def blocker(title, text, loc, mine):
     """(reason, evidence) when the posting can't work for the user, else (None, None).
     Reasons: a language they don't speak (required, in the title, or the text's own language),
-    or a remote job on Asian or Oceanian hours. European hours are fine."""
+    or a job located in Asia or Oceania, remote or not: either way it runs on those hours. Europe is fine."""
     for m in LANG_WORD.finditer(title):
         if m.group(1).lower() not in mine:
             return "idioma", "título: " + m.group(0)
@@ -70,10 +70,9 @@ def blocker(title, text, loc, state, mine):
             req.add(m.group(1).lower())
     if req - mine and not (req & (mine - {"english"})):
         return "idioma", "pide " + ", ".join(LANG_NAMES.get(x, x) for x in sorted(req - mine))
-    if state == "remote":
-        m = FAR_TZ.search(title + " | " + (loc or "")) or FAR_HOURS.search(text)
-        if m:
-            return "horario", "Asia u Oceanía: " + m.group(0)
+    m = FAR_TZ.search(title + " | " + (loc or "")) or FAR_HOURS.search(text)
+    if m:
+        return "horario", "Asia u Oceanía: " + m.group(0)
     return None, None
 
 
@@ -330,7 +329,7 @@ def analyze(title, text, listing_remote, loc, profile, posted=None, today=None, 
 
     dom, ev["domain"] = domain(title, t, lab_company)
     rol, ev["role"] = role(title, t)
-    block, ev["blocker"] = blocker(title, t, loc, state, mine_l)
+    block, ev["blocker"] = blocker(title, t, loc, mine_l)
     pct = max(2, min(60, pct))
     l2g = bool(L2G.search(title + " " + t[:2500]))
     tier = "A" if state == "remote" else ("B" if l2g else "C")

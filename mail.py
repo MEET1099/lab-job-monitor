@@ -104,7 +104,9 @@ def fetch_applications():
     try:
         box = imaplib.IMAP4_SSL("imap.gmail.com")
         box.login(user.strip(), pw.replace(" ", "").strip())
-        box.select('"[Gmail]/All Mail"', readonly=True)
+        _, boxes = box.list()
+        every = next((re.search(rb'"([^"]+)"$', b).group(1).decode() for b in boxes if b"\\All" in b), "INBOX")
+        box.select(f'"{every}"', readonly=True)
         _, data = box.search(None, "X-GM-RAW", '"' + APP_QUERY.replace('"', '\\"') + '"')
         for num in (data[0] or b"").split():
             _, raw = box.fetch(num, "(RFC822)")

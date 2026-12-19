@@ -175,7 +175,10 @@ def linkedin_text(job):
         m = re.search(r'show-more-less-html__markup[^>]*>(.*?)</div>', html, re.S)
         crit = re.findall(r'description__job-criteria-text[^>]*>\s*([^<]+?)\s*<', html)
         if m:
-            return analyze.clean(m.group(1)) + " " + " ".join(crit)
+            text = analyze.clean(m.group(1)) + " " + " ".join(crit)
+            print(f"  linkedin full text {job['id']}: {len(text)} chars", flush=True)
+            return text
+        print(f"[warn] linkedin detail {job['id']}: no description in page", file=sys.stderr)
     except Exception as e:
         print(f"[warn] linkedin detail {job['id']}: {e}", file=sys.stderr)
     return job["text"]
@@ -315,7 +318,9 @@ def main():
     for s in filter(mine, CFG.get("html", [])):
         all_jobs += fetch_html(s, CFG["queries"])
         print(f"  {s['name']}: total so far {len(all_jobs)}", flush=True)
-    for m in (mail.fetch_linkedin_mail() if runner != "pc" else []):
+    alerts = mail.fetch_linkedin_mail() if runner != "pc" else []
+    print(f"  LinkedIn alerts in Gmail: {len(alerts)}", flush=True)
+    for m in alerts:
         all_jobs.append({"id": f"LinkedIn:{m['id']}", "company": m["company"], "title": m["title"], "loc": m["loc"], "posted": "",
                          "url": m["url"], "priority": False, "remote": bool(REMOTE_TEXT.search(m["loc"])),
                          "detail": None, "kind": "linkedin", "source": "LinkedIn",

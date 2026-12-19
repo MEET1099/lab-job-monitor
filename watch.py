@@ -131,7 +131,7 @@ def fetch_html(src, queries):
     return [{
         "id": f"{src['name']}:{h}", "company": src["name"], "title": t, "loc": "",
         "posted": "", "url": urllib.parse.urljoin(src["base"], h), "priority": src["priority"],
-        "remote": bool(REMOTE_TEXT.search(t + " " + h)), "detail": None, "kind": "html",
+        "remote": False, "detail": None, "kind": "html",
     } for h, t in found.items()]
 
 
@@ -164,8 +164,21 @@ def fetch_phenom(src, queries):
         "loc": p.get("location", ""), "posted": (p.get("postedDate") or "")[:10],
         "url": p.get("applyUrl", "").removesuffix("/apply") or f"{src['base']}/job/{p['jobSeqNo']}",
         "priority": src["priority"], "src": src, "seq": p["jobSeqNo"], "kind": "phenom",
-        "remote": bool(REMOTE_TEXT.search(p.get("title", "") + " " + p.get("location", ""))), "detail": None,
+        "remote": bool(REMOTE_TEXT.search(p.get("location", ""))), "detail": None,
     } for r, p in found.items()]
+
+
+def linkedin_text(job):
+    """Full description from LinkedIn's public job page. Falls back to title, company and location."""
+    try:
+        html = http(f"https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{job['id'].split(':', 1)[1]}", raw=True)
+        m = re.search(r'show-more-less-html__markup[^>]*>(.*?)</div>', html, re.S)
+        crit = re.findall(r'description__job-criteria-text[^>]*>\s*([^<]+?)\s*<', html)
+        if m:
+            return analyze.clean(m.group(1)) + " " + " ".join(crit)
+    except Exception as e:
+        print(f"[warn] linkedin detail {job['id']}: {e}", file=sys.stderr)
+    return job["text"]
 
 
 def fetch_detail(job):
@@ -183,7 +196,7 @@ def fetch_detail(job):
             text = " ".join(analyze.clean(v) for v in it.values() if isinstance(v, str))
             return text, it.get("ExternalPostedStartDate")
         if job["kind"] == "linkedin":
-            return job["text"], None
+            return linkedin_text(job), None
         if job["kind"] == "phenom":
             d = _ddo(f"{job['src']['base']}/job/{job['seq']}")["jobDetail"]["data"]["job"]
             return analyze.clean(d.get("description")) + " " + str(d.get("type", "")), d.get("postedDate")
@@ -196,9 +209,9 @@ def fetch_detail(job):
 
 
 def needs_retry(rec):
-    """A posting saved without its description is read again on the next run."""
+    """A posting saved without its description, or scored by older rules, is read again on the next run."""
     ok = rec.get("detail_ok")
-    return ok is False or (ok is None and not rec.get("summary") and rec.get("source") != "LinkedIn")
+    return rec.get("rules") != analyze.RULES or ok is False or (ok is None and not rec.get("summary") and rec.get("source") != "LinkedIn")
 
 
 def title_ok(job):
@@ -304,7 +317,7 @@ def main():
         print(f"  {s['name']}: total so far {len(all_jobs)}", flush=True)
     for m in (mail.fetch_linkedin_mail() if runner != "pc" else []):
         all_jobs.append({"id": f"LinkedIn:{m['id']}", "company": m["company"], "title": m["title"], "loc": m["loc"], "posted": "",
-                         "url": m["url"], "priority": False, "remote": bool(REMOTE_TEXT.search(m["loc"] + " " + m["title"])),
+                         "url": m["url"], "priority": False, "remote": bool(REMOTE_TEXT.search(m["loc"])),
                          "detail": None, "kind": "linkedin", "source": "LinkedIn",
                          "text": f"{m['title']}. {m['company']}. {m['loc']}"})
     print(f"fetched {len(all_jobs)} postings")
@@ -330,7 +343,8 @@ def main():
         rec = {"company": j["company"], "title": j["title"], "loc": j["loc"], "url": j["url"], "first_seen": run_id,
                "last_seen": run_id, "remote": a["remote_state"] == "remote", "remote_state": a["remote_state"],
                "hot": hot, "gcs": gcs, "tier": tier, "source": j.get("source", j["company"]), "pct": a["pct"], "summary": a["summary"], "points": a["points"], "salary": a["salary"],
-               "reasons": a["reasons"], "detail_ok": bool(text) or j["kind"] == "linkedin"}
+               "reasons": a["reasons"], "evidence": a["evidence"], "rules": analyze.RULES,
+               "detail_ok": bool(text) or j["kind"] == "linkedin"}
         if old:
             rec["first_seen"] = old["first_seen"]
         seen[j["id"]] = rec

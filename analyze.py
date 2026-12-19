@@ -3,6 +3,8 @@
 Pure functions. No network. The percentage is a hand-tuned heuristic, not a statistic.
 """
 import re
+
+RULES = 2  # bump when the rules change so saved postings are scored again
 from datetime import datetime, timezone
 
 OTHER_LANGS = ["german", "french", "italian", "portuguese", "dutch", "polish", "japanese", "chinese",
@@ -12,21 +14,20 @@ _L = "|".join(OTHER_LANGS + ["spanish", "english"])
 LANG_WORD = re.compile(rf"\b({_L})\b", re.I)
 LANG_CUE = re.compile(r"fluen\w*|proficien\w*|native|business[- ]level|\bC1\b|\bC2\b|\bB2\b|written and spoken|required|mandatory|speak", re.I)
 
-REMOTE_STRONG = re.compile(r"fully remote|100% remote|work from home|home[- ]based|remote (position|role|opportunity|work|based|-based)|"
-                           r"this (is a )?remote|remote anywhere|\(remote\)|(location|work arrangement|work model|workplace|work type)[^.\n]{0,25}remote|"
-                           r"remote,? (us|u\.s|usa|united states)", re.I)
-HYBRID = re.compile(r"hybrid|\d\s*days? (per|a|each) week (on-?site|in[- ]office|in the office)|office[- ]based|"
+REMOTE_STRONG = re.compile(r"\b(fully remote|100% remote|work from home|home[- ]based|home office|remote[- ](position|role|opportunity|work|based)|"
+                           r"this (is a )?remote|remote anywhere|(location|work arrangement|work model|workplace|work type)[^.\n]{0,25}remote|"
+                           r"remote,? (us|u\.s|usa|united states))\b|\(remote\)", re.I)
+HYBRID = re.compile(r"\bhybrid\b|\d\s*days? (per|a|each) week (on-?site|in[- ]office|in the office)|(?<!home )office[- ]based|"
                     r"on-?site (role|position|presence|required|only)|in[- ]office (role|position|required)", re.I)
 SPONSOR_NO = re.compile(r"unable to (provide |offer )?(visa )?sponsor|not (be )?(able to )?(provide|offer|support|sponsor)[^.\n]{0,20}sponsorship|"
                         r"(will|does|do) not (provide |offer )?(visa )?sponsor|without (the need for |requiring )?(visa )?sponsorship|"
                         r"no (visa )?sponsorship|not eligible for (visa )?sponsorship|not offer(ing)? (visa|work permit)", re.I)
-AUTH_SOFT = re.compile(r"(must|need to) be (legally )?(authorized|eligible|permitted) to work|authorized to work (in|for)|right to work|"
+AUTH_SOFT = re.compile(r"(must|need to) be (legally )?(authorized|eligible|permitted) to work|authorized to work (in|for)|(have|has) the right to work|"
                        r"work authorization|eligible to work", re.I)
-SPONSOR_YES = re.compile(r"(visa|immigration) sponsorship (is )?(available|offered|provided)|we (can |will )?sponsor|relocation (assistance|support|package|benefits? (are|is) (available|provided))|"
-                         r"sponsorship (is )?(available|offered)", re.I)
+SPONSOR_YES = re.compile(r"(visa|immigration) sponsorship (is )?(available|offered|provided)|we (can |will )?sponsor\b|sponsorship (is )?(available|offered)", re.I)
 REGION_LOCK = re.compile(r"must (reside|live|be (located|based)) (in|within) (the )?(u\.?s|united states|canada|uk|eu|europe)|"
-                         r"(us|u\.s\.|uk)[- ]based|within the (u\.?s|united states)|remote anywhere in the (u\.?s|united states)", re.I)
-WIDE_OK = re.compile(r"latin america|latam|panam|worldwide|anywhere in the world|global remote", re.I)
+                         r"\b(us|u\.s\.|uk)[- ]based\b|within the (u\.?s|united states)|remote anywhere in the (u\.?s|united states)", re.I)
+WIDE_OK = re.compile(r"latin america|\blatam\b|\bpanam|anywhere in the world|global remote", re.I)
 YEARS = re.compile(r"(\d{1,2})\s*\+?\s*(?:(?:-|–|to)\s*(\d{1,2}))?\s*\+?\s*years?[^.\n]{0,70}(?:experience|background|exposure|working)|"
                    r"(?:experience|background)[^.\n]{0,50}?(\d{1,2})\s*\+?\s*years?", re.I)
 TRAVEL = re.compile(r"(\d{1,3})\s*%\s*(?:of (?:the )?time )?(?:travel|traveling)|travel[^.\n]{0,25}?(\d{1,3})\s*%", re.I)
@@ -53,6 +54,13 @@ def _num(s):
     return int(re.sub(r"[.,]", "", s))
 
 
+def _hit(rx, text):
+    m = rx.search(text)
+    if not m:
+        return None
+    return re.sub(r"\s+", " ", text[max(0, m.start() - 70):m.end() + 70]).strip()
+
+
 def _summary(text):
     m = SECTION.search(text)
     body = text[m.end():] if m else text
@@ -77,12 +85,10 @@ def analyze(title, text, listing_remote, loc, profile, posted=None, today=None):
         reasons.append(f"{n:+d} {why}")
 
     # remote
-    hybrid = bool(HYBRID.search(t))
-    strong = bool(REMOTE_STRONG.search(t))
-    if listing_remote or strong:
-        state = "hybrid" if hybrid and not listing_remote else "remote"
-    else:
-        state = "hybrid" if hybrid else "unknown"
+    hybrid_ev, strong_ev = _hit(HYBRID, t), _hit(REMOTE_STRONG, t)
+    hybrid, strong = bool(hybrid_ev), bool(strong_ev)
+    ev = {"remote": hybrid_ev or strong_ev or ("ubicación del portal" if listing_remote else None)}
+    state = "hybrid" if hybrid else ("remote" if strong or listing_remote else "unknown")
     if state == "remote":
         add(6, "remoto"); points.append("Remoto confirmado")
     elif state == "hybrid":
@@ -110,14 +116,15 @@ def analyze(title, text, listing_remote, loc, profile, posted=None, today=None):
         add(-16, f"pide {years} años"); points.append(f"Pide {years} años (muy por encima)")
 
     # sponsorship
-    sp_no, sp_soft, sp_yes = bool(SPONSOR_NO.search(t)), bool(AUTH_SOFT.search(t)), bool(SPONSOR_YES.search(t))
-    wide = bool(WIDE_OK.search(t + " " + (loc or "")))
-    lock = bool(REGION_LOCK.search(t))
+    sp_no_ev, sp_soft_ev, sp_yes_ev = _hit(SPONSOR_NO, t), _hit(AUTH_SOFT, t), _hit(SPONSOR_YES, t)
+    wide_ev, lock_ev = _hit(WIDE_OK, t + " " + (loc or "")), _hit(REGION_LOCK, t)
+    sp_no, sp_soft, sp_yes, wide, lock = map(bool, (sp_no_ev, sp_soft_ev, sp_yes_ev, wide_ev, lock_ev))
+    ev["sponsor"] = sp_no_ev or sp_yes_ev or wide_ev or sp_soft_ev or lock_ev
     if p.get("needs_sponsorship", True):
-        if sp_yes:
-            add(10, "ofrece patrocinio o reubicación"); points.append("Ofrece patrocinio o reubicación")
-        elif sp_no:
+        if sp_no:
             add(-24, "no patrocina visa"); points.append("NO patrocina visa")
+        elif sp_yes:
+            add(10, "ofrece patrocinio"); points.append("Ofrece patrocinio o reubicación")
         elif wide:
             add(12, "abierto a LATAM o global"); points.append("Menciona LATAM o global")
         elif sp_soft or lock:
@@ -191,4 +198,4 @@ def analyze(title, text, listing_remote, loc, profile, posted=None, today=None):
     if l2g:
         points.append("Soporte de 2do nivel o global")
     return {"tier": tier, "l2g": l2g, "remote_state": state, "years": years, "salary": salary, "langs": sorted(langs), "age": age,
-            "pct": pct, "points": points, "reasons": reasons, "summary": _summary(t)}
+            "pct": pct, "points": points, "reasons": reasons, "summary": _summary(t), "evidence": ev}

@@ -213,15 +213,17 @@ def fetch_detail(job):
 
 def score(j, text, posted, run_id, old=None):
     """The saved record for one posting, scored from its full text."""
-    a = analyze.analyze(j["title"], text, j["remote"], j["loc"], CFG["profile"], posted)
+    a = analyze.analyze(j["title"], text, j["remote"], j["loc"], CFG["profile"], posted, lab_company=j["kind"] != "linkedin")
     gcs = bool(GCS.search(j["title"]))
     tier = a["tier"] if not (gcs and a["tier"] == "C") else "B"
-    hot = (tier == "A" and a["pct"] >= CFG.get("alert_min_pct", 22)) or (tier == "B" and j["kind"] != "linkedin" and a["pct"] >= CFG.get("alert_min_pct_b", 15))
+    hot = not a["blocker"] and a["domain"] not in ("no_lab", "lab_rel") and (a["role"] == "soporte" or (a["role"] == "consultoria" and tier == "A")) and ((tier == "A" and a["pct"] >= CFG.get("alert_min_pct", 22)) or
+                                       (tier == "B" and j["kind"] != "linkedin" and a["pct"] >= CFG.get("alert_min_pct_b", 15)))
     return {"company": j["company"], "title": j["title"], "loc": j["loc"], "url": j["url"],
             "first_seen": old["first_seen"] if old else run_id, "last_seen": run_id,
             "remote": a["remote_state"] == "remote", "remote_state": a["remote_state"],
             "hot": hot, "gcs": gcs, "tier": tier, "source": j.get("source", j["company"]), "pct": a["pct"], "summary": a["summary"],
             "points": a["points"], "salary": a["salary"], "reasons": a["reasons"], "evidence": a["evidence"], "rules": analyze.RULES,
+            "domain": a["domain"], "role": a["role"], "blocker": a["blocker"], "text": text, "posted": posted,
             "detail_ok": bool(text) or j["kind"] == "linkedin"}
 
 
@@ -250,7 +252,7 @@ def needs_retry(rec):
 
 def title_ok(job):
     t = job["title"]
-    return bool(SUPPORT.search(t)) and not BAD.search(t)
+    return bool(SUPPORT.search(t) or analyze.CONSULT_TITLE.search(t)) and not BAD.search(t)
 
 
 def is_applied(job):
@@ -365,18 +367,30 @@ def main():
         if old and not needs_retry(old):
             old["last_seen"] = run_id
             continue
-        if fetched >= cap:
+        if old and old.get("detail_ok") and old.get("text"):
+            text, posted = old["text"], old.get("posted")
+        elif fetched >= cap:
             if old:
                 old["last_seen"] = run_id
             continue
-        fetched += 1
-        text, posted = fetch_detail(j)
+        else:
+            fetched += 1
+            text, posted = fetch_detail(j)
+            if old and old.get("detail_ok") and not text:
+                old["last_seen"] = run_id
+                continue
         rec = score(j, text, posted, run_id, old)
         seen[j["id"]] = rec
         hot = rec["hot"]
         if hot and not old and os.environ.get("SKIP_FIRST_RUN_ALERTS") != "1":
             new_hot.append(rec)
     print(f"analyzed {fetched} new postings (cap {cap})")
+    mine = set(CFG["profile"].get("languages", ["english", "spanish"]))
+    for rec in seen.values():
+        if "blocker" not in rec:
+            rec["blocker"] = analyze.blocker(rec["title"], rec.get("text") or "", rec["loc"], rec.get("remote_state"), mine)[0]
+        if rec.get("last_seen") != run_id:
+            rec.pop("text", None)
     apps = mail.fetch_applications() if runner != "pc" else []
     mark_applications(seen, apps)
     print(f"  application emails: {len(apps)}, postings marked: {sum(1 for r in seen.values() if r.get('app'))}", flush=True)

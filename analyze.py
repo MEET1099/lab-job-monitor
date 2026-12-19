@@ -4,7 +4,7 @@ Pure functions. No network. The percentage is a hand-tuned heuristic, not a stat
 """
 import re
 
-RULES = 2  # bump when the rules change so saved postings are scored again
+RULES = 3  # bump when the rules change so saved postings are scored again
 from datetime import datetime, timezone
 
 OTHER_LANGS = ["german", "french", "italian", "portuguese", "dutch", "polish", "japanese", "chinese",
@@ -13,6 +13,69 @@ OTHER_LANGS = ["german", "french", "italian", "portuguese", "dutch", "polish", "
 _L = "|".join(OTHER_LANGS + ["spanish", "english"])
 LANG_WORD = re.compile(rf"\b({_L})\b", re.I)
 LANG_CUE = re.compile(r"fluen\w*|proficien\w*|native|business[- ]level|\bC1\b|\bC2\b|\bB2\b|written and spoken|required|mandatory|speak", re.I)
+
+LANG_SOFT = re.compile(r"\bplus\b|preferred|advantage|nice to have|desirable|bonus|beneficial|asset|optional", re.I)
+LANG_NAMES = {"french": "francés", "german": "alemán", "portuguese": "portugués", "italian": "italiano", "dutch": "neerlandés",
+              "czech": "checo", "polish": "polaco", "chinese": "chino", "russian": "ruso", "japanese": "japonés", "korean": "coreano",
+              "thai": "tailandés", "arabic": "árabe", "greek": "griego", "swedish": "sueco", "danish": "danés", "norwegian": "noruego",
+              "finnish": "finés", "hungarian": "húngaro", "turkish": "turco", "hebrew": "hebreo", "vietnamese": "vietnamita",
+              "hindi": "hindi", "mandarin": "mandarín"}
+LANG_MENU = re.compile(rf"\b(?:(?:{_L})\s+){{1,}}(?:{_L})\b", re.I)
+SCRIPTS = {"chinese": r"[\u3400-\u9fff]", "japanese": r"[\u3040-\u30ff]", "korean": r"[\uac00-\ud7af]", "russian": r"[\u0400-\u04ff]",
+           "thai": r"[\u0e00-\u0e7f]", "arabic": r"[\u0600-\u06ff]"}
+STOPWORDS = {"english": "the and to of for with you we are our will is in",
+             "spanish": "el la los las y para con que una del por es en",
+             "french": "le les des du et pour avec une vous nous est dans sur",
+             "german": "und der die das mit für ist wir sie nicht ein eine zu",
+             "portuguese": "não para com uma você são também os das nossa",
+             "italian": "il della che per con sono gli una nel delle",
+             "dutch": "het een van en voor met zijn wij jij naar",
+             "czech": "je se na pro ve že jsou nebo také",
+             "polish": "się jest oraz dla jak będzie przez"}
+FAR_TZ = re.compile(r"\b(china|beijing|shanghai|shenzhen|guangzhou|hong kong|taiwan|taipei|japan|tokyo|osaka|korea|seoul|india|bengaluru|bangalore|"
+                    r"hyderabad|pune|chennai|mumbai|gurugram|gurgaon|noida|manesar|delhi|singapore|malaysia|kuala lumpur|penang|thailand|bangkok|"
+                    r"vietnam|ho chi minh|hanoi|philippines|manila|taguig|cebu|indonesia|jakarta|australia|sydney|melbourne|brisbane|perth|"
+                    r"new zealand|auckland|apac|asia[- ]pacific|anz)\b", re.I)
+FAR_HOURS = re.compile(r"\b(apac|asia[- ]pacific|aest|aedt|sgt|jst|ist|anz)\b[^.\n]{0,30}\b(time ?zones?|hours|business hours|shift)\b|"
+                       r"\b(time ?zones?|hours|shift)\b[^.\n]{0,30}\b(apac|asia[- ]pacific|aest|aedt|sgt|jst|anz)\b", re.I)
+
+
+def written_in(text):
+    """The language most of the text is written in, by script and then by common words."""
+    letters = re.findall(r"[^\W\d_]", text[:6000])
+    if not letters:
+        return None
+    for lang, rx in SCRIPTS.items():
+        if len(re.findall(rx, "".join(letters))) > 0.15 * len(letters):
+            return lang
+    words = re.findall(r"[^\W\d_]+", text[:6000].lower())
+    counts = {lang: sum(1 for w in words if w in set(sw.split())) for lang, sw in STOPWORDS.items()}
+    return max(counts, key=counts.get) if max(counts.values()) >= 15 else None
+
+
+def blocker(title, text, loc, state, mine):
+    """(reason, evidence) when the posting can't work for the user, else (None, None).
+    Reasons: a language they don't speak (required, in the title, or the text's own language),
+    or a remote job on Asian or Oceanian hours. European hours are fine."""
+    for m in LANG_WORD.finditer(title):
+        if m.group(1).lower() not in mine:
+            return "idioma", "título: " + m.group(0)
+    lang = written_in(text) if text.strip() else written_in(title)
+    if lang and lang not in mine:
+        return "idioma", "vacante escrita en " + LANG_NAMES.get(lang, lang)
+    req, body = set(), LANG_MENU.sub(" ", text)
+    for m in LANG_WORD.finditer(body):
+        near = body[max(0, m.start() - 60):m.end() + 60]
+        if LANG_CUE.search(near) and not LANG_SOFT.search(near):
+            req.add(m.group(1).lower())
+    if req - mine and not (req & (mine - {"english"})):
+        return "idioma", "pide " + ", ".join(LANG_NAMES.get(x, x) for x in sorted(req - mine))
+    if state == "remote":
+        m = FAR_TZ.search(title + " | " + (loc or "")) or FAR_HOURS.search(text)
+        if m:
+            return "horario", "Asia u Oceanía: " + m.group(0)
+    return None, None
+
 
 REMOTE_STRONG = re.compile(r"\b(fully remote|100% remote|work from home|home[- ]based|home office|remote[- ](position|role|opportunity|work|based)|"
                            r"this (is a )?remote|remote anywhere|(location|work arrangement|work model|workplace|work type)[^.\n]{0,25}remote|"
@@ -37,6 +100,79 @@ JUNIOR = re.compile(r"\b(associate|junior|entry|trainee|I|1)\b", re.I)
 SENIOR = re.compile(r"\b(senior|sr\.?|principal|lead|staff|III|IV)\b", re.I)
 L2G = re.compile(r"tier ?2|level 2|2nd level|second level|escalat|global (technical |customer |service |product )?support|\\bGCS\\b|technical assistance|remote (support|service)|global service|center of excellence|support center", re.I)
 SECTION = re.compile(r"(responsibilities|what you will do|what you'll do|your role|key duties|the role|job summary|position summary|how you will make an impact|in this role)[:\s]", re.I)
+
+
+# Field of the posting. Distinct terms count, a title hit counts three times.
+LAB_TERMS = re.compile(r"\b(laborator(?:y|ies|io)|lab|clinical chemistry|immunoassay|immunochemistry|hematology|haematology|coagulation|hemostasis|"
+                       r"urinalysis|microbiology|blood bank|transfusion|molecular|pcr|qpcr|sequenc(?:er|ing)|ngs|genomic|mass spec\w*|lc/?ms|"
+                       r"chromatograph\w*|hplc|spectro\w+|icp|elemental analysis|flow cytometr\w*|cytometer|analy[sz]ers?|assays?|reagents?|"
+                       r"specimens?|in vitro diagnostic\w*|ivd|point[- ]of[- ]care|core lab|cell culture|bioprocess|life sciences?|"
+                       r"cobas|alinity|atellica|dxi|unicel|bioinformatics|pathology|histology|lab automation|newborn screening|blood gas|"
+                       r"diagnostics|instruments?|microscop\w*|analyseurs?|laboratoire|laboratorio|laboratoř\w*|labordiagnostik)\b|"
+                       r"лаборатор\w*|анализатор\w*|實驗室|实验室|檢驗|检验|儀器|仪器|試劑|试剂|検査|分析装置", re.I)
+LAB_IT_TERMS = re.compile(r"\b(lis|laboratory information|lims|middleware|lab(?:oratory)? informatics|instrument (?:connectivity|interface)|"
+                          r"lab[- ]it|digital products?|navify|alin ?iq|cobas infinity|data ?manager|remote monitoring of (?:instruments|analy[sz]ers))\b", re.I)
+OFF_TERMS = re.compile(r"\b(radiolog\w*|imaging|mri|magnetic resonance|ct scanners?|computed tomography|ultrasound|x-ray|mammograph\w*|"
+                       r"pacs|dicom|modalit(?:y|ies)|nuclear medicine|fluoroscop\w*|radiation therapy|linac|"
+                       r"infusion pumps?|ventilators?|patient monitor\w*|anesthesia machines?|surgical robot\w*|endoscop\w*|orthopedic implants?|"
+                       r"insurance (?:agenc|carrier|polic|claim)\w*|accounts payable|payroll|travel (?:and|&) expense|deskside|end[- ]user computing|"
+                       r"saas customers|e-?commerce|banking)\b", re.I)
+
+
+def _terms(rx, title, text):
+    hits = {}
+    for m in rx.finditer(text):
+        hits.setdefault(m.group(0).lower(), 1)
+    for m in rx.finditer(title):
+        hits[m.group(0).lower()] = 3
+    return hits
+
+
+CONSULT = re.compile(r"\b(workflow (?:analysis|assessments?|design|consult\w*|optimi[sz]ation|solutions?)|lab(?:oratory)? (?:layout|design|planning|optimi[sz]ation|consult\w*)|"
+                     r"space planning|floor ?plan|throughput (?:analysis|modell?ing|simulation)|capacity planning|workload (?:analysis|assessment)|"
+                     r"(?:total )?lab(?:oratory)? automation (?:solutions?|consult\w*|design)|solution design|value (?:engineering|consult\w*)|"
+                     r"process (?:mapping|improvement)|lean|six sigma)\b", re.I)
+CONSULT_TITLE = re.compile(r"workflow|consult(?:ant|ing)|solutions? (?:specialist|consultant|design)|lab(?:oratory)? (?:design|planning|automation|optimi[sz]ation)|"
+                           r"automation (?:specialist|consultant)", re.I)
+
+
+TECH = re.compile(r"\b(troubleshoot\w*|repair\w*|hardware|instruments?|analy[sz]ers?|escalat\w*|hotline|remote (?:support|diagnos\w*|service)|"
+                  r"root cause|second[- ]level|2nd[- ]level|tier ?2|preventive maintenance|technical support)\b", re.I)
+APP = re.compile(r"\b(application (?:support|specialist|scientist|services)|assay (?:development|validation|performance)|method development|"
+                 r"customer training|train(?:ing)? customers|scientific support|clinical (?:application|education)|bioinformatic\w*|"
+                 r"data analysis|pipelines?)\b", re.I)
+OTHER_ROLE_TITLE = re.compile(r"applications?\b|bioinformatic|scientific support", re.I)
+
+
+def role(title, text):
+    """('consultoria' | 'otro_rol' | 'soporte', evidence).
+    consultoria: designing lab workflows, layouts and instrument choices.
+    otro_rol: application, scientific or bioinformatics work rather than instrument support. Needs positive evidence."""
+    text = text or ""
+    hits = _terms(CONSULT, title, text)
+    if CONSULT_TITLE.search(title) or sum(hits.values()) >= 3:
+        return "consultoria", ", ".join(sorted(hits, key=hits.get, reverse=True)[:4]) or title
+    m = OTHER_ROLE_TITLE.search(title)
+    if m:
+        return "otro_rol", "título: " + m.group(0)
+    app, tech = _terms(APP, title, text), _terms(TECH, title, text)
+    if sum(app.values()) >= 3 and sum(app.values()) > sum(tech.values()):
+        return "otro_rol", ", ".join(sorted(app, key=app.get, reverse=True)[:4])
+    return "soporte", ", ".join(sorted(tech, key=tech.get, reverse=True)[:4]) or None
+
+
+def domain(title, text, lab_company=False):
+    """('lab' | 'lab_it' | 'lab_rel' | 'no_lab' | 'sin_texto', evidence). lab_rel: a lab company's posting that barely mentions the lab, kept at low priority. Lab IT means software or IT that serves a laboratory."""
+    if len(text or "") < 300:
+        return "sin_texto", None
+    lab, it, off = (_terms(rx, title, text) for rx in (LAB_TERMS, LAB_IT_TERMS, OFF_TERMS))
+    nlab, nit, noff = sum(lab.values()), sum(it.values()), sum(off.values())
+    if noff > nlab + nit or (nlab + nit == 0 and not lab_company):
+        return "no_lab", ", ".join(sorted(off, key=off.get, reverse=True)[:4]) or "no menciona laboratorio"
+    if nlab + nit < 2:
+        return ("lab_rel", "empresa de laboratorio") if lab_company else ("no_lab", "no menciona laboratorio")
+    kind = "lab_it" if nit and nit * 2 >= nlab else "lab"
+    return kind, ", ".join(sorted({**lab, **it}, key={**lab, **it}.get, reverse=True)[:4])
 
 
 def clean(html):
@@ -72,7 +208,7 @@ def _summary(text):
     return out[:380]
 
 
-def analyze(title, text, listing_remote, loc, profile, posted=None, today=None):
+def analyze(title, text, listing_remote, loc, profile, posted=None, today=None, lab_company=False):
     t = text or ""
     low = t.lower()
     p = profile
@@ -192,10 +328,13 @@ def analyze(title, text, listing_remote, loc, profile, posted=None, today=None):
         elif age > 30:
             add(-6, "más de 30 días abierta"); points.append(f"Abierta hace {age} días")
 
+    dom, ev["domain"] = domain(title, t, lab_company)
+    rol, ev["role"] = role(title, t)
+    block, ev["blocker"] = blocker(title, t, loc, state, mine_l)
     pct = max(2, min(60, pct))
     l2g = bool(L2G.search(title + " " + t[:2500]))
     tier = "A" if state == "remote" else ("B" if l2g else "C")
     if l2g:
         points.append("Soporte de 2do nivel o global")
     return {"tier": tier, "l2g": l2g, "remote_state": state, "years": years, "salary": salary, "langs": sorted(langs), "age": age,
-            "pct": pct, "points": points, "reasons": reasons, "summary": _summary(t), "evidence": ev}
+            "pct": pct, "points": points, "reasons": reasons, "summary": _summary(t), "evidence": ev, "domain": dom, "role": rol, "blocker": block}

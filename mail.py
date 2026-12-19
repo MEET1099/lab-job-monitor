@@ -107,7 +107,8 @@ def fetch_applications():
         _, boxes = box.list()
         every = next((re.search(rb'"([^"]+)"$', b).group(1).decode() for b in boxes if b"\\All" in b), "INBOX")
         box.select(f'"{every}"', readonly=True)
-        _, data = box.search(None, "X-GM-RAW", '"' + APP_QUERY.replace('"', '\\"') + '"')
+        box.literal = APP_QUERY.encode("utf-8")
+        _, data = box.search("UTF-8", "X-GM-RAW")
         for num in (data[0] or b"").split():
             _, raw = box.fetch(num, "(RFC822)")
             msg = email.message_from_bytes(raw[0][1])

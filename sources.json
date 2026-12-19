@@ -1,5 +1,11 @@
 {
-  "phenom": [{"name": "Roche", "base": "https://careers.roche.com/global/en", "priority": true}],
+  "phenom": [
+    {
+      "name": "Roche",
+      "base": "https://careers.roche.com/global/en",
+      "priority": true
+    }
+  ],
   "workday": [
     {
       "name": "Roche",
@@ -82,10 +88,13 @@
     "customer service engineer",
     "troubleshooting",
     "instrument support",
-    "associate support specialist"
+    "associate support specialist",
+    "workflow consultant",
+    "laboratory workflow",
+    "lab automation specialist"
   ],
   "support_title": "technical (support|assistance)|remote (support|service)|customer (technical )?support|\\bGCS\\b|help ?desk|service desk|escalation|tier ?2|level 2|2nd level|product support|global (technical |customer |service )?support|customer care|technical services? (partner|specialist|engineer)|support (engineer|specialist|scientist)",
-  "bad_title": "sales|account manager|marketing|finance|legal|intern\\b|trainee|director|attorney|buyer|payroll|software engineer|data scientist|field service|field support|field application|application (specialist|consultant|scientist)|clinical (specialist|application)|\\bIT\\b|security|network|manager|architect|analyst|project|product (owner|manager)|writer|administrator",
+  "bad_title": "sales|account manager|marketing|finance|legal|intern\\b|trainee|director|attorney|buyer|payroll|software engineer|data scientist|field service|field support|field application|application (specialist|consultant|scientist)|clinical (specialist|application)|\\bIT\\b|security|network|manager|architect|analyst|project|product (owner|manager)|writer|administrator|vendor|accounts|people support|\\bT&E\\b|expense|\\bHR\\b",
   "lab_hint": "molecular|PCR|NGS|sequenc|diagnos|hematolog|haemat|coagul|immuno|chemistry|analyzer|laborator|cobas|atellica|alinity|pathology|mass spec|SCIEX|Beckman|Cepheid",
   "html": [
     {
@@ -178,7 +187,7 @@
       "5800"
     ],
     "open_to_travel": true,
-    "years_note": "BMA Group Global desde abril 2025 (unos 1.7 años) más pasantías en 2023 y 2024"
+    "years_note": "Desde abril 2025 (unos 1.7 años) más pasantías en 2023 y 2024"
   },
   "alert_min_pct": 22,
   "applied": [

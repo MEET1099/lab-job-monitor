@@ -168,7 +168,7 @@ const J=DATA.jobs;
 const $=s=>document.querySelector(s);
 const NOW=Date.parse(DATA.updated||new Date().toISOString());
 const S={tier:"ALL",q:"",src:"",min:0,ord:"score",sel:null};
-const TIERS=[["ALL","Todas"],["N","Sin ver"],["A","Remotas"],["B","2do nivel o global"],["C","Otras"],["S","Guardadas"],["X","Aplicadas"]];
+const TIERS=[["ALL","Todas"],["N","Sin ver"],["A","Remotas"],["B","2do nivel o global"],["C","Otras"],["K","Consultoría"],["R","Relacionadas"],["S","Guardadas"],["X","Aplicadas"]];
 const STAR=(function(){try{return JSON.parse(localStorage.getItem("jw_star")||"[]")}catch(e){return[]}})();
 function saveStar(){try{localStorage.setItem("jw_star",JSON.stringify(STAR))}catch(e){}}
 const isStar=u=>STAR.indexOf(u)>=0;
@@ -176,7 +176,7 @@ const MARK=(function(){try{return JSON.parse(localStorage.getItem("jw_mark")||"{
 function saveMark(){try{localStorage.setItem("jw_mark",JSON.stringify(MARK))}catch(e){}}
 function status(j){if(j.app)return j.app.status;return MARK[j.url]==="applied"?"applied":MARK[j.url]?"seen":"new"}
 const done=j=>{const s=status(j);return s==="applied"||s==="rejected"};
-function inTier(j,k){return k==="ALL"||(k==="S"?isStar(j.url):k==="N"?status(j)==="new":k==="X"?done(j):j.tier===k)}
+function inTier(j,k){return k==="ALL"||(k==="S"?isStar(j.url):k==="N"?status(j)==="new":k==="X"?done(j):k==="K"?j.role==="consultoria":k==="R"?j.domain==="lab_rel":j.tier===k&&j.domain!=="lab_rel")}
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const age=j=>j.first_seen?Math.max(0,(NOW-Date.parse(j.first_seen))/864e5):99;
 function ago(j){const d=Math.floor(age(j));return d<=0?"Hoy":d===1?"Ayer":"Hace "+d+" días"}
@@ -214,7 +214,7 @@ function tags(j){
 function rows(){
  const q=S.q.toLowerCase();
  return J.filter(j=>inTier(j,S.tier)&&(!S.src||j.source===S.src)&&j.pct>=S.min&&(!q||(j.company+" "+j.title+" "+j.loc).toLowerCase().includes(q)))
-  .sort((a,b)=>(b.live-a.live)||(done(a)-done(b))||(S.ord==="new"?(age(a)-age(b))||(b.pct-a.pct):(b.pct-a.pct)));
+  .sort((a,b)=>(b.live-a.live)||(done(a)-done(b))||((a.domain==="lab_rel")-(b.domain==="lab_rel"))||(S.ord==="new"?(age(a)-age(b))||(b.pct-a.pct):(b.pct-a.pct)));
 }
 function spark(){
  const c=[];for(let i=0;i<14;i++)c.push(0);
@@ -223,8 +223,8 @@ function spark(){
  return '<svg class="spark" viewBox="0 0 70 24" aria-hidden="true">'+c.map((v,i)=>{const h=Math.max(1.5,v/m*22);return '<rect x="'+(i*5)+'" y="'+(24-h)+'" width="3.5" height="'+h+'" rx="1"/>'}).join("")+'</svg>';
 }
 function kpis(){
- const A=J.filter(j=>j.tier==="A").length,B=J.filter(j=>j.tier==="B").length,N=J.filter(j=>age(j)<=7).length;
- const best=J.slice().sort((a,b)=>b.pct-a.pct)[0];
+ const A=J.filter(j=>inTier(j,"A")).length,B=J.filter(j=>inTier(j,"B")).length,N=J.filter(j=>age(j)<=7).length;
+ const best=J.filter(j=>j.domain!=="lab_rel").sort((a,b)=>b.pct-a.pct)[0];
  $("#kpis").innerHTML=
   '<button class="kpi" data-a="tier" data-v="A"><span>Remotas</span><b>'+A+'</b><small>100% desde casa</small></button>'+
   '<button class="kpi" data-a="tier" data-v="B"><span>2do nivel o global</span><b>'+B+'</b><small>Presenciales o híbridas</small></button>'+
@@ -244,6 +244,9 @@ function row(j){
  if(age(j)<=3)ch.push('<span class="ch nw">Nueva</span>');
  if(j.tier==="A")ch.push('<span class="ch rm">Remota</span>');else if(st==="hybrid")ch.push('<span class="ch">Híbrida</span>');
  if(j.tier==="B")ch.push('<span class="ch l2">2do nivel o global</span>');
+ if(j.domain==="lab_it")ch.push('<span class="ch">IT de laboratorio</span>');
+ if(j.role==="consultoria")ch.push('<span class="ch l2">Consultoría</span>');
+ if(j.domain==="lab_rel")ch.push('<span class="ch">Relacionada</span>');
  if(isStar(j.url))ch.push('<span class="ch l2">Guardada</span>');
  const s=status(j);if(s==="applied")ch.push('<span class="ch ap">Aplicada</span>');else if(s==="rejected")ch.push('<span class="ch rj">Descartada</span>');
  if(!j.live)ch.push('<span class="ch">Cerrada</span>');
@@ -256,7 +259,7 @@ function row(j){
 }
 function list(){
  const r=rows();
- $("#cnt").textContent=r.length+(r.length===1?" vacante":" vacantes");
+ $("#cnt").textContent=r.length+(r.length===1?" vacante":" vacantes")+(DATA.off?" · "+DATA.off+" fuera de laboratorio ocultas":"")+(DATA.other?" · "+DATA.other+" de otros roles ocultas":"")+(DATA.block?" · "+DATA.block+" por idioma u horario ocultas":"");
  $("#list").innerHTML=r.length?r.map(row).join(""):'<div class="empty">Ninguna vacante coincide con estos filtros.<br><button data-a="clear">Quitar filtros</button></div>';
 }
 function detail(){
@@ -361,14 +364,24 @@ def build():
     jobs = list(state["jobs"].values())
     latest = max((j.get("last_seen", "") for j in jobs), default="")
     out = []
-    for j in jobs:
+    def why_hidden(j):
+        if j.get("domain") == "no_lab":
+            return "off"
+        if j.get("role") == "otro_rol":
+            return "other"
+        return "block" if j.get("blocker") else None
+    hidden = [why_hidden(j) for j in jobs]
+    off, other, block = (hidden.count(k) for k in ("off", "other", "block"))
+    for j, h in zip(jobs, hidden):
+        if h:
+            continue
         out.append({"company": j.get("company", ""), "title": j.get("title", ""), "loc": j.get("loc", ""), "url": j.get("url", ""),
                     "pct": j.get("pct", 0), "tier": j.get("tier", "C"), "remote": bool(j.get("remote")),
                     "remote_state": j.get("remote_state", ""), "gcs": bool(j.get("gcs")), "salary": j.get("salary") or "",
                     "summary": j.get("summary", ""), "points": j.get("points", []), "reasons": j.get("reasons", []),
                     "first_seen": j.get("first_seen", ""), "source": j.get("source", j.get("company", "")),
-                    "app": j.get("app"), "live": j.get("last_seen", "") == latest})
-    data = {"updated": latest or "", "jobs": out}
+                    "app": j.get("app"), "domain": j.get("domain", ""), "role": j.get("role", "soporte"), "live": j.get("last_seen", "") == latest})
+    data = {"updated": latest or "", "jobs": out, "off": off, "other": other, "block": block}
     os.makedirs(os.path.join(HERE, "docs"), exist_ok=True)
     html = PAGE.replace("__DATA__", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
     open(os.path.join(HERE, "docs", "index.html"), "w", encoding="utf-8").write(html)

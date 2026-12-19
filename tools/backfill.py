@@ -27,22 +27,27 @@ def job_for(jid, rec):
     return None
 
 
-state = watch.load_state()
-seen = state["jobs"]
-done = 0
-for jid, rec in list(seen.items()):
-    if not watch.needs_retry(rec):
-        continue
-    j = job_for(jid, rec)
-    if not j:
-        print(f"skip {jid[:60]}: id is not enough to read it again")
-        continue
-    text, posted = watch.fetch_detail(j)
-    new = watch.score(j, text, posted, rec["last_seen"], rec)
-    new["hot"] = rec.get("hot", False) or new["hot"]
-    if new["detail_ok"] or not rec.get("detail_ok"):
-        seen[jid] = new
-        done += 1
-    print(f"{'ok ' if new['detail_ok'] else 'NO '} {rec['company']}: {rec['title'][:50]} | {new['remote_state']} | {len(text)} chars")
-json.dump(state, open(watch.STATE, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
-print(f"re-scored {done}")
+def main():
+    state = watch.load_state()
+    seen = state["jobs"]
+    done = 0
+    for jid, rec in list(seen.items()):
+        if not watch.needs_retry(rec):
+            continue
+        j = job_for(jid, rec)
+        if not j:
+            print(f"skip {jid[:60]}: id is not enough to read it again")
+            continue
+        text, posted = watch.fetch_detail(j)
+        new = watch.score(j, text, posted, rec["last_seen"], rec)
+        new["hot"] = rec.get("hot", False) or new["hot"]
+        if new["detail_ok"] or not rec.get("detail_ok"):
+            seen[jid] = new
+            done += 1
+        print(f"{'ok ' if new['detail_ok'] else 'NO '} {rec['company']}: {rec['title'][:50]} | {new['remote_state']} | {len(text)} chars")
+    json.dump(state, open(watch.STATE, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    print(f"re-scored {done}")
+
+
+if __name__ == "__main__":
+    main()

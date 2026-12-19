@@ -6,14 +6,14 @@
    "loc": "Pleasanton, California, United States of America",
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Pleasanton/Senior-Specialist---Bioinformatics--Global-Customer-Support-Molecular-Labs-_202610-127801-3",
    "first_seen": "2026-12-16T23:00:04.735769+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "hybrid",
    "hot": false,
    "gcs": true,
    "tier": "B",
    "source": "Roche",
-   "pct": 13,
+   "pct": 8,
    "summary": "Tier-2 Technical Escalation & On-Market Support : Delivering Tier-2 hotline support to reduce system downtime and drive rapid resolution of issues. Applies deep technical expertise in assay performance, troubleshooting, and domain practices to offer guidance and direction across cross-functional teams.",
    "points": [
     "Híbrido o presencial (no es 100% remoto)",
@@ -23,10 +23,25 @@
     "Conoces la plataforma: Roche",
     "Viaje 25%",
     "Salario USD 90,800 a 168,600",
-    "Publicada hace 2 días",
     "Soporte de 2do nivel o global"
    ],
-   "salary": "USD 90,800 a 168,600"
+   "salary": "USD 90,800 a 168,600",
+   "reasons": [
+    "-6 híbrido o presencial",
+    "-10 pide 5 años",
+    "-5 patrocinio no mencionado",
+    "+8 palabras clave",
+    "+6 plataformas que ya manejas",
+    "+5 GCS",
+    "-8 título senior",
+    "+3 reciente"
+   ],
+   "evidence": {
+    "remote": "Requirements Location: The employee will be located in Pleasanton (hybrid with Santa Clara, CA). Must be able to work onsite in our Pleasanto",
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
   },
   "Roche:202608-121363": {
    "company": "Roche",
@@ -34,7 +49,7 @@
    "loc": "Taipei, Taipei City, Taiwan",
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Taipei/Technical-Support-Engineer---Core-Lab-North-1_202608-121363",
    "first_seen": "2026-12-16T23:00:04.735769+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": true,
@@ -50,10 +65,24 @@
     "Palabras clave: Roche, diagnostic",
     "Conoces la plataforma: Roche",
     "Turnos, fines de semana o guardias",
-    "Abierta hace 61 días",
+    "Abierta hace 64 días",
     "Soporte de 2do nivel o global"
    ],
-   "salary": null
+   "salary": null,
+   "reasons": [
+    "+10 pide 2 años (tienes ~2)",
+    "-5 patrocinio no mencionado",
+    "+4 palabras clave",
+    "+6 plataformas que ya manejas",
+    "+5 título junior",
+    "-6 más de 30 días abierta"
+   ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
   },
   "Roche:202610-127773": {
    "company": "Roche",
@@ -61,7 +90,7 @@
    "loc": "Petaling Jaya, Selangor, Malaysia",
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Petaling-Jaya/Customer-Support-Partner--Application-_202610-127773-1",
    "first_seen": "2026-12-16T23:00:04.735769+00:00",
-   "last_seen": "2026-12-17T17:55:37.849068+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": true,
@@ -78,7 +107,19 @@
     "Conoces la plataforma: Roche",
     "Soporte de 2do nivel o global"
    ],
-   "salary": null
+   "salary": null,
+   "reasons": [
+    "+10 pide 1 años (tienes ~2)",
+    "-5 patrocinio no mencionado",
+    "+6 palabras clave",
+    "+6 plataformas que ya manejas"
+   ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
   },
   "Roche:202612-130889": {
    "company": "Roche",
@@ -86,7 +127,7 @@
    "loc": "Taipei, Taipei City, Taiwan",
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Taipei/Technical-Support-Engineer---Central-CL--_202612-130889",
    "first_seen": "2026-12-16T23:00:04.735769+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": true,
@@ -103,7 +144,19 @@
     "Conoces la plataforma: Roche",
     "Soporte de 2do nivel o global"
    ],
-   "salary": null
+   "salary": null,
+   "reasons": [
+    "+10 pide 2 años (tienes ~2)",
+    "-5 patrocinio no mencionado",
+    "+4 palabras clave",
+    "+6 plataformas que ya manejas"
+   ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
   },
   "Roche:202612-131736": {
    "company": "Roche",
@@ -111,7 +164,7 @@
    "loc": "Petaling Jaya, Selangor, Malaysia",
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Petaling-Jaya/T-E-User-Services---Support-Specialist---Japanese-Speaker_202612-131736",
    "first_seen": "2026-12-16T23:00:04.735769+00:00",
-   "last_seen": "2026-12-17T15:04:07.433705+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": false,
@@ -126,7 +179,20 @@
     "Palabras clave: Roche",
     "Conoces la plataforma: Roche"
    ],
-   "salary": null
+   "salary": null,
+   "reasons": [
+    "+4 no pide años",
+    "-5 patrocinio no mencionado",
+    "+2 palabras clave",
+    "+6 plataformas que ya manejas",
+    "+3 reciente"
+   ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
   },
   "Roche:202612-131780": {
    "company": "Roche",
@@ -160,23 +226,37 @@
    "loc": "Sabana Norte, San Jose, Costa Rica",
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/San-Jose-Costa-Rica/AP-Vendor-Support-Specialist_202612-131158-1",
    "first_seen": "2026-12-16T23:00:04.735769+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": false,
    "gcs": false,
    "tier": "C",
    "source": "Roche",
-   "pct": 31,
+   "pct": 36,
    "summary": "With your dedicated work, you contribute continuously to the improvement of the performance of Roche. Prepare and share knowledge base documents in timely manner or for the requested deadline Employees are responsible for performing their duties in line with the SHE (Safety, Security, Health and Environmental Protection) Guidelines and the applicable law.",
    "points": [
     "No dice remoto en el texto",
     "Pide 1 años de experiencia",
     "Patrocinio no mencionado",
     "Palabras clave: Roche",
-    "Conoces la plataforma: Roche"
+    "Conoces la plataforma: Roche",
+    "Publicada hace 1 días"
    ],
-   "salary": null
+   "salary": null,
+   "reasons": [
+    "+10 pide 1 años (tienes ~2)",
+    "-5 patrocinio no mencionado",
+    "+2 palabras clave",
+    "+6 plataformas que ya manejas",
+    "+8 publicada hace pocos días"
+   ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
   },
   "Roche:202612-131895": {
    "company": "Roche",
@@ -230,7 +310,7 @@
    "loc": "Marlborough, MA, United States",
    "url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12765",
    "first_seen": "2026-12-16T23:00:04.735769+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": true,
@@ -247,7 +327,18 @@
     "Salario USD 62,300 a 97,400",
     "Soporte de 2do nivel o global"
    ],
-   "salary": "USD 62,300 a 97,400"
+   "salary": "USD 62,300 a 97,400",
+   "reasons": [
+    "+10 pide 2 años (tienes ~2)",
+    "-5 patrocinio no mencionado",
+    "+4 palabras clave"
+   ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
   },
   "Hologic:12803": {
    "company": "Hologic",
@@ -255,24 +346,37 @@
    "loc": "San Diego, CA, United States",
    "url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12803",
    "first_seen": "2026-12-16T23:00:04.735769+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "hybrid",
    "hot": true,
    "gcs": false,
    "tier": "B",
    "source": "Hologic",
-   "pct": 42,
+   "pct": 27,
    "summary": "Provide troubleshooting and technical support for molecular diagnostic instruments, software, reagents, and LIS/connectivity solutions. Support customers and internal stakeholders through phone and email communications.",
    "points": [
     "Híbrido o presencial (no es 100% remoto)",
     "Pide 2 años de experiencia",
-    "Ofrece patrocinio o reubicación",
+    "Patrocinio no mencionado",
     "Palabras clave: LIS, connectivity, diagnostic, molecular",
     "Salario USD 73,500 a 81,850",
     "Soporte de 2do nivel o global"
    ],
-   "salary": "USD 73,500 a 81,850"
+   "salary": "USD 73,500 a 81,850",
+   "reasons": [
+    "-6 híbrido o presencial",
+    "+10 pide 2 años (tienes ~2)",
+    "-5 patrocinio no mencionado",
+    "+8 palabras clave",
+    "+5 título junior"
+   ],
+   "evidence": {
+    "remote": "alist I Job ID: 12803 Location: San Diego, CA Work Arrangement: Hybrid (3 days onsite per week) Relocation Assistance: Not Available Why",
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
   },
   "Revvity:/job/yokohama/senior-customer-support-engineer-spotfire-and-signals/20539/100063043456": {
    "company": "Revvity",
@@ -280,7 +384,7 @@
    "loc": "",
    "url": "https://jobs.revvity.com/job/yokohama/senior-customer-support-engineer-spotfire-and-signals/20539/100063043456",
    "first_seen": "2026-12-16T23:00:04.735769+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": true,
    "remote_state": "remote",
    "hot": false,
@@ -296,7 +400,21 @@
     "Pide idioma: japanese",
     "Palabras clave: Python, network"
    ],
-   "salary": null
+   "salary": null,
+   "reasons": [
+    "+6 remoto",
+    "-3 pide 3 años",
+    "-5 patrocinio no mencionado",
+    "-25 idioma que no hablas",
+    "+4 palabras clave",
+    "-8 título senior"
+   ],
+   "evidence": {
+    "remote": "ation with global Support, Product, and Engineering teams. This is a fully remote position, with occasional travel to a local office for team meetings,",
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
   },
   "Revvity:/job/sacramento/customer-support-engineer/20539/102245860288": {
    "company": "Revvity",
@@ -304,7 +422,7 @@
    "loc": "",
    "url": "https://jobs.revvity.com/job/sacramento/customer-support-engineer/20539/102245860288",
    "first_seen": "2026-12-16T23:00:04.735769+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": false,
@@ -320,7 +438,18 @@
     "Palabras clave: chromatography, network, troubleshoot",
     "Viaje 70%"
    ],
-   "salary": null
+   "salary": null,
+   "reasons": [
+    "-10 pide 5 años",
+    "-5 patrocinio no mencionado",
+    "+6 palabras clave"
+   ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
   },
   "BD:/en/job/kuala-lumpur/technical-support-specialist/159/104327001296": {
    "company": "BD",
@@ -328,23 +457,34 @@
    "loc": "",
    "url": "https://jobs.bd.com/en/job/kuala-lumpur/technical-support-specialist/159/104327001296",
    "first_seen": "2026-12-16T23:00:04.735769+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": true,
    "gcs": false,
    "tier": "B",
    "source": "BD",
-   "pct": 21,
+   "pct": 26,
    "summary": "--- Job Responsibilities** * Provide technical support and guidance to end-users via phone, email, and chat for hardware, software, and network-related issues. * Diagnose and resolve technical problems efficiently, escalating complex issues to appropriate teams when necessary.",
    "points": [
     "No dice remoto en el texto",
     "Pide 1 años de experiencia",
-    "Exige autorización de trabajo en el país",
+    "Patrocinio no mencionado",
     "Palabras clave: connectivity, hardware, network",
     "Soporte de 2do nivel o global"
    ],
-   "salary": null
+   "salary": null,
+   "reasons": [
+    "+10 pide 1 años (tienes ~2)",
+    "-5 patrocinio no mencionado",
+    "+6 palabras clave"
+   ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
   },
   "BD:/en/job/kuala-lumpur/technical-support-specialist/159/104326998032": {
    "company": "BD",
@@ -352,20 +492,34 @@
    "loc": "",
    "url": "https://jobs.bd.com/en/job/kuala-lumpur/technical-support-specialist/159/104326998032",
    "first_seen": "2026-12-16T23:00:04.735769+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
-   "hot": false,
+   "hot": true,
    "gcs": false,
-   "tier": "C",
+   "tier": "B",
    "source": "BD",
-   "pct": 9,
-   "summary": "&#xa;&#xa; Job Description Technical Support Specialist Why Join Us? Join us and enjoy a culture where face-to-face collaboration supports your learning, your progress, and your success.",
+   "pct": 26,
+   "summary": "--- Job Responsibilities** * Provide technical support and guidance to end-users via phone, email, and chat for hardware, software, and network-related issues. * Diagnose and resolve technical problems efficiently, escalating complex issues to appropriate teams when necessary.",
    "points": [
     "No dice remoto en el texto",
-    "Exige autorización de trabajo en el país"
+    "Pide 1 años de experiencia",
+    "Patrocinio no mencionado",
+    "Palabras clave: connectivity, hardware, network",
+    "Soporte de 2do nivel o global"
    ],
-   "salary": null
+   "salary": null,
+   "reasons": [
+    "+10 pide 1 años (tienes ~2)",
+    "-5 patrocinio no mencionado",
+    "+6 palabras clave"
+   ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
   },
   "BD:/en/job/kuala-lumpur/technical-support-center-specialist/159/99144027888": {
    "company": "BD",
@@ -373,24 +527,35 @@
    "loc": "",
    "url": "https://jobs.bd.com/en/job/kuala-lumpur/technical-support-center-specialist/159/99144027888",
    "first_seen": "2026-12-16T23:00:04.735769+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": true,
    "gcs": false,
    "tier": "B",
    "source": "BD",
-   "pct": 21,
+   "pct": 26,
    "summary": "Answers, evaluates and prioritizes incoming telephone, voice mail, email and in-person requests for assistance with hardware, software, networking, customer service and other computer-related technologies. Handles problem recognition, isolation, resolution and follow-up for routine customer problems, escalating more complex issues to advanced team members or department manageme",
    "points": [
     "No dice remoto en el texto",
     "Pide 1 años de experiencia",
-    "Exige autorización de trabajo en el país",
+    "Patrocinio no mencionado",
     "Palabras clave: diagnostic, escalation, hardware",
     "Turnos, fines de semana o guardias",
     "Soporte de 2do nivel o global"
    ],
-   "salary": null
+   "salary": null,
+   "reasons": [
+    "+10 pide 1 años (tienes ~2)",
+    "-5 patrocinio no mencionado",
+    "+6 palabras clave"
+   ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
   },
   "BD:/en/job/vienna/technical-support-service-desk-specialist-level-2/159/103201064032": {
    "company": "BD",
@@ -424,23 +589,35 @@
    "loc": "",
    "url": "https://jobs.bd.com/en/job/kuala-lumpur/customer-support-specialist/159/100925258544",
    "first_seen": "2026-12-16T23:00:04.735769+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
-   "remote": false,
-   "remote_state": "hybrid",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": true,
+   "remote_state": "remote",
    "hot": true,
    "gcs": false,
-   "tier": "B",
+   "tier": "A",
    "source": "BD",
-   "pct": 15,
+   "pct": 32,
    "summary": "&#xa;&#xa; Job Description This position requires 1-5 years technical/customer support experience with the opportunity for accelerated growth. As a Customer Support Specialist you will be the first voice the client will hear and the first level of support.",
    "points": [
-    "Híbrido o presencial (no es 100% remoto)",
+    "Remoto confirmado",
     "Pide 1 años de experiencia",
-    "Exige autorización de trabajo en el país",
+    "Patrocinio no mencionado",
     "Palabras clave: escalation, hardware, troubleshoot",
     "Soporte de 2do nivel o global"
    ],
-   "salary": null
+   "salary": null,
+   "reasons": [
+    "+6 remoto",
+    "+10 pide 1 años (tienes ~2)",
+    "-5 patrocinio no mencionado",
+    "+6 palabras clave"
+   ],
+   "evidence": {
+    "remote": "work in a team environment • Ability to work in a remote, home office based environment • Experience using a computer in a work",
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
   },
   "BD:/en/job/macquarie-park/integration-support-engineer-hl7/159/103801623232": {
    "company": "BD",
@@ -448,22 +625,33 @@
    "loc": "",
    "url": "https://jobs.bd.com/en/job/macquarie-park/integration-support-engineer-hl7/159/103801623232",
    "first_seen": "2026-12-16T23:00:04.735769+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": false,
    "gcs": false,
    "tier": "C",
    "source": "BD",
-   "pct": 41,
+   "pct": 24,
    "summary": "If you've spent the last few years connecting healthcare systems, troubleshooting interfaces and making sure critical information flows exactly where it needs to, this is an opportunity to take that experience into a global MedTech environment. You'll work across HL7 integrations supporting BD's Pyxis™ medication management and Rowa™ pharmacy automation solutions, helping conne",
    "points": [
     "No dice remoto en el texto",
     "Pide 1 años de experiencia",
-    "Menciona LATAM o global",
+    "Patrocinio no mencionado",
     "Palabras clave: automation, troubleshoot"
    ],
-   "salary": null
+   "salary": null,
+   "reasons": [
+    "+10 pide 1 años (tienes ~2)",
+    "-5 patrocinio no mencionado",
+    "+4 palabras clave"
+   ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
   },
   "BD:/en/job/san-diego/tech-i-product-support-repair-1st-shift-5-30am-to-2-00pm/159/104001573776": {
    "company": "BD",
@@ -471,21 +659,32 @@
    "loc": "",
    "url": "https://jobs.bd.com/en/job/san-diego/tech-i-product-support-repair-1st-shift-5-30am-to-2-00pm/159/104001573776",
    "first_seen": "2026-12-16T23:00:04.735769+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": false,
    "gcs": false,
    "tier": "C",
    "source": "BD",
-   "pct": 20,
+   "pct": 25,
    "summary": "listed are the only duties or responsibilities to be performed or that the position may not change or be eliminated. Employees are always expected to follow their supervisors’ instructions and to perform the tasks requested by their supervisors.",
    "points": [
     "No dice remoto en el texto",
     "Pide 1 años de experiencia",
-    "Exige autorización de trabajo en el país"
+    "Patrocinio no mencionado"
    ],
-   "salary": null
+   "salary": null,
+   "reasons": [
+    "+10 pide 1 años (tienes ~2)",
+    "-5 patrocinio no mencionado",
+    "+5 título junior"
+   ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
   },
   "LinkedIn:4490696766": {
    "company": "Applied Systems",
@@ -556,14 +755,14 @@
    "loc": "Urumqi, Xinjiang, China's Mainland",
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Urumqi/Area-Customer-Support-Lead---Application----_202611-130749",
    "first_seen": "2026-12-17T15:04:07.433705+00:00",
-   "last_seen": "2026-12-17T15:04:07.433705+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": false,
    "gcs": false,
    "tier": "C",
    "source": "Roche",
-   "pct": 17,
+   "pct": 14,
    "summary": "Our efforts result in more than 26 million people treated with our medicines and over 30 billion tests conducted using our Diagnostics products.",
    "points": [
     "No dice remoto en el texto",
@@ -577,9 +776,13 @@
     "-5 patrocinio no mencionado",
     "+2 palabras clave",
     "+6 plataformas que ya manejas",
-    "-8 título senior",
-    "+3 reciente"
+    "-8 título senior"
    ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
    "detail_ok": true
   },
   "Roche:202610-126877": {
@@ -588,7 +791,7 @@
    "loc": "Thailand, Bangkok, Thailand",
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Thailand/Technical-Support-Partner_202610-126877",
    "first_seen": "2026-12-17T15:04:07.433705+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": false,
@@ -603,7 +806,7 @@
     "Patrocinio no mencionado",
     "Palabras clave: Roche",
     "Conoces la plataforma: Roche",
-    "Publicada hace 1 días"
+    "Publicada hace 3 días"
    ],
    "salary": null,
    "reasons": [
@@ -613,6 +816,11 @@
     "+6 plataformas que ya manejas",
     "+8 publicada hace pocos días"
    ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
    "detail_ok": true
   },
   "Roche:202611-129640": {
@@ -621,27 +829,26 @@
    "loc": "Slovakia, Slovakia",
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Slovakia/Customer-Support--Field---Application-Services-Lead---Slovakia_202611-129640-1",
    "first_seen": "2026-12-17T15:04:07.433705+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
-   "remote": true,
-   "remote_state": "remote",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": false,
+   "remote_state": "unknown",
    "hot": false,
    "gcs": false,
-   "tier": "A",
+   "tier": "C",
    "source": "Roche",
    "pct": 2,
    "summary": "Application Support: Lead Application Specialists in delivering pre-installation, installation, method validation, assay configuration, and post-installation support for assigned diagnostic platforms. KPI Management & Data Analytics: Continuously monitor operational effectiveness and drive targeted service improvements.",
    "points": [
-    "Remoto confirmado",
+    "No dice remoto en el texto",
     "Pide 5 años (te faltan 3)",
     "Patrocinio no mencionado",
     "Pide idioma: czech",
     "Palabras clave: Global Customer Support, Roche, diagnostic, escalation, hardware, network",
     "Conoces la plataforma: Roche",
-    "Publicada hace 0 días"
+    "Publicada hace 2 días"
    ],
    "salary": null,
    "reasons": [
-    "+6 remoto",
     "-10 pide 5 años",
     "-5 patrocinio no mencionado",
     "-25 idioma que no hablas",
@@ -650,6 +857,11 @@
     "-8 título senior",
     "+8 publicada hace pocos días"
    ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
    "detail_ok": true
   },
   "Bio-Rad:https://careers.bio-rad.com/jobs/technical-support-engineer-clinical-diagnostics-remote-texas-united-states": {
@@ -658,13 +870,44 @@
    "loc": "",
    "url": "https://careers.bio-rad.com/jobs/technical-support-engineer-clinical-diagnostics-remote-texas-united-states",
    "first_seen": "2026-12-17T15:04:07.433705+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": false,
+   "remote_state": "unknown",
+   "hot": false,
+   "gcs": false,
+   "tier": "C",
+   "source": "Bio-Rad",
+   "pct": 14,
+   "summary": "",
+   "points": [
+    "No dice remoto en el texto",
+    "Patrocinio no mencionado"
+   ],
+   "salary": null,
+   "reasons": [
+    "+4 no pide años",
+    "-5 patrocinio no mencionado"
+   ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": false
+  },
+  "Abbott:/job/United-Kingdom---Remote/Informatics-Technical-Service-Specialist-UKI_31160995": {
+   "company": "Abbott",
+   "title": "Informatics Technical Service Specialist UKI",
+   "loc": "United Kingdom - Remote",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Remote/Informatics-Technical-Service-Specialist-UKI_31160995",
+   "first_seen": "2026-12-17T15:04:07.433705+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": true,
    "remote_state": "remote",
    "hot": false,
    "gcs": false,
    "tier": "A",
-   "source": "Bio-Rad",
+   "source": "Abbott",
    "pct": 20,
    "summary": "",
    "points": [
@@ -677,38 +920,12 @@
     "+4 no pide años",
     "-5 patrocinio no mencionado"
    ],
+   "evidence": {
+    "remote": "ubicación del portal",
+    "sponsor": null
+   },
+   "rules": 2,
    "detail_ok": false
-  },
-  "Abbott:/job/United-Kingdom---Remote/Informatics-Technical-Service-Specialist-UKI_31160995": {
-   "company": "Abbott",
-   "title": "Informatics Technical Service Specialist UKI",
-   "loc": "United Kingdom - Remote",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Remote/Informatics-Technical-Service-Specialist-UKI_31160995",
-   "first_seen": "2026-12-17T15:04:07.433705+00:00",
-   "last_seen": "2026-12-17T17:55:37.849068+00:00",
-   "remote": true,
-   "remote_state": "remote",
-   "hot": true,
-   "gcs": false,
-   "tier": "A",
-   "source": "Abbott",
-   "pct": 39,
-   "summary": "We’re looking for an AlinIQ Informatics Technical Specialist to deliver and support complex IT infrastructure solutions spanning Abbott's Digital Health applications. In this field-based position, you’ll play a key role throughout the full project lifecycle — from implementation and configuration to optimisation, training, and ongoing customer support.",
-   "points": [
-    "Remoto confirmado",
-    "Menciona LATAM o global",
-    "Palabras clave: LIS, diagnostic, hardware, middleware",
-    "Abierta hace 57 días"
-   ],
-   "salary": null,
-   "reasons": [
-    "+6 remoto",
-    "+4 no pide años",
-    "+12 abierto a LATAM o global",
-    "+8 palabras clave",
-    "-6 más de 30 días abierta"
-   ],
-   "detail_ok": true
   },
   "Abbott:/job/China--Shanghai--Caohejing-SBP-Phase-III-No-1016-Tian-Lin-Road/Remote-Support-Specialist_31168514": {
    "company": "Abbott",
@@ -716,29 +933,33 @@
    "loc": "China > Shanghai : Caohejing SBP Phase III, No. 1016 Tian Lin Road",
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/China--Shanghai--Caohejing-SBP-Phase-III-No-1016-Tian-Lin-Road/Remote-Support-Specialist_31168514",
    "first_seen": "2026-12-17T15:04:07.433705+00:00",
-   "last_seen": "2026-12-17T17:55:37.849068+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
-   "hot": false,
+   "hot": true,
    "gcs": false,
    "tier": "B",
    "source": "Abbott",
-   "pct": 8,
-   "summary": "provide remote technical support to customers by telephone or network; monitor the customers’ instrument status by remote diagnostic software and investigate if necessary;",
+   "pct": 16,
+   "summary": "",
    "points": [
     "No dice remoto en el texto",
-    "Pide 4 años (te faltan 2)",
     "Patrocinio no mencionado",
-    "Palabras clave: diagnostic, firewall, hardware, network, remote support",
+    "Palabras clave: remote support",
     "Soporte de 2do nivel o global"
    ],
    "salary": null,
    "reasons": [
-    "-10 pide 4 años",
+    "+4 no pide años",
     "-5 patrocinio no mencionado",
-    "+8 palabras clave"
+    "+2 palabras clave"
    ],
-   "detail_ok": true
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": false
   },
   "Abbott:/job/Philippines---Taguig-City/Technical-Support-Associate_31165726": {
    "company": "Abbott",
@@ -746,38 +967,7 @@
    "loc": "Philippines - Taguig City",
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Philippines---Taguig-City/Technical-Support-Associate_31165726",
    "first_seen": "2026-12-17T15:04:07.433705+00:00",
-   "last_seen": "2026-12-17T17:55:37.849068+00:00",
-   "remote": false,
-   "remote_state": "hybrid",
-   "hot": false,
-   "gcs": false,
-   "tier": "C",
-   "source": "Abbott",
-   "pct": 13,
-   "summary": "while sharing knowledge within the ARDx Technical Support team. Assume responsibility and accountability for daily tasks and escalate risks to the Technical Support Team Lead or Supervisor.",
-   "points": [
-    "Híbrido o presencial (no es 100% remoto)",
-    "Pide 1 años de experiencia",
-    "Patrocinio no mencionado",
-    "Abierta hace 52 días"
-   ],
-   "salary": null,
-   "reasons": [
-    "-6 híbrido o presencial",
-    "+10 pide 1 años (tienes ~2)",
-    "-5 patrocinio no mencionado",
-    "+5 título junior",
-    "-6 más de 30 días abierta"
-   ],
-   "detail_ok": true
-  },
-  "Abbott:/job/Philippines---Taguig-City/Technical-Support-Associate_31081481": {
-   "company": "Abbott",
-   "title": "Technical Support Associate",
-   "loc": "Philippines - Taguig City",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Philippines---Taguig-City/Technical-Support-Associate_31081481",
-   "first_seen": "2026-12-17T15:04:07.433705+00:00",
-   "last_seen": "2026-12-17T17:55:37.849068+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": false,
@@ -796,55 +986,27 @@
     "-5 patrocinio no mencionado",
     "+5 título junior"
    ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
    "detail_ok": false
   },
-  "Agilent:/job/US-CA-Santa-Clara/Product-Support-Engineer_4039252-1": {
-   "company": "Agilent",
-   "title": "Product Support Engineer, LC/MS",
-   "loc": "US-CA-Santa Clara",
-   "url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Santa-Clara/Product-Support-Engineer_4039252-1",
+  "Abbott:/job/Philippines---Taguig-City/Technical-Support-Associate_31081481": {
+   "company": "Abbott",
+   "title": "Technical Support Associate",
+   "loc": "Philippines - Taguig City",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Philippines---Taguig-City/Technical-Support-Associate_31081481",
    "first_seen": "2026-12-17T15:04:07.433705+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
-   "remote": false,
-   "remote_state": "unknown",
-   "hot": true,
-   "gcs": false,
-   "tier": "B",
-   "source": "Agilent",
-   "pct": 29,
-   "summary": "to accommodate the existing need for Acquisition Software support while accommodating future needs to meet customer diagnostic software expectations. Providing tier 3 technical support, developing/implementing software features and defect resolutions, and creating technical training content.",
-   "points": [
-    "No dice remoto en el texto",
-    "Menciona LATAM o global",
-    "Palabras clave: Python, diagnostic",
-    "Viaje 20%",
-    "Salario USD 163,008",
-    "Abierta hace 56 días",
-    "Soporte de 2do nivel o global"
-   ],
-   "salary": "USD 163,008",
-   "reasons": [
-    "+4 no pide años",
-    "+12 abierto a LATAM o global",
-    "+4 palabras clave",
-    "-6 más de 30 días abierta"
-   ],
-   "detail_ok": true
-  },
-  "Agilent:/job/US-CA-Santa-Clara/Product-Support-Engineer_4040034": {
-   "company": "Agilent",
-   "title": "Product Support Engineer",
-   "loc": "US-CA-Santa Clara",
-   "url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Santa-Clara/Product-Support-Engineer_4040034",
-   "first_seen": "2026-12-17T15:04:07.433705+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": false,
    "gcs": false,
    "tier": "C",
-   "source": "Agilent",
-   "pct": 14,
+   "source": "Abbott",
+   "pct": 19,
    "summary": "",
    "points": [
     "No dice remoto en el texto",
@@ -853,9 +1015,88 @@
    "salary": null,
    "reasons": [
     "+4 no pide años",
-    "-5 patrocinio no mencionado"
+    "-5 patrocinio no mencionado",
+    "+5 título junior"
    ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
    "detail_ok": false
+  },
+  "Agilent:/job/US-CA-Santa-Clara/Product-Support-Engineer_4039252-1": {
+   "company": "Agilent",
+   "title": "Product Support Engineer, LC/MS",
+   "loc": "US-CA-Santa Clara",
+   "url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Santa-Clara/Product-Support-Engineer_4039252-1",
+   "first_seen": "2026-12-17T15:04:07.433705+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": false,
+   "remote_state": "unknown",
+   "hot": false,
+   "gcs": false,
+   "tier": "B",
+   "source": "Agilent",
+   "pct": 12,
+   "summary": "to accommodate the existing need for Acquisition Software support while accommodating future needs to meet customer diagnostic software expectations. Providing tier 3 technical support, developing/implementing software features and defect resolutions, and creating technical training content.",
+   "points": [
+    "No dice remoto en el texto",
+    "Patrocinio no mencionado",
+    "Palabras clave: Python, diagnostic",
+    "Viaje 20%",
+    "Salario USD 163,008",
+    "Abierta hace 58 días",
+    "Soporte de 2do nivel o global"
+   ],
+   "salary": "USD 163,008",
+   "reasons": [
+    "+4 no pide años",
+    "-5 patrocinio no mencionado",
+    "+4 palabras clave",
+    "-6 más de 30 días abierta"
+   ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
+  },
+  "Agilent:/job/US-CA-Santa-Clara/Product-Support-Engineer_4040034": {
+   "company": "Agilent",
+   "title": "Product Support Engineer",
+   "loc": "US-CA-Santa Clara",
+   "url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Santa-Clara/Product-Support-Engineer_4040034",
+   "first_seen": "2026-12-17T15:04:07.433705+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": false,
+   "remote_state": "unknown",
+   "hot": true,
+   "gcs": false,
+   "tier": "B",
+   "source": "Agilent",
+   "pct": 20,
+   "summary": "Agilent Technologies, Inc., is committed to creating and maintaining an inclusive in the workplace where everyone is welcome, and strives to support candidates with disabilities. If you have a disability and need assistance with any part of the application or interview process or have questions about workplace accessibility, please email job_posting@agilent.com or contact +1-26",
+   "points": [
+    "No dice remoto en el texto",
+    "Patrocinio no mencionado",
+    "Palabras clave: chemistry, chromatography, remote support",
+    "Salario USD 134,208",
+    "Soporte de 2do nivel o global"
+   ],
+   "salary": "USD 134,208",
+   "reasons": [
+    "+4 no pide años",
+    "-5 patrocinio no mencionado",
+    "+6 palabras clave"
+   ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
   },
   "Agilent:/job/India-Manesar/Services---Support-Specialist_4040738": {
    "company": "Agilent",
@@ -863,7 +1104,7 @@
    "loc": "India-Manesar",
    "url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/India-Manesar/Services---Support-Specialist_4040738",
    "first_seen": "2026-12-17T15:04:07.433705+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": true,
@@ -884,6 +1125,11 @@
     "-5 patrocinio no mencionado",
     "+2 palabras clave"
    ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
    "detail_ok": true
   },
   "Revvity:/job/montgomery/customer-support-engineer-prattville-al/20539/104700411600": {
@@ -892,7 +1138,7 @@
    "loc": "",
    "url": "https://jobs.revvity.com/job/montgomery/customer-support-engineer-prattville-al/20539/104700411600",
    "first_seen": "2026-12-17T15:04:07.433705+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": false,
@@ -913,6 +1159,11 @@
     "-5 patrocinio no mencionado",
     "+6 palabras clave"
    ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
    "detail_ok": true
   },
   "LinkedIn:4490136933": {
@@ -921,25 +1172,37 @@
    "loc": "Estados Unidos",
    "url": "https://www.linkedin.com/jobs/view/4490136933",
    "first_seen": "2026-12-17T15:04:07.433705+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
-   "remote": false,
-   "remote_state": "unknown",
-   "hot": false,
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": true,
+   "remote_state": "remote",
+   "hot": true,
    "gcs": false,
-   "tier": "C",
+   "tier": "A",
    "source": "LinkedIn",
-   "pct": 19,
-   "summary": "Technical Support Engineer I.",
+   "pct": 37,
+   "summary": "The primary responsibility of the Technical Support Analyst is to provide advanced technical support and act as an escalation resource for internal and external customers in the support of Merge Healthcare products. Travel – 10% Compensation The salary range provided in this job posting is intended to reflect the general market value for the position.",
    "points": [
-    "No dice remoto en el texto",
-    "Patrocinio no mencionado"
+    "Remoto confirmado",
+    "Pide 1 años de experiencia",
+    "Patrocinio no mencionado",
+    "Palabras clave: escalation, hardware, network",
+    "Viaje 10%",
+    "Salario USD 53,560",
+    "Soporte de 2do nivel o global"
    ],
-   "salary": null,
+   "salary": "USD 53,560",
    "reasons": [
-    "+4 no pide años",
+    "+6 remoto",
+    "+10 pide 1 años (tienes ~2)",
     "-5 patrocinio no mencionado",
+    "+6 palabras clave",
     "+5 título junior"
    ],
+   "evidence": {
+    "remote": "e discussed in more detail during the hiring process. Remote first / work from home culture Flexible vacation to help you rest, recharge, and connect wi",
+    "sponsor": null
+   },
+   "rules": 2,
    "detail_ok": true
   },
   "LinkedIn:4501545120": {
@@ -948,24 +1211,35 @@
    "loc": "Estados Unidos",
    "url": "https://www.linkedin.com/jobs/view/4501545120",
    "first_seen": "2026-12-17T15:04:07.433705+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": false,
    "gcs": false,
-   "tier": "C",
+   "tier": "B",
    "source": "LinkedIn",
-   "pct": 14,
-   "summary": "Clinician Support Specialist (Contract).",
+   "pct": 22,
+   "summary": "Ambience Healthcare is looking for a Clinician Support Specialist to serve as a frontline advocate for the clinicians using our AI-powered clinical documentation platform. You'll be part of a high-performing support team delivering world-class care across 35+ health system deployments — diagnosing complex technical issues, resolving them fast, and making sure clinicians can sta",
    "points": [
     "No dice remoto en el texto",
-    "Patrocinio no mencionado"
+    "Pide 2 años de experiencia",
+    "Patrocinio no mencionado",
+    "Palabras clave: troubleshoot",
+    "Turnos, fines de semana o guardias",
+    "Salario USD 75,000 a 105,000",
+    "Soporte de 2do nivel o global"
    ],
-   "salary": null,
+   "salary": "USD 75,000 a 105,000",
    "reasons": [
-    "+4 no pide años",
-    "-5 patrocinio no mencionado"
+    "+10 pide 2 años (tienes ~2)",
+    "-5 patrocinio no mencionado",
+    "+2 palabras clave"
    ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
    "detail_ok": true
   },
   "Abbott:/job/Singapore/Technical-Service-Specialist_31168209": {
@@ -974,7 +1248,7 @@
    "loc": "Singapore",
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Singapore/Technical-Service-Specialist_31168209",
    "first_seen": "2026-12-17T17:55:37.849068+00:00",
-   "last_seen": "2026-12-17T17:55:37.849068+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": false,
@@ -995,6 +1269,11 @@
     "-5 patrocinio no mencionado",
     "+4 palabras clave"
    ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
    "detail_ok": true
   },
   "Abbott:/job/United-States---California---Pomona/Technical-Support-Scientist_31165798-1": {
@@ -1003,7 +1282,7 @@
    "loc": "United States - California - Pomona",
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---California---Pomona/Technical-Support-Scientist_31165798-1",
    "first_seen": "2026-12-17T17:55:37.849068+00:00",
-   "last_seen": "2026-12-17T17:55:37.849068+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": false,
@@ -1018,7 +1297,7 @@
     "Patrocinio no mencionado",
     "Palabras clave: chemistry, diagnostic",
     "Salario USD 81,500",
-    "Abierta hace 51 días"
+    "Abierta hace 53 días"
    ],
    "salary": "USD 81,500",
    "reasons": [
@@ -1027,6 +1306,11 @@
     "+4 palabras clave",
     "-6 más de 30 días abierta"
    ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
    "detail_ok": true
   },
   "Abbott:/job/Sweden---Solna/Technical-Service-Specialist---Core-Diagnotics---Karlstad_31164982": {
@@ -1035,7 +1319,7 @@
    "loc": "Sweden - Solna",
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Sweden---Solna/Technical-Service-Specialist---Core-Diagnotics---Karlstad_31164982",
    "first_seen": "2026-12-17T17:55:37.849068+00:00",
-   "last_seen": "2026-12-17T17:55:37.849068+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": false,
@@ -1049,7 +1333,7 @@
     "Patrocinio no mencionado",
     "Pide idioma: swedish",
     "Palabras clave: diagnostic, hardware, troubleshoot",
-    "Abierta hace 58 días"
+    "Abierta hace 60 días"
    ],
    "salary": null,
    "reasons": [
@@ -1059,6 +1343,11 @@
     "+6 palabras clave",
     "-6 más de 30 días abierta"
    ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
    "detail_ok": true
   },
   "Abbott:/job/Russia---Moscow/----Technical-Service-Specialist_31146556": {
@@ -1203,25 +1492,34 @@
    "loc": "Florida",
    "url": "https://www.linkedin.com/jobs/view/4497928073",
    "first_seen": "2026-12-19T17:03:19.349245+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
-   "remote": true,
-   "remote_state": "remote",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": false,
+   "remote_state": "unknown",
    "hot": false,
    "gcs": false,
-   "tier": "A",
+   "tier": "B",
    "source": "LinkedIn",
-   "pct": 20,
-   "summary": "Technical Support Specialist, Trace Elemental Analysis - REMOTE.",
+   "pct": 15,
+   "summary": "DESCRIPTION: Join our Technical Support team at Thermo Fisher Scientific as a Technical Support Specialist III supporting our Trace Elemental Analysis (TEA) portfolio. You'll serve as a trusted technical resource for customers and internal teams, diagnosing complex hardware, software, application, and instrument performance issues through remote support technologies and systema",
    "points": [
-    "Remoto confirmado",
-    "Patrocinio no mencionado"
+    "No dice remoto en el texto",
+    "Pide 3 años (te falta poco)",
+    "Patrocinio no mencionado",
+    "Palabras clave: chemistry, diagnostic, hardware, remote support, troubleshoot",
+    "Viaje 30%",
+    "Soporte de 2do nivel o global"
    ],
    "salary": null,
    "reasons": [
-    "+6 remoto",
-    "+4 no pide años",
-    "-5 patrocinio no mencionado"
+    "-3 pide 3 años",
+    "-5 patrocinio no mencionado",
+    "+8 palabras clave"
    ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
    "detail_ok": true
   },
   "LinkedIn:4502354612": {
@@ -1230,27 +1528,34 @@
    "loc": "Estados Unidos",
    "url": "https://www.linkedin.com/jobs/view/4502354612",
    "first_seen": "2026-12-19T17:03:19.349245+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
-   "remote": true,
-   "remote_state": "remote",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": false,
+   "remote_state": "unknown",
    "hot": false,
    "gcs": false,
-   "tier": "A",
+   "tier": "C",
    "source": "LinkedIn",
-   "pct": 12,
-   "summary": "Senior Customer Technical Support Specialist - 2nd Shift- REMOTE.",
+   "pct": 5,
+   "summary": "Respond to customer inquiries via phone and other communication channels during the 2nd shift hours. Resolve hardware, software, assay, and training-related issues for Clinical Chemistry instruments.",
    "points": [
-    "Remoto confirmado",
+    "No dice remoto en el texto",
+    "Pide 3 años (te falta poco)",
     "Patrocinio no mencionado",
+    "Palabras clave: chemistry, diagnostic, hardware",
     "Turnos, fines de semana o guardias"
    ],
    "salary": null,
    "reasons": [
-    "+6 remoto",
-    "+4 no pide años",
+    "-3 pide 3 años",
     "-5 patrocinio no mencionado",
+    "+6 palabras clave",
     "-8 título senior"
    ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
    "detail_ok": true
   },
   "LinkedIn:4503954740": {
@@ -1259,27 +1564,34 @@
    "loc": "Estados Unidos",
    "url": "https://www.linkedin.com/jobs/view/4503954740",
    "first_seen": "2026-12-19T17:03:19.349245+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
-   "remote": true,
-   "remote_state": "remote",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": false,
+   "remote_state": "unknown",
    "hot": false,
    "gcs": false,
-   "tier": "A",
+   "tier": "C",
    "source": "LinkedIn",
-   "pct": 12,
-   "summary": "Senior Customer Technical Support Specialist - 2nd Shift- REMOTE.",
+   "pct": 5,
+   "summary": "Respond to customer inquiries via phone and other communication channels during the 2nd shift hours. Resolve hardware, software, assay, and training-related issues for Clinical Chemistry instruments.",
    "points": [
-    "Remoto confirmado",
+    "No dice remoto en el texto",
+    "Pide 3 años (te falta poco)",
     "Patrocinio no mencionado",
+    "Palabras clave: chemistry, diagnostic, hardware",
     "Turnos, fines de semana o guardias"
    ],
    "salary": null,
    "reasons": [
-    "+6 remoto",
-    "+4 no pide años",
+    "-3 pide 3 años",
     "-5 patrocinio no mencionado",
+    "+6 palabras clave",
     "-8 título senior"
    ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
    "detail_ok": true
   },
   "Illumina:/job/England---Cambridge/Staff-Systems-Support-Engineer_43523-JOB-1": {
@@ -1288,26 +1600,36 @@
    "loc": "England - Cambridge",
    "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/England---Cambridge/Staff-Systems-Support-Engineer_43523-JOB-1",
    "first_seen": "2026-12-19T17:03:19.349245+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": false,
    "gcs": false,
    "tier": "C",
    "source": "Illumina",
-   "pct": 6,
-   "summary": "",
+   "pct": 2,
+   "summary": "As a Staff Systems Support Engineer, you will work closely with Illumina's R&D teams to ensure the sequencing instrument fleet is operational, reliable, and capable of supporting critical development activities. You will leverage your technical expertise across hardware, software, firmware, and systems troubleshooting to maximize instrument performance and enable innovation.",
    "points": [
     "No dice remoto en el texto",
-    "Patrocinio no mencionado"
+    "NO patrocina visa",
+    "Palabras clave: chemistry, hardware, troubleshoot",
+    "Salario GBP 69,500 a 104,300",
+    "Publicada hace 1 días"
    ],
-   "salary": null,
+   "salary": "GBP 69,500 a 104,300",
    "reasons": [
     "+4 no pide años",
-    "-5 patrocinio no mencionado",
-    "-8 título senior"
+    "-24 no patrocina visa",
+    "+6 palabras clave",
+    "-8 título senior",
+    "+8 publicada hace pocos días"
    ],
-   "detail_ok": false
+   "evidence": {
+    "remote": null,
+    "sponsor": "isition has a sufficient number of qualified applicants. This role is not eligible for visa sponsorship. Full time"
+   },
+   "rules": 2,
+   "detail_ok": true
   },
   "LinkedIn:4483147028": {
    "company": "DeepHealth",
@@ -1315,24 +1637,35 @@
    "loc": "Estados Unidos",
    "url": "https://www.linkedin.com/jobs/view/4483147028",
    "first_seen": "2026-12-19T17:03:19.349245+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": false,
    "gcs": false,
-   "tier": "C",
+   "tier": "B",
    "source": "LinkedIn",
-   "pct": 14,
-   "summary": "Technical Services Engineer.",
+   "pct": 4,
+   "summary": "The Technical Services Engineer is the first point of contact for users, providing expert support, troubleshooting issues, and contributing to a seamless healthcare IT experience. This role works closely with cross-functional teams to resolve incidents, maintain high service quality, and continuously improve support processes.",
    "points": [
     "No dice remoto en el texto",
-    "Patrocinio no mencionado"
+    "Pide 5 años (te faltan 3)",
+    "Patrocinio no mencionado",
+    "Palabras clave: diagnostic, hardware",
+    "Turnos, fines de semana o guardias",
+    "Salario USD 90,000 a 100,000",
+    "Soporte de 2do nivel o global"
    ],
-   "salary": null,
+   "salary": "USD 90,000 a 100,000",
    "reasons": [
-    "+4 no pide años",
-    "-5 patrocinio no mencionado"
+    "-10 pide 5 años",
+    "-5 patrocinio no mencionado",
+    "+4 palabras clave"
    ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
    "detail_ok": true
   },
   "LinkedIn:4502370515": {
@@ -1341,24 +1674,33 @@
    "loc": "Estados Unidos",
    "url": "https://www.linkedin.com/jobs/view/4502370515",
    "first_seen": "2026-12-19T17:03:19.349245+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": false,
    "gcs": false,
-   "tier": "C",
+   "tier": "B",
    "source": "LinkedIn",
-   "pct": 14,
-   "summary": "Technical Support Specialist.",
+   "pct": 22,
+   "summary": "supports professional growth in a quality-focused environment that values customer service, continuous improvement, and scientific innovation. Associate Full-time IT System Training and Support",
    "points": [
     "No dice remoto en el texto",
-    "Patrocinio no mencionado"
+    "Patrocinio no mencionado",
+    "Palabras clave: chemistry, diagnostic, hardware, remote support",
+    "Viaje 30%",
+    "Soporte de 2do nivel o global"
    ],
    "salary": null,
    "reasons": [
     "+4 no pide años",
-    "-5 patrocinio no mencionado"
+    "-5 patrocinio no mencionado",
+    "+8 palabras clave"
    ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
    "detail_ok": true
   },
   "LinkedIn:4501677489": {
@@ -1367,15 +1709,494 @@
    "loc": "Estados Unidos",
    "url": "https://www.linkedin.com/jobs/view/4501677489",
    "first_seen": "2026-12-19T17:03:19.349245+00:00",
-   "last_seen": "2026-12-19T17:03:19.349245+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": true,
+   "remote_state": "remote",
+   "hot": false,
+   "gcs": false,
+   "tier": "A",
+   "source": "LinkedIn",
+   "pct": 21,
+   "summary": "They celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, sexual orientation, or national origin.",
+   "points": [
+    "Remoto confirmado",
+    "Pide 3 años (te falta poco)",
+    "Patrocinio no mencionado",
+    "Palabras clave: connectivity, hardware, network, remote support, troubleshoot",
+    "Turnos, fines de semana o guardias",
+    "Salario USD 65,500 a 80,500",
+    "Soporte de 2do nivel o global"
+   ],
+   "salary": "USD 65,500 a 80,500",
+   "reasons": [
+    "+6 remoto",
+    "-3 pide 3 años",
+    "-5 patrocinio no mencionado",
+    "+8 palabras clave"
+   ],
+   "evidence": {
+    "remote": "This is a Fully Remote Job About Our Client: The organization operates within the health",
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
+  },
+  "Roche:202612-132764": {
+   "company": "Roche",
+   "title": "Technical Service Engineer - External Permanent Contract",
+   "loc": "Rabat, Morocco",
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Morocco/Technical-Service-Engineer---External-Permanent-Contract_202612-132764",
+   "first_seen": "2026-12-19T17:39:42.490682+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
    "remote": false,
    "remote_state": "unknown",
    "hot": false,
    "gcs": false,
    "tier": "C",
-   "source": "LinkedIn",
+   "source": "Roche",
+   "pct": 32,
+   "summary": "- Participer activement à la maîtrise des coûts de service par instrument (pertinence du diagnostic, maîtrise des échanges de pièces détachées) et être responsable de la gestion de son stock de pièces détachées et de ses outils. - S'informer des notes et informations diffusées par les supports techniques et les appliquer dans son activité.",
+   "points": [
+    "No dice remoto en el texto",
+    "Patrocinio no mencionado",
+    "Palabras clave: Roche, diagnostic",
+    "Conoces la plataforma: Roche",
+    "Publicada hace 1 días"
+   ],
+   "salary": null,
+   "reasons": [
+    "+4 no pide años",
+    "-5 patrocinio no mencionado",
+    "+4 palabras clave",
+    "+6 plataformas que ya manejas",
+    "+8 publicada hace pocos días"
+   ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
+  },
+  "Thermo Fisher:/job/Remote-Texas-USA/Technical-Support-Specialist-II_R-01374918": {
+   "company": "Thermo Fisher",
+   "title": "Technical Support Specialist II",
+   "loc": "Remote, Texas, USA",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Remote-Texas-USA/Technical-Support-Specialist-II_R-01374918",
+   "first_seen": "2026-12-19T17:39:42.490682+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": true,
+   "remote_state": "remote",
+   "hot": false,
+   "gcs": false,
+   "tier": "A",
+   "source": "Thermo Fisher",
+   "pct": 20,
+   "summary": "",
+   "points": [
+    "Remoto confirmado",
+    "Patrocinio no mencionado"
+   ],
+   "salary": null,
+   "reasons": [
+    "+6 remoto",
+    "+4 no pide años",
+    "-5 patrocinio no mencionado"
+   ],
+   "evidence": {
+    "remote": "ubicación del portal",
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": false
+  },
+  "Thermo Fisher:/job/Remote-Florida-USA/Technical-Support-Specialist--Trace-Elemental-Analysis---REMOTE_R-01375949-1": {
+   "company": "Thermo Fisher",
+   "title": "Technical Support Specialist, Trace Elemental Analysis - REMOTE",
+   "loc": "Remote, Florida, USA",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Remote-Florida-USA/Technical-Support-Specialist--Trace-Elemental-Analysis---REMOTE_R-01375949-1",
+   "first_seen": "2026-12-19T17:39:42.490682+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": true,
+   "remote_state": "remote",
+   "hot": false,
+   "gcs": false,
+   "tier": "A",
+   "source": "Thermo Fisher",
+   "pct": 21,
+   "summary": "DESCRIPTION: Join our Technical Support team at Thermo Fisher Scientific as a Technical Support Specialist III supporting our Trace Elemental Analysis (TEA) portfolio. You'll serve as a trusted technical resource for customers and internal teams, diagnosing complex hardware, software, application, and instrument performance issues through remote support technologies and systema",
+   "points": [
+    "Remoto confirmado",
+    "Pide 3 años (te falta poco)",
+    "Patrocinio no mencionado",
+    "Palabras clave: chemistry, diagnostic, hardware, remote support, troubleshoot",
+    "Viaje 30%",
+    "Soporte de 2do nivel o global"
+   ],
+   "salary": null,
+   "reasons": [
+    "+6 remoto",
+    "-3 pide 3 años",
+    "-5 patrocinio no mencionado",
+    "+8 palabras clave"
+   ],
+   "evidence": {
+    "remote": "lish (minimum B2 level); additional language skills are advantageous. Fully Remote Full time",
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
+  },
+  "Danaher:/job/Indianapolis-Indiana-United-States/Senior-Technical-Support-Engineer---ONSITE_R1324574": {
+   "company": "Danaher",
+   "title": "Senior Technical Support Engineer - ONSITE",
+   "loc": "Indianapolis, Indiana, United States",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Indianapolis-Indiana-United-States/Senior-Technical-Support-Engineer---ONSITE_R1324574",
+   "first_seen": "2026-12-19T17:39:42.490682+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": false,
+   "remote_state": "unknown",
+   "hot": true,
+   "gcs": false,
+   "tier": "B",
+   "source": "Danaher",
+   "pct": 18,
+   "summary": "We are partners in time and accelerate answers to critical questions through the power of automation. Global Technical Support Engineer is responsible for supporting field personnel needing assistance, owning escalated customer issues and driving improvements to product through engineering sustainment efforts.",
+   "points": [
+    "No dice remoto en el texto",
+    "Patrocinio no mencionado",
+    "Palabras clave: automation, hardware",
+    "Viaje 10%",
+    "Salario USD 88,000",
+    "Publicada hace 1 días",
+    "Soporte de 2do nivel o global"
+   ],
+   "salary": "USD 88,000",
+   "reasons": [
+    "+4 no pide años",
+    "-5 patrocinio no mencionado",
+    "+4 palabras clave",
+    "-8 título senior",
+    "+8 publicada hace pocos días"
+   ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
+  },
+  "Danaher:/job/Bangalore-Karnataka-India/Senior-Specialist---Technical-Customer-Support---Bangalore--Open-_R1323942": {
+   "company": "Danaher",
+   "title": "Senior Specialist - Technical Customer Support - Bangalore (Open)",
+   "loc": "Bangalore, Karnataka, India",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Bangalore-Karnataka-India/Senior-Specialist---Technical-Customer-Support---Bangalore--Open-_R1323942",
+   "first_seen": "2026-12-19T17:39:42.490682+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": false,
+   "remote_state": "hybrid",
+   "hot": false,
+   "gcs": false,
+   "tier": "B",
+   "source": "Danaher",
+   "pct": 2,
+   "summary": "At Beckman Coulter Diagnostics, one of Danaher’s 15&#43; operating companies, our work saves lives—and we’re all united by a shared commitment to innovate for tangible impact. As a global leader in clinical diagnostics, Beckman Coulter Diagnostics has challenged convention to elevate the diagnostic laboratory’s role in improving patient health for more than 90 years.",
+   "points": [
+    "Híbrido o presencial (no es 100% remoto)",
+    "Pide 7 años (muy por encima)",
+    "Patrocinio no mencionado",
+    "Palabras clave: diagnostic, escalation, hematology",
+    "Soporte de 2do nivel o global"
+   ],
+   "salary": null,
+   "reasons": [
+    "-6 híbrido o presencial",
+    "-16 pide 7 años",
+    "-5 patrocinio no mencionado",
+    "+6 palabras clave",
+    "-8 título senior"
+   ],
+   "evidence": {
+    "remote": "is part of the Customer Support, SWA located in Mumbai and will be an on-site role. In this role, you will have the opportunity to: Provide technical",
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
+  },
+  "Danaher:/job/Morocco/Product-Support-Associate_R1320030": {
+   "company": "Danaher",
+   "title": "Product Support Associate",
+   "loc": "Morocco",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Morocco/Product-Support-Associate_R1320030",
+   "first_seen": "2026-12-19T17:39:42.490682+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": false,
+   "remote_state": "unknown",
+   "hot": false,
+   "gcs": false,
+   "tier": "B",
+   "source": "Danaher",
+   "pct": 2,
+   "summary": "The Product Support Associate serves as the primary point of contact for customers across the Africa region requiring technical assistance with Cepheid products and solutions. As a member of the Tier 1 Technical Support Team, this role provides technical product support to both internal and external customers via telephone, email, web-based platforms, and remote support tools.",
+   "points": [
+    "No dice remoto en el texto",
+    "Patrocinio no mencionado",
+    "Pide idioma: arabic, french",
+    "Palabras clave: diagnostic, escalation, remote support",
+    "Abierta hace 37 días",
+    "Soporte de 2do nivel o global"
+   ],
+   "salary": null,
+   "reasons": [
+    "+4 no pide años",
+    "-5 patrocinio no mencionado",
+    "-25 idioma que no hablas",
+    "+6 palabras clave",
+    "+5 título junior",
+    "-6 más de 30 días abierta"
+   ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
+  },
+  "Danaher:/job/Milan-Italy/Technical-Support-Specialist_R1323694": {
+   "company": "Danaher",
+   "title": "Technical Support Administrative",
+   "loc": "Milan, Italy",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Milan-Italy/Technical-Support-Specialist_R1323694",
+   "first_seen": "2026-12-19T17:39:42.490682+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": false,
+   "remote_state": "hybrid",
+   "hot": false,
+   "gcs": false,
+   "tier": "C",
+   "source": "Danaher",
+   "pct": 2,
+   "summary": "also supports customer training, service-related activities, and collaboration with Sales and Product Marketing to help ensure a high level of customer satisfaction. This position reports to the Technical Service Manager, part of the Technical Support Team in the Netherlands, and will be an on-site role in our office in Milan.",
+   "points": [
+    "Híbrido o presencial (no es 100% remoto)",
+    "Pide 1 años de experiencia",
+    "Patrocinio no mencionado",
+    "Pide idioma: italian",
+    "Palabras clave: automation, connectivity",
+    "Turnos, fines de semana o guardias",
+    "Salario EUR 28,000 a 36,000"
+   ],
+   "salary": "EUR 28,000 a 36,000",
+   "reasons": [
+    "-6 híbrido o presencial",
+    "+10 pide 1 años (tienes ~2)",
+    "-5 patrocinio no mencionado",
+    "-25 idioma que no hablas",
+    "+4 palabras clave",
+    "+3 reciente"
+   ],
+   "evidence": {
+    "remote": "part of the Technical Support Team in the Netherlands, and will be an on-site role in our office in Milan. In this role, you will have the opportunity",
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
+  },
+  "Thermo Fisher:/job/Wuppertal-Germany/Global-Technical-Support-Engineer--m-f-d-_R-01378057": {
+   "company": "Thermo Fisher",
+   "title": "Global Technical Support Engineer (m/f/d)",
+   "loc": "Wuppertal, Germany",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Wuppertal-Germany/Global-Technical-Support-Engineer--m-f-d-_R-01378057",
+   "first_seen": "2026-12-19T17:39:42.490682+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": false,
+   "remote_state": "unknown",
+   "hot": false,
+   "gcs": false,
+   "tier": "B",
+   "source": "Thermo Fisher",
    "pct": 14,
-   "summary": "Customer Technical Support Specialist.",
+   "summary": "",
+   "points": [
+    "No dice remoto en el texto",
+    "Patrocinio no mencionado",
+    "Soporte de 2do nivel o global"
+   ],
+   "salary": null,
+   "reasons": [
+    "+4 no pide años",
+    "-5 patrocinio no mencionado"
+   ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": false
+  },
+  "Thermo Fisher:/job/Giheung-Korea-Republic-of/GTS-F-APAC-Technical-Support-Specialist_R-01374759": {
+   "company": "Thermo Fisher",
+   "title": "GTS-F APAC Technical Support Specialist",
+   "loc": "3 Locations",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Giheung-Korea-Republic-of/GTS-F-APAC-Technical-Support-Specialist_R-01374759",
+   "first_seen": "2026-12-19T17:39:42.490682+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": false,
+   "remote_state": "hybrid",
+   "hot": false,
+   "gcs": false,
+   "tier": "B",
+   "source": "Thermo Fisher",
+   "pct": 2,
+   "summary": "include, but are not exclusively: Provide superior support in the form of technical assistance (remote & onsite) to the regional service teams in your area of product specialization. Partner with the central Global Technical Service (GTS) team and cross-functional departments to bring in the service-related requirements and to sustain support through the life of the system.",
+   "points": [
+    "Híbrido o presencial (no es 100% remoto)",
+    "Pide 5 años (te faltan 3)",
+    "Patrocinio no mencionado",
+    "Palabras clave: diagnostic",
+    "Viaje 50%",
+    "Soporte de 2do nivel o global"
+   ],
+   "salary": null,
+   "reasons": [
+    "-6 híbrido o presencial",
+    "-10 pide 5 años",
+    "-5 patrocinio no mencionado",
+    "+2 palabras clave",
+    "+3 reciente"
+   ],
+   "evidence": {
+    "remote": "lving Gets Results Relationship building Influence & Persuasion Hybrid Full time",
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
+  },
+  "Thermo Fisher:/job/Courtaboeuf-France/Global-Support-Specialist--Tier-1-Software-Support-_R-01361030": {
+   "company": "Thermo Fisher",
+   "title": "Global Support Specialist (Tier 1 Software Support)",
+   "loc": "3 Locations",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Courtaboeuf-France/Global-Support-Specialist--Tier-1-Software-Support-_R-01361030",
+   "first_seen": "2026-12-19T17:39:42.490682+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": true,
+   "remote_state": "remote",
+   "hot": true,
+   "gcs": false,
+   "tier": "A",
+   "source": "Thermo Fisher",
+   "pct": 37,
+   "summary": "The Global Support Specialist serves as the first point of contact for software customer support, delivering timely and professional Tier 1 assistance to users across multiple regions and time zones. The ideal candidate is customer-focused, process-oriented, and comfortable working in a fast-paced SaaS environment supporting a global customer base.",
+   "points": [
+    "Remoto confirmado",
+    "Patrocinio no mencionado",
+    "Palabras clave: automation, escalation",
+    "Publicada hace 1 días",
+    "Soporte de 2do nivel o global"
+   ],
+   "salary": null,
+   "reasons": [
+    "+6 remoto",
+    "+4 no pide años",
+    "-5 patrocinio no mencionado",
+    "+4 palabras clave",
+    "+5 título junior",
+    "+8 publicada hace pocos días"
+   ],
+   "evidence": {
+    "remote": "management tools to deliver scalable, high-quality customer support. Fully Remote Full time",
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
+  },
+  "Thermo Fisher:/job/Thousand-Oaks-California-USA/Sr-Scientific-Support-Specialist_R-01378438": {
+   "company": "Thermo Fisher",
+   "title": "Sr. Scientific Support Specialist",
+   "loc": "Thousand Oaks, California, USA",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Thousand-Oaks-California-USA/Sr-Scientific-Support-Specialist_R-01378438",
+   "first_seen": "2026-12-19T17:39:42.490682+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": false,
+   "remote_state": "unknown",
+   "hot": false,
+   "gcs": false,
+   "tier": "C",
+   "source": "Thermo Fisher",
+   "pct": 20,
+   "summary": "For example, this may include individuals requiring assistance because of hearing, vision, mobility, or cognitive impairments. If you are a job seeker with a disability, or assisting a person with a disability, and require accessibility assistance or an accommodation to apply for one of our jobs, please submit a request by telephone at 1-855-471-2255*.",
+   "points": [
+    "No dice remoto en el texto",
+    "Pide 2 años de experiencia",
+    "Patrocinio no mencionado",
+    "Publicada hace 2 días"
+   ],
+   "salary": null,
+   "reasons": [
+    "+10 pide 2 años (tienes ~2)",
+    "-5 patrocinio no mencionado",
+    "-8 título senior",
+    "+8 publicada hace pocos días"
+   ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
+  },
+  "Thermo Fisher:/job/Tewksbury-Massachusetts-USA/Technical-Support-Specialist-II_R-01374917": {
+   "company": "Thermo Fisher",
+   "title": "Technical Support Specialist II",
+   "loc": "Tewksbury, Massachusetts, USA",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Tewksbury-Massachusetts-USA/Technical-Support-Specialist-II_R-01374917",
+   "first_seen": "2026-12-19T17:39:42.490682+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": false,
+   "remote_state": "hybrid",
+   "hot": true,
+   "gcs": false,
+   "tier": "B",
+   "source": "Thermo Fisher",
+   "pct": 23,
+   "summary": "As a Technical Support Specialist, you will provide product consultation to customers, channel partners, service personnel and other Business Unit partners. Applying different technologies through effective troubleshooting and customer training, you will help minimize disruption to our customers’ operations.",
+   "points": [
+    "Híbrido o presencial (no es 100% remoto)",
+    "Pide 2 años de experiencia",
+    "Patrocinio no mencionado",
+    "Palabras clave: chemistry, escalation, remote support",
+    "Soporte de 2do nivel o global"
+   ],
+   "salary": null,
+   "reasons": [
+    "-6 híbrido o presencial",
+    "+10 pide 2 años (tienes ~2)",
+    "-5 patrocinio no mencionado",
+    "+6 palabras clave",
+    "+3 reciente"
+   ],
+   "evidence": {
+    "remote": ", please visit: https://jobs.thermofisher.com/global/en/total-rewards Hybrid Full time",
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": true
+  },
+  "Thermo Fisher:/job/Beijing-China/Technical-Support-Specialist--PPA_R-01377805": {
+   "company": "Thermo Fisher",
+   "title": "Technical Support Specialist, PPA",
+   "loc": "Beijing, China",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Beijing-China/Technical-Support-Specialist--PPA_R-01377805",
+   "first_seen": "2026-12-19T17:39:42.490682+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": false,
+   "remote_state": "unknown",
+   "hot": false,
+   "gcs": false,
+   "tier": "C",
+   "source": "Thermo Fisher",
+   "pct": 14,
+   "summary": "",
    "points": [
     "No dice remoto en el texto",
     "Patrocinio no mencionado"
@@ -1385,6 +2206,45 @@
     "+4 no pide años",
     "-5 patrocinio no mencionado"
    ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
+   "detail_ok": false
+  },
+  "Thermo Fisher:/job/Covingham-Swindon-United-Kingdom/Deskside-Support-Engineer_R-01375888": {
+   "company": "Thermo Fisher",
+   "title": "Deskside Support Engineer",
+   "loc": "Covingham, Swindon, United Kingdom",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Covingham-Swindon-United-Kingdom/Deskside-Support-Engineer_R-01375888",
+   "first_seen": "2026-12-19T17:39:42.490682+00:00",
+   "last_seen": "2026-12-19T17:39:42.490682+00:00",
+   "remote": false,
+   "remote_state": "unknown",
+   "hot": false,
+   "gcs": false,
+   "tier": "C",
+   "source": "Thermo Fisher",
+   "pct": 18,
+   "summary": "Support existing and new IT infrastructure and applications for designated function/site/application platform (SME). Utilise the service management tool and updating as incidents are progressed or resolved.",
+   "points": [
+    "No dice remoto en el texto",
+    "Patrocinio no mencionado",
+    "Palabras clave: hardware, network",
+    "Viaje 20%"
+   ],
+   "salary": null,
+   "reasons": [
+    "+4 no pide años",
+    "-5 patrocinio no mencionado",
+    "+4 palabras clave"
+   ],
+   "evidence": {
+    "remote": null,
+    "sponsor": null
+   },
+   "rules": 2,
    "detail_ok": true
   }
  },

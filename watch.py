@@ -225,6 +225,23 @@ def score(j, text, posted, run_id, old=None):
             "detail_ok": bool(text) or j["kind"] == "linkedin"}
 
 
+ALIASES = {"BD": ["bdx", "becton"], "Thermo Fisher": ["thermo"], "Bio-Rad": ["bio-rad", "biorad"]}
+
+
+def _norm(t):
+    return re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
+
+
+def mark_applications(seen, apps):
+    """Marks each saved posting you applied to, from your confirmation and rejection emails. The newest email wins."""
+    for rec in seen.values():
+        keys = [rec["company"].lower()] + ALIASES.get(rec["company"], [])
+        hits = [a for a in apps if _norm(a["title"]) == _norm(rec["title"]) and any(k in a["who"] for k in keys)]
+        if hits:
+            last = max(hits, key=lambda a: (a["date"], a["status"] == "rejected"))
+            rec["app"] = {"status": last["status"], "date": last["date"]}
+
+
 def needs_retry(rec):
     """A posting saved without its description, or scored by older rules, is read again on the next run."""
     ok = rec.get("detail_ok")
@@ -360,6 +377,9 @@ def main():
         if hot and not old and os.environ.get("SKIP_FIRST_RUN_ALERTS") != "1":
             new_hot.append(rec)
     print(f"analyzed {fetched} new postings (cap {cap})")
+    apps = mail.fetch_applications() if runner != "pc" else []
+    mark_applications(seen, apps)
+    print(f"  application emails: {len(apps)}, postings marked: {sum(1 for r in seen.values() if r.get('app'))}", flush=True)
 
     for r in new_hot:
         tag = "REMOTA" if r["tier"] == "A" else "NO remota, 2do nivel o global"

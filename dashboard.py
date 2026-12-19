@@ -65,7 +65,8 @@ select.ord{width:100%;border:1px solid var(--ln);background:var(--sf2);border-ra
 .sm{margin:8px 0 0;color:var(--mu);font-size:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .ch{font-size:12px;font-weight:600;border-radius:6px;padding:3px 8px;background:var(--sf2);color:var(--mu);border:1px solid var(--ln)}
-.ch.rm{background:var(--acs);color:var(--ac);border-color:transparent}.ch.nw{background:var(--ink);color:var(--bg);border-color:transparent}.ch.l2{color:var(--ac);border-color:var(--ac)}
+.ch.rm{background:var(--acs);color:var(--ac);border-color:transparent}.ch.nw{background:var(--ink);color:var(--bg);border-color:transparent}.ch.l2{color:var(--ac);border-color:var(--ac)}.ch.ap{background:var(--ink);color:var(--bg);border-color:transparent}.ch.rj{text-decoration:line-through}
+.row.done{opacity:.55}.row.unseen h3::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ac);margin-right:8px;vertical-align:2px}
 .when{font-size:12px;color:var(--mu);white-space:nowrap}
 .empty{background:var(--sf);border:1px dashed var(--ln);border-radius:14px;padding:36px 16px;text-align:center;color:var(--mu)}
 .empty button{margin-top:12px;border:1px solid var(--ac);color:var(--ac);background:none;border-radius:10px;padding:9px 14px;font-weight:600}
@@ -167,10 +168,15 @@ const J=DATA.jobs;
 const $=s=>document.querySelector(s);
 const NOW=Date.parse(DATA.updated||new Date().toISOString());
 const S={tier:"ALL",q:"",src:"",min:0,ord:"score",sel:null};
-const TIERS=[["ALL","Todas"],["A","Remotas"],["B","2do nivel o global"],["C","Otras"],["S","Guardadas"]];
+const TIERS=[["ALL","Todas"],["N","Sin ver"],["A","Remotas"],["B","2do nivel o global"],["C","Otras"],["S","Guardadas"],["X","Aplicadas"]];
 const STAR=(function(){try{return JSON.parse(localStorage.getItem("jw_star")||"[]")}catch(e){return[]}})();
 function saveStar(){try{localStorage.setItem("jw_star",JSON.stringify(STAR))}catch(e){}}
 const isStar=u=>STAR.indexOf(u)>=0;
+const MARK=(function(){try{return JSON.parse(localStorage.getItem("jw_mark")||"{}")}catch(e){return{}}})();
+function saveMark(){try{localStorage.setItem("jw_mark",JSON.stringify(MARK))}catch(e){}}
+function status(j){if(j.app)return j.app.status;return MARK[j.url]==="applied"?"applied":MARK[j.url]?"seen":"new"}
+const done=j=>{const s=status(j);return s==="applied"||s==="rejected"};
+function inTier(j,k){return k==="ALL"||(k==="S"?isStar(j.url):k==="N"?status(j)==="new":k==="X"?done(j):j.tier===k)}
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const age=j=>j.first_seen?Math.max(0,(NOW-Date.parse(j.first_seen))/864e5):99;
 function ago(j){const d=Math.floor(age(j));return d<=0?"Hoy":d===1?"Ayer":"Hace "+d+" días"}
@@ -207,8 +213,8 @@ function tags(j){
 }
 function rows(){
  const q=S.q.toLowerCase();
- return J.filter(j=>(S.tier==="ALL"||(S.tier==="S"?isStar(j.url):j.tier===S.tier))&&(!S.src||j.source===S.src)&&j.pct>=S.min&&(!q||(j.company+" "+j.title+" "+j.loc).toLowerCase().includes(q)))
-  .sort((a,b)=>(b.live-a.live)||(S.ord==="new"?(age(a)-age(b))||(b.pct-a.pct):(b.pct-a.pct)));
+ return J.filter(j=>inTier(j,S.tier)&&(!S.src||j.source===S.src)&&j.pct>=S.min&&(!q||(j.company+" "+j.title+" "+j.loc).toLowerCase().includes(q)))
+  .sort((a,b)=>(b.live-a.live)||(done(a)-done(b))||(S.ord==="new"?(age(a)-age(b))||(b.pct-a.pct):(b.pct-a.pct)));
 }
 function spark(){
  const c=[];for(let i=0;i<14;i++)c.push(0);
@@ -226,7 +232,7 @@ function kpis(){
   (best?'<button class="kpi" data-a="sel" data-v="'+esc(best.url)+'"><span>Mejor score</span><b>'+best.pct+'%</b><small>'+esc(best.company)+'</small></button>':'<div class="kpi"><span>Mejor score</span><b>0%</b></div>');
 }
 function rail(){
- const n=k=>J.filter(j=>k==="ALL"||(k==="S"?isStar(j.url):j.tier===k)).length;
+ const n=k=>J.filter(j=>inTier(j,k)).length;
  $("#tiers").innerHTML=TIERS.map(t=>'<button class="'+(S.tier===t[0]?"on":"")+'" data-a="tier" data-v="'+t[0]+'">'+t[1]+' <em>'+n(t[0])+'</em></button>').join("");
  const by={};J.forEach(j=>{by[j.source]=(by[j.source]||0)+1});
  const list=Object.keys(by).sort((a,b)=>by[b]-by[a]),mx=by[list[0]]||1;
@@ -239,9 +245,10 @@ function row(j){
  if(j.tier==="A")ch.push('<span class="ch rm">Remota</span>');else if(st==="hybrid")ch.push('<span class="ch">Híbrida</span>');
  if(j.tier==="B")ch.push('<span class="ch l2">2do nivel o global</span>');
  if(isStar(j.url))ch.push('<span class="ch l2">Guardada</span>');
+ const s=status(j);if(s==="applied")ch.push('<span class="ch ap">Aplicada</span>');else if(s==="rejected")ch.push('<span class="ch rj">Descartada</span>');
  if(!j.live)ch.push('<span class="ch">Cerrada</span>');
  const sm=clean(j.summary);
- return '<button class="row'+(S.sel===j.url?" sel":"")+'" data-a="sel" data-v="'+esc(j.url)+'">'+
+ return '<button class="row'+(S.sel===j.url?" sel":"")+(done(j)?" done":"")+(s==="new"?" unseen":"")+'" data-a="sel" data-v="'+esc(j.url)+'">'+
   '<div class="sc '+band(j.pct)+'"><b>'+j.pct+'<small>%</small></b>'+meter(j.pct)+'</div>'+
   '<div class="bd"><h3>'+esc(j.title)+'</h3><div class="who"><strong>'+esc(j.company)+'</strong><span>'+esc(j.loc||"Sin ubicación")+'</span></div>'+
   '<p class="sm">'+(sm?esc(sm):'<span class="nodet">Sin descripción disponible. Abre la vacante para leerla.</span>')+'</p>'+
@@ -265,7 +272,9 @@ function detail(){
   '<div class="blk"><h4>Datos clave</h4><div class="fg">'+facts(j).map(f=>'<div class="f '+f[2]+'"><span>'+f[0]+'</span><b>'+esc(f[1])+'</b></div>').join("")+'</div></div>'+
   (tg.length?'<div class="blk"><h4>Coincidencias con tu perfil</h4><div class="tg">'+tg.map(t=>'<span>'+esc(t)+'</span>').join("")+'</div></div>':'')+
   (rs.length?'<div class="blk"><h4>Desglose del score</h4>'+rs.map(x=>'<div class="br '+(x.n>0?"p":"n")+'"><span class="t">'+esc(x.t)+'</span><span class="bar"><u style="width:'+Math.min(100,Math.abs(x.n)*4)+'%"></u></span><span class="v">'+(x.n>0?"+":"")+x.n+'</span></div>').join("")+'</div>':'')+
-  '<div class="acts"><a class="go" href="'+esc(j.url)+'" target="_blank" rel="noopener">Abrir vacante</a><button class="sv'+(isStar(j.url)?' on':'')+'" data-a="star" data-v="'+esc(j.url)+'">'+(isStar(j.url)?'Guardada':'Guardar')+'</button></div></div>';
+  '<div class="acts"><a class="go" href="'+esc(j.url)+'" target="_blank" rel="noopener">Abrir vacante</a><button class="sv'+(isStar(j.url)?' on':'')+'" data-a="star" data-v="'+esc(j.url)+'">'+(isStar(j.url)?'Guardada':'Guardar')+'</button>'+
+  (j.app?'<span class="sv on" style="display:flex;align-items:center">'+(j.app.status==="rejected"?"Descartada":"Aplicada")+' el '+esc(j.app.date)+'</span>':
+   '<button class="sv'+(MARK[j.url]==="applied"?' on':'')+'" data-a="apply" data-v="'+esc(j.url)+'">'+(MARK[j.url]==="applied"?'Aplicada':'Marcar aplicada')+'</button>')+'</div></div>';
  d.scrollTop=0;
 }
 function all(){kpis();rail();list();detail()}
@@ -275,7 +284,8 @@ document.addEventListener("click",e=>{
  if(a==="tier"){S.tier=v;S.src="";list();rail()}
  else if(a==="src"){S.src=S.src===v?"":v;list();rail()}
  else if(a==="new"){S.tier="ALL";S.ord="new";$("#ord").value="new";list();rail()}
- else if(a==="sel"){S.sel=v;list();detail()}
+ else if(a==="sel"){S.sel=v;if(!MARK[v]){MARK[v]="seen";saveMark()}list();rail();detail()}
+ else if(a==="apply"){MARK[v]=MARK[v]==="applied"?"seen":"applied";saveMark();list();rail();detail()}
  else if(a==="star"){const i=STAR.indexOf(v);if(i>=0)STAR.splice(i,1);else STAR.push(v);saveStar();list();rail();detail()}
  else if(a==="close"){S.sel=null;list();detail()}
  else if(a==="clear"){S.tier="ALL";S.src="";S.q="";S.min=0;$("#q").value="";$("#min").value=0;$("#minv").textContent="0%";list();rail()}
@@ -345,7 +355,7 @@ all();
 
 def build():
     try:
-        state = json.load(open(os.path.join(HERE, "seen.json")))
+        state = json.load(open(os.path.join(HERE, "seen.json"), encoding="utf-8"))
     except Exception:
         state = {"jobs": {}}
     jobs = list(state["jobs"].values())
@@ -357,7 +367,7 @@ def build():
                     "remote_state": j.get("remote_state", ""), "gcs": bool(j.get("gcs")), "salary": j.get("salary") or "",
                     "summary": j.get("summary", ""), "points": j.get("points", []), "reasons": j.get("reasons", []),
                     "first_seen": j.get("first_seen", ""), "source": j.get("source", j.get("company", "")),
-                    "live": j.get("last_seen", "") == latest})
+                    "app": j.get("app"), "live": j.get("last_seen", "") == latest})
     data = {"updated": latest or "", "jobs": out}
     os.makedirs(os.path.join(HERE, "docs"), exist_ok=True)
     html = PAGE.replace("__DATA__", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))

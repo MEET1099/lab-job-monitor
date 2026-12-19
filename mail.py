@@ -1,8 +1,9 @@
-"""Reads LinkedIn job-alert emails over IMAP (Gmail app password) and returns vacancies.
+"""Reads Gmail over IMAP (app password): LinkedIn job alerts, and the confirmations and rejections of your applications.
 
 Needs env GMAIL_USER and GMAIL_APP_PASSWORD. Without them it returns nothing.
 """
 import email
+import email.utils
 import imaplib
 import os
 import re
@@ -61,3 +62,70 @@ def fetch_linkedin_mail(days=3):
         import sys
         print(f"[warn] gmail: {e}", file=sys.stderr)
     return list(found.values())
+
+
+APP_QUERY = ('newer_than:1y -from:linkedin.com {subject:application subject:applying subject:solicitud subject:postulación '
+             '"thank you for applying" "thank you for your application"}')
+APP_SUBJECT = [re.compile(p, re.I) for p in (
+    r"application to \d+ (.+?) \((?:open|closed)\)",
+    r"position of (.+?)(?: [-–] \d+)?$",
+    r"postulación a (.+?)$",
+    r"application (?:at \w+ as|for) (.+?)$",
+)]
+APP_BODY = [re.compile(p, re.I) for p in (
+    r"(?:applying|applied) (?:to|for) (?:the |our )?(?:position of )?(.+?)(?:\s*\bR-\d+)?\s*(?:position\b| and for your| at [A-Z]|\.)",
+    r"application (?:to|for) (?:the position of )?(.+?)(?: - req \d+|\.)",
+    r"interest in the (.+?) position",
+    r"para el puesto (.+?)\.",
+    r"postulación a (.+?) y,",
+)]
+APP_NO = re.compile(r"not (?:to )?mov(?:e|ing) forward|other candidates|position (?:is|has been) filled|no longer reviewing|"
+                    r"cancelled the|no avanzaremos|otros candidatos|cuidadosa consideración|after carefully reviewing", re.I)
+
+
+def parse_application(subject, body):
+    """One confirmation or rejection email -> {'title', 'status'} or None. Pure, so it can be checked on saved emails."""
+    body = re.sub(r"\s+", " ", body)[:1200]
+    tries = [(APP_SUBJECT[0], subject)] + [(rx, body) for rx in APP_BODY] + [(rx, subject) for rx in APP_SUBJECT[1:]]
+    for rx, part in tries:
+        m = rx.search(part)
+        if m and 4 < len(m.group(1).strip()) < 140:
+            title = re.sub(r"\s*[-–]\s*(?:req\s*)?[\w-]*\d{5,}\s*$", "", m.group(1).strip(), flags=re.I)
+            return {"title": title.strip(' .,"'), "status": "rejected" if APP_NO.search(subject + " " + body) else "applied"}
+    return None
+
+
+def fetch_applications():
+    """Your application emails from the last year: [{'title', 'status', 'date', 'who'}]. Empty without Gmail secrets."""
+    user, pw = os.environ.get("GMAIL_USER"), os.environ.get("GMAIL_APP_PASSWORD")
+    if not user or not pw:
+        return []
+    out = []
+    try:
+        box = imaplib.IMAP4_SSL("imap.gmail.com")
+        box.login(user.strip(), pw.replace(" ", "").strip())
+        box.select('"[Gmail]/All Mail"', readonly=True)
+        _, data = box.search(None, "X-GM-RAW", '"' + APP_QUERY.replace('"', '\\"') + '"')
+        for num in (data[0] or b"").split():
+            _, raw = box.fetch(num, "(RFC822)")
+            msg = email.message_from_bytes(raw[0][1])
+            subj = str(make_header(decode_header(msg.get("Subject", ""))))
+            body = _body(msg) or re.sub(r"<[^>]+>", " ", _html(msg))
+            a = parse_application(subj, body)
+            if a:
+                a["date"] = email.utils.parsedate_to_datetime(msg.get("Date")).date().isoformat()
+                a["who"] = (msg.get("From", "") + " " + subj + " " + body[:800]).lower()
+                out.append(a)
+        box.logout()
+    except Exception as e:
+        import sys
+        print(f"[warn] gmail applications: {e}", file=sys.stderr)
+    return out
+
+
+def _html(msg):
+    parts = msg.walk() if msg.is_multipart() else [msg]
+    for p in parts:
+        if p.get_content_type() == "text/html":
+            return p.get_payload(decode=True).decode(p.get_content_charset() or "utf-8", "replace")
+    return ""

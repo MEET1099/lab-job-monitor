@@ -226,10 +226,17 @@ def notify(title, body, url=None, high=False, email=False):
                "Priority": "high" if high else "default"}
     if url:
         headers["Click"] = url
-    if email and os.environ.get("NOTIFY_EMAIL"):
-        headers["Email"] = os.environ["NOTIFY_EMAIL"]
-    req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body.encode("utf-8"), headers=headers)
-    urllib.request.urlopen(req, timeout=20).read()
+    mail = (os.environ.get("NOTIFY_EMAIL") or "").strip()
+    if email and mail:
+        headers["Email"] = mail
+    req = urllib.request.Request(f"https://ntfy.sh/{topic.strip()}", data=body.encode("utf-8"), headers=headers)
+    try:
+        urllib.request.urlopen(req, timeout=20).read()
+    except urllib.error.HTTPError as e:
+        detail = e.read().decode("utf-8", "replace")[:200]
+        print(f"[warn] ntfy {e.code}: {detail}", file=sys.stderr)
+    except Exception as e:
+        print(f"[warn] ntfy: {e}", file=sys.stderr)
 
 
 def line(r):

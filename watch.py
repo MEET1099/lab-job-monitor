@@ -14,7 +14,7 @@ from datetime import datetime, timezone, timedelta
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "seen.json")
-CFG = json.load(open(os.path.join(HERE, "sources.json")))
+CFG = json.load(open(os.path.join(HERE, "sources.json"), encoding="utf-8"))
 SUPPORT = re.compile(CFG["support_title"], re.I)
 BAD = re.compile(CFG["bad_title"], re.I)
 LAB = re.compile(CFG["lab_hint"], re.I)
@@ -211,6 +211,20 @@ def fetch_detail(job):
         return "", None
 
 
+def score(j, text, posted, run_id, old=None):
+    """The saved record for one posting, scored from its full text."""
+    a = analyze.analyze(j["title"], text, j["remote"], j["loc"], CFG["profile"], posted)
+    gcs = bool(GCS.search(j["title"]))
+    tier = a["tier"] if not (gcs and a["tier"] == "C") else "B"
+    hot = (tier == "A" and a["pct"] >= CFG.get("alert_min_pct", 22)) or (tier == "B" and j["kind"] != "linkedin" and a["pct"] >= CFG.get("alert_min_pct_b", 15))
+    return {"company": j["company"], "title": j["title"], "loc": j["loc"], "url": j["url"],
+            "first_seen": old["first_seen"] if old else run_id, "last_seen": run_id,
+            "remote": a["remote_state"] == "remote", "remote_state": a["remote_state"],
+            "hot": hot, "gcs": gcs, "tier": tier, "source": j.get("source", j["company"]), "pct": a["pct"], "summary": a["summary"],
+            "points": a["points"], "salary": a["salary"], "reasons": a["reasons"], "evidence": a["evidence"], "rules": analyze.RULES,
+            "detail_ok": bool(text) or j["kind"] == "linkedin"}
+
+
 def needs_retry(rec):
     """A posting saved without its description, or scored by older rules, is read again on the next run."""
     ok = rec.get("detail_ok")
@@ -228,10 +242,9 @@ def is_applied(job):
 
 
 def load_state():
-    try:
-        return json.load(open(STATE))
-    except Exception:
+    if not os.path.exists(STATE):
         return {"jobs": {}, "last_digest": ""}
+    return json.load(open(STATE, encoding="utf-8"))
 
 
 def send_email(subject, body):
@@ -341,18 +354,9 @@ def main():
             continue
         fetched += 1
         text, posted = fetch_detail(j)
-        a = analyze.analyze(j["title"], text, j["remote"], j["loc"], CFG["profile"], posted)
-        gcs = bool(GCS.search(j["title"]))
-        tier = a["tier"] if not (gcs and a["tier"] == "C") else "B"
-        hot = (tier == "A" and a["pct"] >= CFG.get("alert_min_pct", 22)) or (tier == "B" and j["kind"] != "linkedin" and a["pct"] >= CFG.get("alert_min_pct_b", 15))
-        rec = {"company": j["company"], "title": j["title"], "loc": j["loc"], "url": j["url"], "first_seen": run_id,
-               "last_seen": run_id, "remote": a["remote_state"] == "remote", "remote_state": a["remote_state"],
-               "hot": hot, "gcs": gcs, "tier": tier, "source": j.get("source", j["company"]), "pct": a["pct"], "summary": a["summary"], "points": a["points"], "salary": a["salary"],
-               "reasons": a["reasons"], "evidence": a["evidence"], "rules": analyze.RULES,
-               "detail_ok": bool(text) or j["kind"] == "linkedin"}
-        if old:
-            rec["first_seen"] = old["first_seen"]
+        rec = score(j, text, posted, run_id, old)
         seen[j["id"]] = rec
+        hot = rec["hot"]
         if hot and not old and os.environ.get("SKIP_FIRST_RUN_ALERTS") != "1":
             new_hot.append(rec)
     print(f"analyzed {fetched} new postings (cap {cap})")
@@ -371,7 +375,7 @@ def main():
         state["last_digest"] = now.isoformat()
 
     write_report(seen, run_id)
-    json.dump(state, open(STATE, "w"), indent=1, ensure_ascii=False)
+    json.dump(state, open(STATE, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     print(f"new hot: {len(new_hot)}  tracked: {len(seen)}")
 
 

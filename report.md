@@ -2,7 +2,7 @@
 
 El porcentaje es una estimación por reglas. No es una estadística.
 
-# Remotas (prioridad) (16)
+# Remotas (prioridad) (7)
 
 ## 35% Roche: Laboratory Workflow & Automation Consultant
 - Ubicación: Washington, District of Columbia, United States of America | Remoto: remote
@@ -16,53 +16,23 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: &#xa;&#xa; Job Description This position requires 1-5 years technical/customer support experience with the opportunity for accelerated growth. As a Customer Support Specialist you will be the first voice the client will hear and the first level of support.
 - Puntos: Remoto confirmado; Pide 1 años de experiencia; Patrocinio no mencionado; Palabras clave: escalation, hardware, troubleshoot; Soporte de 2do nivel o global
 
-## 29% Thermo Fisher: Global Support Specialist (Tier 1 Software Support)
-- Ubicación: 3 Locations | Remoto: remote
-- Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Courtaboeuf-France/Global-Support-Specialist--Tier-1-Software-Support-_R-01361030
-- Resumen: The Global Support Specialist serves as the first point of contact for software customer support, delivering timely and professional Tier 1 assistance to users across multiple regions and time zones. The ideal candidate is customer-focused, process-oriented, and comfortable working in a fast-paced SaaS environment supporting a global customer base.
-- Puntos: Remoto confirmado; Patrocinio no mencionado; Palabras clave: automation, escalation; Soporte de 2do nivel o global
-
 ## 28% Abbott: Informatics Technical Service Specialist UKI
 - Ubicación: United Kingdom - Remote | Remoto: remote
 - Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Remote/Informatics-Technical-Service-Specialist-UKI_31160995
 - Resumen: We’re looking for an AlinIQ Informatics Technical Specialist to deliver and support complex IT infrastructure solutions spanning Abbott's Digital Health applications. In this field-based position, you’ll play a key role throughout the full project lifecycle — from implementation and configuration to optimisation, training, and ongoing customer support.
 - Puntos: Remoto confirmado; Patrocinio no mencionado; Palabras clave: LIS, diagnostic, hardware, middleware
 
-## 26% Thermo Fisher: Technical Support Specialist, PPA
-- Ubicación: Beijing, China | Remoto: remote
-- Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Beijing-China/Technical-Support-Specialist--PPA_R-01377805
-- Resumen: DESCRIPTION: Join our team at Thermo Fisher Scientific as a Technical Support Specialist II, where you'll contribute to delivering excellent technical support solutions. You'll collaborate with professionals across multiple departments to resolve complex technical issues, improve processes, and ensure customer satisfaction.
-- Puntos: Remoto confirmado; Pide 2 años de experiencia; Patrocinio no mencionado; Viaje 25%; Soporte de 2do nivel o global
-
-## 21% Thermo Fisher: Technical Support Specialist, Trace Elemental Analysis - REMOTE
-- Ubicación: Remote, Florida, USA | Remoto: remote
-- Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Remote-Florida-USA/Technical-Support-Specialist--Trace-Elemental-Analysis---REMOTE_R-01375949-1
-- Resumen: DESCRIPTION: Join our Technical Support team at Thermo Fisher Scientific as a Technical Support Specialist III supporting our Trace Elemental Analysis (TEA) portfolio. You'll serve as a trusted technical resource for customers and internal teams, diagnosing complex hardware, software, application, and instrument performance issues through remote support technologies and systema
-- Puntos: Remoto confirmado; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: chemistry, diagnostic, hardware, remote support, troubleshoot; Viaje 30%; Soporte de 2do nivel o global
-
-## 20% Danaher: Clinical Solution Specialist Japan
-- Ubicación: JPN - Remote | Remoto: remote
-- Enlace: https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/JPN---Remote/Clinical-Solution-Specialist-Japan_R1322506-1
-- Resumen: -
-- Puntos: Remoto confirmado; Patrocinio no mencionado
-
-## 16% Agilent: Atomic Spectroscopy Technical Solution Specialist
-- Ubicación: China-Remote Location-Chengdu​ | Remoto: remote
-- Enlace: https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/China-Remote-Location-Chengdu/Atomic-Spectroscopy-Technical-Solution-Specialist_4040108
-- Resumen: Job Description Serve as the regional owner of the Atomic Spectroscopy product portfolio, driving sustainable business growth and market expansion. Develop and execute regional business plans, including funnel management, opportunity prioritization, and territory growth strategies.
-- Puntos: Remoto confirmado; Patrocinio no mencionado; Palabras clave: chemistry; Abierta hace 70 días
+## 21% TalentHop: Customer Technical Support Specialist
+- Ubicación: Estados Unidos | Remoto: remote
+- Enlace: https://www.linkedin.com/jobs/view/4501677489
+- Resumen: They celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, sexual orientation, or national origin.
+- Puntos: Remoto confirmado; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: connectivity, hardware, network, remote support, troubleshoot; Turnos, fines de semana o guardias; Salario USD 65,500 a 80,500; Soporte de 2do nivel o global
 
 ## 14% Bio-Rad: Technical Support Engineer – Clinical Diagnostics (Remote)
 - Ubicación: - | Remoto: remote
 - Enlace: https://careers.bio-rad.com/jobs/technical-support-engineer-clinical-diagnostics-remote-texas-united-states
 - Resumen: Communicate all aspects of system operation, assay performance, troubleshooting, and maintenance to customers. This is a remote position that requires providing after-hours support (on-call) as part of a scheduled rotation.
 - Puntos: Remoto confirmado; Pide 5 años (te faltan 3); Patrocinio no mencionado; Palabras clave: chemistry, diagnostic, network, troubleshoot; Turnos, fines de semana o guardias; Salario USD 66,200 a 90,950
-
-## 13% Agilent: Technical Solution Specialist-LC-Shanghai
-- Ubicación: China-Remote Location-Shanghai​ | Remoto: remote
-- Enlace: https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/China-Remote-Location-Shanghai/Technical-Solution-Specialist-LC-Shanghai_4039858
-- Resumen: Through technical support, gain insights into laboratory workflows in pharmaceuticals, food, cosmetics, and chemical materials industries, identify customer needs, and uncover business opportunities; Collaborate with the sales and after-sales teams to provide technical support for liquid chromatography and single quadrupole instruments before and after sales;
-- Puntos: Remoto confirmado; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: chemistry, chromatography, hardware; Viaje 40%; Abierta hace 72 días
 
 ## 6% Agilent: Technical Solution Specialist-LC-Shanghai
 - Ubicación: China-Remote Location-Shanghai​ | Remoto: remote
@@ -76,31 +46,7 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: We are seeking a Technical Support Engineer specialising in SaaS data management and analytics software for the life sciences industry. You will provide technical support to pharmaceutical companies, biotechnology organisations, and healthcare institutions, primarily in Japan, supporting Signals One and associated analytics experiences, including Spotfire.
 - Puntos: Remoto confirmado; Pide 3 años (te falta poco); Patrocinio no mencionado; Pide idioma: japanese; Palabras clave: Python, network
 
-## 2% Danaher: Senior Program Discovery Consultant, Performance Partnership
-- Ubicación: Mellingen, Switzerland | Remoto: remote
-- Enlace: https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Mellingen-Switzerland/Senior-Program-Discovery-Consultant--Performance-Partnership_R1324234
-- Resumen: At Beckman Coulter Diagnostics, one of Danaher’s 15&#43; operating companies, our work saves lives—and we’re all united by a shared commitment to innovate for tangible impact. As a global leader in clinical diagnostics, Beckman Coulter Diagnostics has challenged convention to elevate the diagnostic laboratory’s role in improving patient health for more than 90 years.
-- Puntos: Remoto confirmado; Patrocinio no mencionado; Pide idioma: arabic, french, german; Palabras clave: LIS, diagnostic, network; Viaje 30%
-
-## 2% Danaher: Senior Program Delivery Consultant, Performance Partnership (f/m/d)
-- Ubicación: Dusseldorf, Germany | Remoto: remote
-- Enlace: https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Dusseldorf-Germany/Senior-Program-Delivery-Consultant--Performance-Partnership--f-m-d-_R1324237-1
-- Resumen: At Beckman Coulter Diagnostics, one of Danaher’s 15&#43; operating companies, our work saves lives—and we’re all united by a shared commitment to innovate for tangible impact. As a global leader in clinical diagnostics, Beckman Coulter Diagnostics has challenged convention to elevate the diagnostic laboratory’s role in improving patient health for more than 90 years.
-- Puntos: Remoto confirmado; Patrocinio no mencionado; Pide idioma: arabic, french, german; Palabras clave: LIS, diagnostic; Viaje 75%
-
-## 2% Danaher: Senior Program Delivery Consultant, Performance Partnership
-- Ubicación: Mellingen, Switzerland | Remoto: remote
-- Enlace: https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Mellingen-Switzerland/Senior-Program-Delivery-Consultant--Performance-Partnership_R1324239
-- Resumen: At Beckman Coulter Diagnostics, one of Danaher’s 15&#43; operating companies, our work saves lives—and we’re all united by a shared commitment to innovate for tangible impact. As a global leader in clinical diagnostics, Beckman Coulter Diagnostics has challenged convention to elevate the diagnostic laboratory’s role in improving patient health for more than 90 years.
-- Puntos: Remoto confirmado; Patrocinio no mencionado; Pide idioma: arabic, french, german; Palabras clave: LIS, diagnostic; Viaje 75%
-
-## 2% Danaher: Senior Program Discovery Consultant, Performance Partnership
-- Ubicación: GBR - Amersham Place - Multi Opco | Remoto: remote
-- Enlace: https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/GBR---Amersham-Place---Multi-Opco/Senior-Program-Discovery-Consultant--Performance-Partnership_R1322152
-- Resumen: At Beckman Coulter Diagnostics, one of Danaher’s 15&#43; operating companies, our work saves lives—and we’re all united by a shared commitment to innovate for tangible impact. As a global leader in clinical diagnostics, Beckman Coulter Diagnostics has challenged convention to elevate the diagnostic laboratory’s role in improving patient health for more than 90 years.
-- Puntos: Remoto confirmado; Patrocinio no mencionado; Pide idioma: arabic, french, german; Palabras clave: LIS, diagnostic, network; Viaje 30%
-
-# No remotas pero de 2do nivel o global (23)
+# No remotas pero de 2do nivel o global (18)
 
 ## 35% Roche: Technical Support Engineer - Core Lab North 1
 - Ubicación: Taipei, Taipei City, Taiwan | Remoto: unknown
@@ -156,23 +102,17 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: • Provide training on devices and equipment to technicians and Abbott Representatives. Instruct customers in maintenance and troubleshooting procedures.
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: LIS, automation, connectivity, diagnostic, laboratory automation; Turnos, fines de semana o guardias; Soporte de 2do nivel o global
 
+## 22% TaskVerse: Technical Support Specialist
+- Ubicación: Estados Unidos | Remoto: unknown
+- Enlace: https://www.linkedin.com/jobs/view/4502370515
+- Resumen: supports professional growth in a quality-focused environment that values customer service, continuous improvement, and scientific innovation. Associate Full-time IT System Training and Support
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: chemistry, diagnostic, hardware, remote support; Viaje 30%; Soporte de 2do nivel o global
+
 ## 20% Agilent: Product Support Engineer
 - Ubicación: US-CA-Santa Clara | Remoto: unknown
 - Enlace: https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Santa-Clara/Product-Support-Engineer_4040034
 - Resumen: Agilent Technologies, Inc., is committed to creating and maintaining an inclusive in the workplace where everyone is welcome, and strives to support candidates with disabilities. If you have a disability and need assistance with any part of the application or interview process or have questions about workplace accessibility, please email job_posting@agilent.com or contact +1-26
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: chemistry, chromatography, remote support; Salario USD 134,208; Soporte de 2do nivel o global
-
-## 20% Thermo Fisher: Technical Support Specialist II
-- Ubicación: Remote, Texas, USA | Remoto: hybrid
-- Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Remote-Texas-USA/Technical-Support-Specialist-II_R-01374918
-- Resumen: As a Technical Support Specialist, you will provide product consultation to customers, channel partners, service personnel and other Business Unit partners. Applying different technologies through effective troubleshooting, you will help minimize disruption to our customer’s operations.
-- Puntos: Híbrido o presencial (no es 100% remoto); Pide 2 años de experiencia; Patrocinio no mencionado; Palabras clave: chemistry, escalation, remote support; Soporte de 2do nivel o global
-
-## 20% Thermo Fisher: Technical Support Specialist II
-- Ubicación: Tewksbury, Massachusetts, USA | Remoto: hybrid
-- Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Tewksbury-Massachusetts-USA/Technical-Support-Specialist-II_R-01374917
-- Resumen: As a Technical Support Specialist, you will provide product consultation to customers, channel partners, service personnel and other Business Unit partners. Applying different technologies through effective troubleshooting and customer training, you will help minimize disruption to our customers’ operations.
-- Puntos: Híbrido o presencial (no es 100% remoto); Pide 2 años de experiencia; Patrocinio no mencionado; Palabras clave: chemistry, escalation, remote support; Soporte de 2do nivel o global
 
 ## 18% Agilent: Product Support Engineer, LC/MS
 - Ubicación: US-CA-Santa Clara | Remoto: unknown
@@ -186,17 +126,11 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Travel Required: Occasional Shift: Day Duration: No End Date Job Function: Services & Support Full time
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: remote support; Soporte de 2do nivel o global
 
-## 11% Thermo Fisher: Global Technical Support Engineer (m/f/d)
-- Ubicación: Wuppertal, Germany | Remoto: unknown
-- Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Wuppertal-Germany/Global-Technical-Support-Engineer--m-f-d-_R-01378057
-- Resumen: Discover impactful work: We are seeking a Global Technical Support Engineer (m/f/d) to maintain and optimize enterprise applications and systems infrastructure. You'll provide essential support for both laboratory and business applications, ensuring maximum uptime and performance while troubleshooting technical issues across the organization.
-- Puntos: No dice remoto en el texto; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: hardware, troubleshoot; Soporte de 2do nivel o global
-
-## 10% Danaher: Senior Technical Support Engineer - ONSITE
-- Ubicación: Indianapolis, Indiana, United States | Remoto: unknown
-- Enlace: https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Indianapolis-Indiana-United-States/Senior-Technical-Support-Engineer---ONSITE_R1324574
-- Resumen: We are partners in time and accelerate answers to critical questions through the power of automation. Global Technical Support Engineer is responsible for supporting field personnel needing assistance, owning escalated customer issues and driving improvements to product through engineering sustainment efforts.
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: automation, hardware; Viaje 10%; Salario USD 88,000; Soporte de 2do nivel o global
+## 15% Thermo Fisher Scientific: Technical Support Specialist, Trace Elemental Analysis - REMOTE
+- Ubicación: Florida | Remoto: unknown
+- Enlace: https://www.linkedin.com/jobs/view/4497928073
+- Resumen: DESCRIPTION: Join our Technical Support team at Thermo Fisher Scientific as a Technical Support Specialist III supporting our Trace Elemental Analysis (TEA) portfolio. You'll serve as a trusted technical resource for customers and internal teams, diagnosing complex hardware, software, application, and instrument performance issues through remote support technologies and systema
+- Puntos: No dice remoto en el texto; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: chemistry, diagnostic, hardware, remote support, troubleshoot; Viaje 30%; Soporte de 2do nivel o global
 
 ## 8% Abbott: Remote Support Specialist
 - Ubicación: China > Shanghai : Caohejing SBP Phase III, No. 1016 Tian Lin Road | Remoto: unknown
@@ -210,37 +144,19 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Tier-2 Technical Escalation & On-Market Support : Delivering Tier-2 hotline support to reduce system downtime and drive rapid resolution of issues. Applies deep technical expertise in assay performance, troubleshooting, and domain practices to offer guidance and direction across cross-functional teams.
 - Puntos: Híbrido o presencial (no es 100% remoto); Pide 5 años (te faltan 3); Patrocinio no mencionado; Palabras clave: Global Customer Support, NGS, Python, Roche, chemistry, escalation; Conoces la plataforma: Roche; Viaje 25%; Salario USD 90,800 a 168,600; Soporte de 2do nivel o global
 
+## 4% DeepHealth: Technical Services Engineer
+- Ubicación: Estados Unidos | Remoto: unknown
+- Enlace: https://www.linkedin.com/jobs/view/4483147028
+- Resumen: The Technical Services Engineer is the first point of contact for users, providing expert support, troubleshooting issues, and contributing to a seamless healthcare IT experience. This role works closely with cross-functional teams to resolve incidents, maintain high service quality, and continuously improve support processes.
+- Puntos: No dice remoto en el texto; Pide 5 años (te faltan 3); Patrocinio no mencionado; Palabras clave: diagnostic, hardware; Turnos, fines de semana o guardias; Salario USD 90,000 a 100,000; Soporte de 2do nivel o global
+
 ## 3% Roche: Technical Services Partner
 - Ubicación: Athens, Attiki, Greece | Remoto: unknown
 - Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Athens/Technical-Services-Partner_202612-131780
 - Resumen: may be available, we will provide the relevant compensation details later in the hiring process. Information about the compensation package for this position will be provided ahead of any interview.
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado; Pide idioma: greek; Palabras clave: LIS, Roche, automation, chemistry, diagnostic, hardware; Conoces la plataforma: Roche; Turnos, fines de semana o guardias; Soporte de 2do nivel o global
 
-## 2% Danaher: Senior Specialist - Technical Customer Support - Bangalore (Open)
-- Ubicación: Bangalore, Karnataka, India | Remoto: hybrid
-- Enlace: https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Bangalore-Karnataka-India/Senior-Specialist---Technical-Customer-Support---Bangalore--Open-_R1323942
-- Resumen: At Beckman Coulter Diagnostics, one of Danaher’s 15&#43; operating companies, our work saves lives—and we’re all united by a shared commitment to innovate for tangible impact. As a global leader in clinical diagnostics, Beckman Coulter Diagnostics has challenged convention to elevate the diagnostic laboratory’s role in improving patient health for more than 90 years.
-- Puntos: Híbrido o presencial (no es 100% remoto); Pide 7 años (muy por encima); Patrocinio no mencionado; Palabras clave: diagnostic, escalation, hematology; Soporte de 2do nivel o global
-
-## 2% Danaher: Product Support Associate
-- Ubicación: Morocco | Remoto: unknown
-- Enlace: https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Morocco/Product-Support-Associate_R1320030
-- Resumen: The Product Support Associate serves as the primary point of contact for customers across the Africa region requiring technical assistance with Cepheid products and solutions. As a member of the Tier 1 Technical Support Team, this role provides technical product support to both internal and external customers via telephone, email, web-based platforms, and remote support tools.
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Pide idioma: arabic, french; Palabras clave: diagnostic, escalation, remote support; Soporte de 2do nivel o global
-
-## 2% Thermo Fisher: GTS-F APAC Technical Support Specialist
-- Ubicación: 3 Locations | Remoto: hybrid
-- Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Giheung-Korea-Republic-of/GTS-F-APAC-Technical-Support-Specialist_R-01374759
-- Resumen: include, but are not exclusively: Provide superior support in the form of technical assistance (remote & onsite) to the regional service teams in your area of product specialization. Partner with the central Global Technical Service (GTS) team and cross-functional departments to bring in the service-related requirements and to sustain support through the life of the system.
-- Puntos: Híbrido o presencial (no es 100% remoto); Pide 5 años (te faltan 3); Patrocinio no mencionado; Palabras clave: diagnostic; Viaje 50%; Soporte de 2do nivel o global
-
-## 2% Illumina: Customer Care Specialist 2
-- Ubicación: Brazil - Sao Paulo | Remoto: unknown
-- Enlace: https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/Brazil---Sao-Paulo/Customer-Care-Specialist-2_43042-JOB
-- Resumen: Supports internal and external customers by ensuring high-quality and timely execution of requests, contributing to an exceptional customer experience. Primary Responsibilities may include: Perform case triage, assignment, and resolve customer cases in Salesforce.
-- Puntos: No dice remoto en el texto; NO patrocina visa; Abierta hace 80 días; Soporte de 2do nivel o global
-
-# Otras de soporte (52)
+# Otras de soporte (37)
 
 ## 28% Roche: Technical Support Partner
 - Ubicación: Thailand, Bangkok, Thailand | Remoto: unknown
@@ -302,18 +218,6 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Diagnose and analyse organisational systems to align strategy, culture, and processes with business goals. Provide coaching and an advisory role to senior leaders and teams to enhance effectiveness and performance.
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: Roche; Conoces la plataforma: Roche
 
-## 22% Abbott: 31144411 Digital Health Solutions Consultant-CRDx- Rungis H/F
-- Ubicación: France > Rungis : Miami Building | Remoto: unknown
-- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/France--Rungis--Miami-Building/XMLNAME-31144411-Digital-Health-Solutions-Executive--CRDx--Rungis-H-F_31168706
-- Resumen: Responsabilities : Responsible for advanced presentation of AlinIQ Solutions to clients, supporting Core Sales Team and/or DHSE and to validate client's medical and technical needs, ensuring their expectation are meet, by proposing the best offer accordantly.
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Publicada hace 2 días
-
-## 20% Danaher: Synthetic Biology Automation Specialist (Liquid Handling)
-- Ubicación: Coralville, Iowa, United States | Remoto: unknown
-- Enlace: https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Coralville-Iowa-United-States/Synthetic-Biology-Automation-Specialist--Liquid-Handling-_R1323389
-- Resumen: Manager, Custom Solutions Manufacturing and is part of Synthetic Biology Custom Solutions Manufacturing team located in Coralville, IA and will work on-site. In this role, you will have the opportunity to: Design and implement customized automation solutions within Synthetic Biology manufacturing systems in support of customer projects.
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: NGS, automation, molecular
-
 ## 19% Abbott: Technical Support Associate
 - Ubicación: Philippines - Taguig City | Remoto: hybrid
 - Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Philippines---Taguig-City/Technical-Support-Associate_31165726
@@ -326,41 +230,17 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: provides first line technical support to end users, distributors and commercial teams via phone, web-based tools and e-mail. Technical support assists the customer by providing guidance on the products intended use and addressing specific user issues.
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado
 
-## 19% Abbott: Emergency Care Workflow Specialist: Point of Care
-- Ubicación: 6 Locations | Remoto: unknown
-- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Maidenhead/Emergency-Care-Workflow-Specialist--Point-of-Care_31169037
-- Resumen: Apply Lean and Six Sigma methodologies to drive improvements in patient flow, resource utilisation and overall departmental performance. Provide expert guidance on observation patient selection criteria, care pathways and operational best practices.
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: diagnostic
-
-## 18% Thermo Fisher: Deskside Support Engineer
-- Ubicación: Covingham, Swindon, United Kingdom | Remoto: unknown
-- Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Covingham-Swindon-United-Kingdom/Deskside-Support-Engineer_R-01375888
-- Resumen: Support existing and new IT infrastructure and applications for designated function/site/application platform (SME). Utilise the service management tool and updating as incidents are progressed or resolved.
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: hardware, network; Viaje 20%
-
 ## 18% Roche: ERP Solution Consultant - SAP Quality
 - Ubicación: Madrid, Spain | Remoto: unknown
 - Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Madrid/ERP-Solution-Consultant---SAP-Quality_202611-129152-1
 - Resumen: You will solve complex problems, make independent product-level decisions, provide technical oversight, and report at the product or product line level. Stakeholder Management Interacts within and across multiple product squads within a domain, working directly with all stakeholders.
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: Roche, connectivity; Conoces la plataforma: Roche; Abierta hace 36 días
 
-## 18% Abbott: Technical Solution Design Specialist, Core Diagnostics
-- Ubicación: Vietnam - Ho Chi Minh City | Remoto: unknown
-- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Vietnam---Ho-Chi-Minh-City/Technical-Solution-Design-Specialist--Core-Diagnostics_31159622
-- Resumen: Interface with the project implementation to ensure smooth installation and customer satisfaction by meeting all the deliverables as listed in the SOW.
-- Puntos: No dice remoto en el texto; Pide 2 años de experiencia; Patrocinio no mencionado; Palabras clave: automation, laboratory automation; Abierta hace 122 días
-
-## 17% Thermo Fisher: Senior Automation Specialist II
-- Ubicación: Richmond, Virginia, USA | Remoto: unknown
-- Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Richmond-Virginia-USA/Senior-Automation-Specialist-II_R-01377508
-- Resumen: Independently performs program optimization and validation of complex scripts. Performs self and peer review of the data for accuracy and compliance with reporting requirements prior to submission to QA and issuance to customers.
-- Puntos: No dice remoto en el texto; Exige autorización de trabajo en el país; Palabras clave: Python, automation, chemistry, hardware, molecular, troubleshoot; Salario USD 80,000; Publicada hace 2 días
-
-## 17% Abbott: Professional Education Consultant
-- Ubicación: China - Beijing | Remoto: unknown
-- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/China---Beijing/Professional-Education-Consultant_31169569
-- Resumen: Provides clinical sales field support to both new and existing customers and other field personnel. Conducts on-site education and consulting, and supports establishment and maintenance of customer relations with healthcare professionals and organizations.
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado
+## 18% Roche: ERP Solution Consultant - External Manufacturing (iCollab) - Aspire sustain
+- Ubicación: Hyderabad, Telangāna, India | Remoto: hybrid
+- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Hyderabad/ERP-Solution-Consultant---External-Manufacturing--iCollab----Aspire-sustain_202607-119628-1
+- Resumen: & Team As a member of our newly established ERP Make & Asset Management team within Roche Digital Technology (RDT), you will be a vital asset in driving our global operations forward. Key Responsibilities E2E Solution Delivery & Integration: Work as a key contributor within the Make team to design, deliver, and support ERP capabilities supporting External Manufacturing and coll
+- Puntos: Híbrido o presencial (no es 100% remoto); Patrocinio no mencionado; Palabras clave: Roche, middleware; Conoces la plataforma: Roche
 
 ## 16% Abbott: Japan Head of Technical Product Support (Abbott Diagnostics Medical Chiba Manufacturing Site )
 - Ubicación: Japan - Matsudo | Remoto: unknown
@@ -368,29 +248,23 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: The primary responsibility for this role is to manage the technical and scientific development of new and existing projects. The role is expected to establish development strategy, oversee design reviews, and serve as the technical &#34;go-to&#34; person for our lateral flow platforms.
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: diagnostic
 
-## 14% Abbott: Сервисный инженер / Technical Service Specialist
-- Ubicación: Russia - Moscow | Remoto: unknown
-- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Russia---Moscow/----Technical-Service-Specialist_31146556
-- Resumen: JOB DESCRIPTION: Для замещения вакантной должности мы объявляем конкурс на позицию Сервисного инженера (Подразделение лабораторной диагностики). JOB FAMILY: Field Services DIVISION: CRLB Core Lab LOCATION: Russia &gt; Moscow : Remote ADDITIONAL LOCATIONS: WORK SHIFT: Standard TRAVEL: Yes, 10 % of the Time MEDICAL SURVEILLANCE: Not Applicable SIGNIFICANT WORK ACTIVITIES: Not App
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado
+## 16% Hamilton: Automation Specialist 80 - 100 % (w/m/d)
+- Ubicación: Bonaduz, Grisones, Suiza | Remoto: unknown
+- Enlace: https://www.linkedin.com/jobs/view/4440181818
+- Resumen: Getreu der Vision "We drive innovation to improve people's lives" liefern die Hamilton Unternehmen seit 1950 Lösungen für die Gesundheitsbranche. Wir sind ein innovativer Vorreiter was Beatmungsgeräte, das automatisierte Pipettieren und Lagern von Proben sowie die Entwicklung von Prozesssensoren anbelangt.
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: automation
 
-## 14% Abbott: Сервисный инженер / Technical Service Specialist
-- Ubicación: Russia - Krasnodar | Remoto: unknown
-- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Russia---Krasnodar/----Technical-Service-Specialist_31114092
-- Resumen: JOB DESCRIPTION: Компания Abbott является мировым лидером в области медицины и помогает людям жить полной жизнью на всех ее этапах. Наши технологии, меняющие жизнь людей, охватывают широкий спектр инновационных продуктов и решений, включая диагностику, медицинские устройства, питание и лекарственные препараты.
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado
+## 14% Roche: Area Customer Support Lead - Application 地区客户支持负责人 - 应用支持
+- Ubicación: Urumqi, Xinjiang, China's Mainland | Remoto: unknown
+- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Urumqi/Area-Customer-Support-Lead---Application----_202611-130749
+- Resumen: Our efforts result in more than 26 million people treated with our medicines and over 30 billion tests conducted using our Diagnostics products.
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: Roche; Conoces la plataforma: Roche
 
 ## 14% Abbott: Technical Service Specialist – Core Lab (Eastern Nova Scotia)
 - Ubicación: Canada - Nova Scotia | Remoto: unknown
 - Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Canada---Nova-Scotia/Technical-Service-Specialist---Core-Lab--Eastern-Nova-Scotia-_31169203
 - Resumen: We’re empowering smarter medical and economic decision making to help transform the way people manage their health at all stages of life. Every day, more than 10 million tests are run on Abbott’s diagnostics instruments, providing lab results for millions of people.
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado; Viaje 30%; Turnos, fines de semana o guardias; Salario USD 63,750
-
-## 14% Abbott: Technical Services Specialist (Karlovy Vary, Most, Ústí nad Labem)
-- Ubicación: Czech Republic - Usti nad Labem | Remoto: unknown
-- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Czech-Republic---Usti-nad-Labem/Technical-Services-Specialist--Karlovy-Vary--Most--st-nad-Labem-_31160671
-- Resumen: Troubleshoots technical problems and issues, determines technical solution in accordance with product and customer specifications, and recommends actions to company or customer representatives for coordinative product solution.
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado
 
 ## 14% BD: Consultant Clinique/Attaché à la promotion du médicament Secteur Grand Est-Paris-Hauts De France H/F
 - Ubicación: Paris | Remoto: unknown
@@ -404,47 +278,23 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Creates a shared vision with the team and helps them with change management implementation. PhD); business management post graduate degree (e.g.
 - Puntos: No dice remoto en el texto; Pide 4 años (te faltan 2); Patrocinio no mencionado; Palabras clave: Roche, chemistry; Conoces la plataforma: Roche
 
-## 12% Thermo Fisher: Sr. Scientific Support Specialist
-- Ubicación: Thousand Oaks, California, USA | Remoto: unknown
-- Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Thousand-Oaks-California-USA/Sr-Scientific-Support-Specialist_R-01378438
-- Resumen: For example, this may include individuals requiring assistance because of hearing, vision, mobility, or cognitive impairments. If you are a job seeker with a disability, or assisting a person with a disability, and require accessibility assistance or an accommodation to apply for one of our jobs, please submit a request by telephone at 1-855-471-2255*.
-- Puntos: No dice remoto en el texto; Pide 2 años de experiencia; Patrocinio no mencionado
-
 ## 11% Abbott: Technical Support Scientist
 - Ubicación: United States - California - Pomona | Remoto: unknown
 - Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---California---Pomona/Technical-Support-Scientist_31165798-1
 - Resumen: Connect with us at www.abbott.com , on Facebook at www.facebook.com/Abbott and on Twitter &#64;AbbottNews. The base pay for this position is $81,500.00 – $141,300.00 In specific locations, the pay range may vary from the range posted.
 - Puntos: No dice remoto en el texto; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: chemistry, diagnostic; Salario USD 81,500
 
-## 11% Thermo Fisher: Senior Automation Specialist (Hamilton) - GMP
-- Ubicación: Middleton, Wisconsin, USA | Remoto: hybrid
-- Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Middleton-Wisconsin-USA/Senior-Automation-Specialist--Hamilton----GMP_R-01374423
-- Resumen: Independently performs program optimization and validation of complex scripts. Provides leadership and mentoring to team members in order to improve their technical expertise and scientific knowledge.
-- Puntos: Híbrido o presencial (no es 100% remoto); Exige autorización de trabajo en el país; Palabras clave: automation, chemistry, hardware, molecular, troubleshoot; Publicada hace 3 días
+## 11% Roche: ERP Solution Consultant - EHS
+- Ubicación: Hyderabad, Telangāna, India | Remoto: unknown
+- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Hyderabad/ERP-Solution-Consultant---EHS_202607-119609
+- Resumen: Coordinates and cooperates with a team of external consultants and developers for support processes, change management and DevOps setup. Works and cooperates with a team of external consultants and developers for change and incident management processes in either Waterfall, DevOps or Agile team configurations.
+- Puntos: No dice remoto en el texto; Pide 5 años (te faltan 3); Patrocinio no mencionado; Palabras clave: Roche; Conoces la plataforma: Roche; Viaje 10%
 
-## 10% Abbott: Regional Laboratory Equipment Business Development and Support Specialist
-- Ubicación: Uzbekistan - Tashkent | Remoto: unknown
-- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Uzbekistan---Tashkent/Regional-Laboratory-Equipment-Business-Development-and-Support-Specialist_31160927
-- Resumen: We’re empowering smarter medical and economic decision-making to help transform the way people manage their health at all stages of life. Every day, more than 10 million tests are run on Abbott’s diagnostics instruments, providing lab results for millions of people.
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: diagnostic; Viaje 50%; Abierta hace 108 días
-
-## 10% Abbott: Regional Laboratory Equipment Business Development and Support Specialist
-- Ubicación: Kazakhstan - Almaty | Remoto: unknown
-- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Kazakhstan---Almaty/Regional-Laboratory-Equipment-Business-Development-and-Support-Specialist_31148706
-- Resumen: We’re empowering smarter medical and economic decision-making to help transform the way people manage their health at all stages of life. Every day, more than 10 million tests are run on Abbott’s diagnostics instruments, providing lab results for millions of people.
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: diagnostic; Viaje 50%; Abierta hace 239 días
-
-## 8% Abbott: Специалист по технической поддержке / Customer support specialist (Подразделение лабораторной диагностики)
-- Ubicación: Russia - Moscow | Remoto: unknown
-- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Russia---Moscow/------Customer-support-specialist-----_31124420
-- Resumen: JOB DESCRIPTION: Компания Abbott является мировым лидером в области медицины и помогает людям жить полной жизнью на всех ее этапах. Наши технологии, меняющие жизнь людей, охватывают широкий спектр инновационных продуктов и решений, включая диагностику, медицинские устройства, питание и лекарственные препараты.
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Abierta hace 527 días
-
-## 7% Abbott: Technical Solution Design Specialist - Core Lab Diagnostics
-- Ubicación: Philippines - Taguig City | Remoto: unknown
-- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Philippines---Taguig-City/Technical-Solution-Design-Specialist---Core-Lab-Diagnostics_31151398
-- Resumen: Core Diagnostics We’re empowering smarter medical and economic decision making to help transform the way people manage their health at all stages of life. Every day, more than 10 million tests are run on Abbott’s diagnostics instruments, providing lab results for millions of people.
-- Puntos: No dice remoto en el texto; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: automation, diagnostic, hematology; Abierta hace 87 días
+## 10% Roche: ERP Functional Consultant
+- Ubicación: Warsaw, Masovian, Poland | Remoto: hybrid
+- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Warsaw/ERP-Business-Analyst_202607-118518-1
+- Resumen: Evaluating strategic solution options, including functional design, value analysis, and risk assessment, to ensure the delivery of high-performing ERP solutions. SAP PaPM Expertise: Hands-on functional/implementation experience in SAP Profitability and Performance Management (SAP PaPM) ( Required ).
+- Puntos: Híbrido o presencial (no es 100% remoto); Patrocinio no mencionado; Palabras clave: Roche; Conoces la plataforma: Roche; Abierta hace 104 días
 
 ## 6% Revvity: Customer Support Engineer Sacramento, California
 - Ubicación: Sacramento | Remoto: unknown
@@ -458,11 +308,17 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: We provide competitive and comprehensive benefits to our employees. Log-In instructions are provided towards the bottom of the Bswift page.
 - Puntos: No dice remoto en el texto; Pide 5 años (te faltan 3); Patrocinio no mencionado; Palabras clave: chromatography, network, troubleshoot
 
-## 6% Danaher: Senior Program Discovery Consultant, Performance Partnership (f/m/d)
-- Ubicación: Dusseldorf, Germany | Remoto: unknown
-- Enlace: https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Dusseldorf-Germany/Senior-Program-Discovery-Consultant--Performance-Partnership--f-m-d-_R1324233
-- Resumen: -
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado
+## 5% Remote Hunter: Senior Customer Technical Support Specialist - 2nd Shift- REMOTE
+- Ubicación: Estados Unidos | Remoto: unknown
+- Enlace: https://www.linkedin.com/jobs/view/4502354612
+- Resumen: Respond to customer inquiries via phone and other communication channels during the 2nd shift hours. Resolve hardware, software, assay, and training-related issues for Clinical Chemistry instruments.
+- Puntos: No dice remoto en el texto; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: chemistry, diagnostic, hardware; Turnos, fines de semana o guardias
+
+## 5% Remote Hunter: Senior Customer Technical Support Specialist - 2nd Shift- REMOTE
+- Ubicación: Estados Unidos | Remoto: unknown
+- Enlace: https://www.linkedin.com/jobs/view/4503954740
+- Resumen: Respond to customer inquiries via phone and other communication channels during the 2nd shift hours. Resolve hardware, software, assay, and training-related issues for Clinical Chemistry instruments.
+- Puntos: No dice remoto en el texto; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: chemistry, diagnostic, hardware; Turnos, fines de semana o guardias
 
 ## 5% Roche: Team Lead Solution Workflow Simulation
 - Ubicación: Sant Cugat del Vallès, Barcelona, Spain | Remoto: unknown
@@ -482,23 +338,11 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Application Support: Lead Application Specialists in delivering pre-installation, installation, method validation, assay configuration, and post-installation support for assigned diagnostic platforms. KPI Management & Data Analytics: Continuously monitor operational effectiveness and drive targeted service improvements.
 - Puntos: No dice remoto en el texto; Pide 5 años (te faltan 3); Patrocinio no mencionado; Pide idioma: czech; Palabras clave: Global Customer Support, Roche, diagnostic, escalation, hardware, network; Conoces la plataforma: Roche
 
-## 2% Abbott: Technical Service Specialist - Core Diagnotics - Karlstad
-- Ubicación: Sweden - Solna | Remoto: unknown
-- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Sweden---Solna/Technical-Service-Specialist---Core-Diagnotics---Karlstad_31164982
-- Resumen: is measured by customer satisfaction (NPS), achievement of service key performance indicators, and regional economic growth and profitability. Proven track record in a similar position supported by management and customer references is preferred; however, we also encourage recent graduates to apply.
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Pide idioma: swedish; Palabras clave: diagnostic, hardware, troubleshoot
-
 ## 2% Illumina: Staff Systems Support Engineer
 - Ubicación: England - Cambridge | Remoto: unknown
 - Enlace: https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/England---Cambridge/Staff-Systems-Support-Engineer_43523-JOB-1
 - Resumen: As a Staff Systems Support Engineer, you will work closely with Illumina's R&D teams to ensure the sequencing instrument fleet is operational, reliable, and capable of supporting critical development activities. You will leverage your technical expertise across hardware, software, firmware, and systems troubleshooting to maximize instrument performance and enable innovation.
 - Puntos: No dice remoto en el texto; NO patrocina visa; Palabras clave: chemistry, hardware, troubleshoot; Salario GBP 69,500 a 104,300
-
-## 2% Danaher: Technical Support Administrative
-- Ubicación: Milan, Italy | Remoto: hybrid
-- Enlace: https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Milan-Italy/Technical-Support-Specialist_R1323694
-- Resumen: also supports customer training, service-related activities, and collaboration with Sales and Product Marketing to help ensure a high level of customer satisfaction. This position reports to the Technical Service Manager, part of the Technical Support Team in the Netherlands, and will be an on-site role in our office in Milan.
-- Puntos: Híbrido o presencial (no es 100% remoto); Pide 1 años de experiencia; Patrocinio no mencionado; Pide idioma: italian; Palabras clave: automation, connectivity; Turnos, fines de semana o guardias; Salario EUR 28,000 a 36,000
 
 ## 2% Roche: Senior Healthcare Transformation Consultant - NAM RIS
 - Ubicación: Indianapolis, Indiana, United States of America | Remoto: unknown
@@ -512,41 +356,23 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Clinical Enablement & Training System: Design and deliver tailored user training, bedside mentoring, and change-management enablement for frontline lab practitioners and clinicians, minimizing friction and fostering active, habitual adoption. Other Tasks: Knowledge Assets & Best Practice Codification: Codify on-site implementation SOPs, deployment of playbooks and troubleshooti
 - Puntos: No dice remoto en el texto; Pide 5 años (te faltan 3); Patrocinio no mencionado; Pide idioma: mandarin; Palabras clave: LIS, Python, Roche, diagnostic, digital pathology, network; Conoces la plataforma: Roche; Abierta hace 45 días
 
-## 2% Danaher: Scientific Consultant
-- Ubicación: Basel, Switzerland | Remoto: hybrid
-- Enlace: https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Basel-Switzerland/Scientific-Consultant_R1322528
-- Resumen: The Scientific Account Manager (SAM) is responsible for serving as the link between customers and Genedata, bringing together scientific expertise, technical knowledge, and consulting skills. This position reports to the Lead Scientific Account Management and is part of the Scientific Account Management team in the Business Unit Biologics located in Basel, Switzerland and will 
-- Puntos: Híbrido o presencial (no es 100% remoto); Patrocinio no mencionado; Pide idioma: french; Palabras clave: Python, automation; Publicada hace 3 días
+## 2% Roche: (Sr) Business Consulting & Implementation Lead
+- Ubicación: Shanghai, Shanghai, China's Mainland | Remoto: unknown
+- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Shanghai/XMLNAME--Sr--Business-Consulting---Implementation-Lead_202610-127581-1
+- Resumen: Partner with leadership and business units to diagnose operational challenges, standardizing and redesigning operating models through GenAI, Agentic Workflows, and Intelligent Automation. Company Business Initiatives Implementation Lead end-to-end management for core, complex, and groundbreaking enterprise strategic initiative, ensuring high-quality delivery and goal achievemen
+- Puntos: No dice remoto en el texto; Pide 8 años (muy por encima); Patrocinio no mencionado; Palabras clave: Roche, automation; Conoces la plataforma: Roche
 
-## 2% Danaher: CUSTOMER CARE SPECIALIST
-- Ubicación: Bangalore, Karnataka, India | Remoto: hybrid
-- Enlace: https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Bangalore-Karnataka-India/CUSTOMER-CARE-SPECIALIST_R1321196
-- Resumen: We are partners in time and accelerate answers to critical questions through the power of automation. Coordinate export documentation, freight calculations, and logistics with forwarding agents to support on-time delivery and revenue recognition.
-- Puntos: Híbrido o presencial (no es 100% remoto); Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: automation; Abierta hace 33 días
+## 2% Roche: (Sr) Business Consulting & Implementation Lead - Localization
+- Ubicación: Shanghai, Shanghai, China's Mainland | Remoto: unknown
+- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Shanghai/XMLNAME--Sr--Business-Consulting---Implementation-Lead---Localization_202610-127579
+- Resumen: Partner with leadership and business units to diagnose operational challenges, standardizing and redesigning operating models through GenAI, Agentic Workflows, and Intelligent Automation. Company Business Initiatives Implementation Lead end-to-end management for core, complex, and groundbreaking enterprise strategic initiative, ensuring high-quality delivery and goal achievemen
+- Puntos: No dice remoto en el texto; Pide 8 años (muy por encima); Patrocinio no mencionado; Palabras clave: Roche, automation; Conoces la plataforma: Roche
 
-## 2% Abbott: Digital Health Solutions Consultant (m/f/d)
-- Ubicación: Germany - Wiesbaden-Delkenheim | Remoto: unknown
-- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Germany---Wiesbaden-Delkenheim/Digital-Health-Solutions-Consultant--m-f-d-_31164342-1
-- Resumen: JOB DESCRIPTION: Abbott is a global healthcare leader, creating breakthrough science to improve people’s health. We’re always looking towards the future, anticipating changes in medical science and technology.
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Pide idioma: german; Abierta hace 66 días
-
-## 2% Abbott: Workflow & Observation Program Specialist (m/f/d) Point of Care, Germany & Austria
-- Ubicación: Germany - Wiesbaden-Delkenheim | Remoto: unknown
-- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Germany---Wiesbaden-Delkenheim/Workflow---Observation-Program-Specialist--m-f-d--Point-of-Care--Germany---Austria_31169798
-- Resumen: supports both strategic customer engagements and internal capability development across International Markets. Support executive-level discussions regarding operational transformation initiatives.
-- Puntos: No dice remoto en el texto; Pide 7 años (muy por encima); Patrocinio no mencionado; Pide idioma: german; Palabras clave: escalation
-
-## 2% Agilent: GC/GCMS Technical Solution Specialist
-- Ubicación: Taiwan-Chungli | Remoto: unknown
-- Enlace: https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/Taiwan-Chungli/Instrument-Sales-Beijing_4035991
-- Resumen: Job Description Provide application consultation, on-site support, and demonstrate the latest GC/GCMS technologies and workflow solutions. Design and perform customer sample tests, interpret results, and effectively communicate the technical and business value of Agilent solutions.
-- Puntos: No dice remoto en el texto; Pide 3 años (te falta poco); Patrocinio no mencionado; Pide idioma: chinese; Palabras clave: chemistry; Viaje 50%; Abierta hace 88 días
-
-## 2% Illumina: Staff Scientist, Protein Engineering Lab Automation
-- Ubicación: Singapore - Woodlands - NorthCoast | Remoto: unknown
-- Enlace: https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/Singapore---Woodlands---NorthCoast/Staff-Scientist--Protein-Engineering-Lab-Automation_43873-JOB
-- Resumen: Configure and connect lab instruments such as liquid handlers, plate readers, incubators, high-content imagers, and robotic arms, using vendor software, APIs, or SDKs. Work includes but is not limited to cloning, expression and purification of recombinant proteins, and screening for positive mutants through biochemical assays on liquid handler.
-- Puntos: No dice remoto en el texto; Pide 3 años (te falta poco); NO patrocina visa; Palabras clave: NGS, automation, laboratory automation, molecular, troubleshoot; Abierta hace 33 días
+## 2% Abbott: Clinical Consultant, MCS - East Bay, CA
+- Ubicación: United States - California - Sacramento | Remoto: unknown
+- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---California---Sacramento/Clinical-Specialist--MCS---East-Bay--CA_31155945-1
+- Resumen: Our portfolio of life-changing technologies spans the spectrum of healthcare, with leading businesses and products in diagnostics, medical devices, nutritionals and branded generic medicines. Our 122,000 colleagues serve people in more than 160 countries.
+- Puntos: No dice remoto en el texto; Pide 3 años (te falta poco); Patrocinio no mencionado; Salario USD 68,000; Abierta hace 45 días
 
 ## 2% BD: Consultant en Déploiement Bilingue / Bilingual Deployment Consultant (QC or ON)
 - Ubicación: Quebec | Remoto: unknown

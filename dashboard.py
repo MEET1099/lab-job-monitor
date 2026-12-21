@@ -1,5 +1,6 @@
 """Builds docs/index.html from seen.json. One self-contained dashboard page."""
 import json
+import analyze
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -365,13 +366,7 @@ def build():
     jobs = list(state["jobs"].values())
     latest = max((j.get("last_seen", "") for j in jobs), default="")
     out = []
-    def why_hidden(j):
-        if j.get("domain") == "no_lab":
-            return "off"
-        if j.get("role") == "otro_rol":
-            return "other"
-        return "block" if j.get("blocker") else None
-    hidden = [why_hidden(j) for j in jobs]
+    hidden = [analyze.hidden(j) for j in jobs]
     off, other, block = (hidden.count(k) for k in ("off", "other", "block"))
     for j, h in zip(jobs, hidden):
         if h:

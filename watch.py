@@ -326,7 +326,7 @@ def line(r):
 
 
 def write_report(seen, run_id):
-    rows = [r for r in seen.values() if r.get("last_seen") == run_id and r.get("pct")]
+    rows = [r for r in seen.values() if r.get("last_seen") == run_id and r.get("pct") and not analyze.hidden(r)]
     names = {"A": "Remotas (prioridad)", "B": "No remotas pero de 2do nivel o global", "C": "Otras de soporte"}
     out = ["# Vacantes vigentes", "", "El porcentaje es una estimación por reglas. No es una estadística.", ""]
     for t in "ABC":
@@ -422,7 +422,8 @@ def main():
     weekly = now.weekday() == 0 and state.get("last_digest", "")[:10] != now.date().isoformat()
     if weekly or os.environ.get("FORCE_DIGEST") == "1":
         cut = (now - timedelta(days=7)).isoformat()
-        rows = [r for r in seen.values() if r["first_seen"] >= cut and r.get("tier") in ("A", "B") and r.get("last_seen") == run_id]
+        rows = [r for r in seen.values() if r["first_seen"] >= cut and r.get("tier") in ("A", "B") and r.get("last_seen") == run_id
+                and not analyze.hidden(r) and r.get("domain") != "lab_rel"]
         rows.sort(key=lambda r: (r["tier"], -r["pct"]))
         body = "\n\n".join(("[REMOTA] " if r["tier"] == "A" else "[no remota] ") + line(r) for r in rows[:10]) or "Sin vacantes nuevas esta semana."
         notify("Resumen semanal de vacantes", body, email=True)

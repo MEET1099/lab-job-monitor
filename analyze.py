@@ -337,3 +337,12 @@ def analyze(title, text, listing_remote, loc, profile, posted=None, today=None, 
         points.append("Soporte de 2do nivel o global")
     return {"tier": tier, "l2g": l2g, "remote_state": state, "years": years, "salary": salary, "langs": sorted(langs), "age": age,
             "pct": pct, "points": points, "reasons": reasons, "summary": _summary(t), "evidence": ev, "domain": dom, "role": rol, "blocker": block}
+
+
+def hidden(rec):
+    """Why a saved posting stays out of the dashboard, report and digest: off, other, block or None."""
+    if rec.get("domain") == "no_lab":
+        return "off"
+    if rec.get("role") == "otro_rol":
+        return "other"
+    return "block" if rec.get("blocker") else None

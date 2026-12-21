@@ -44,11 +44,15 @@ def strip(html):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html or "")).replace("&nbsp;", " ")
 
 
+INCOMPLETE = set()  # sources that failed this run: their postings are not closed, only unread
+
+
 def fetch_workday(src, queries):
     base = f"https://{src['host']}/wday/cxs/{src['tenant']}/{src['site']}"
     found, fails = {}, 0
     for q in queries:
         if fails >= 2:
+            INCOMPLETE.add(src["name"])
             print(f"[blocked] {src['name']}: demasiados 429, se omite el resto de esta fuente en este equipo", file=sys.stderr)
             break
         for off in (0, 20):
@@ -57,6 +61,7 @@ def fetch_workday(src, queries):
                 fails = 0
             except Exception as e:
                 fails += 1
+                INCOMPLETE.add(src["name"])
                 print(f"[warn] {src['name']} '{q}': {e}", file=sys.stderr)
                 break
             page = j.get("jobPostings", [])
@@ -85,6 +90,7 @@ def fetch_oracle(src, queries):
         try:
             j = http(url)
         except Exception as e:
+            INCOMPLETE.add(src["name"])
             print(f"[warn] {src['name']} '{q}': {e}", file=sys.stderr)
             continue
         for p in ((j.get("items") or [{}])[0].get("requisitionList") or []):
@@ -128,6 +134,7 @@ def fetch_html(src, queries):
             time.sleep(1.2)
             html = urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "replace")
         except Exception as e:
+            INCOMPLETE.add(src["name"])
             print(f"[warn] {src['name']} '{q}': {e}", file=sys.stderr)
             continue
         p = _A(); p.feed(html)
@@ -157,6 +164,7 @@ def fetch_phenom(src, queries):
             fails, total = 0, e.get("totalHits", 0)
         except Exception as ex:
             fails += 1
+            INCOMPLETE.add(src["name"])
             print(f"[warn] {src['name']} from={off}: {ex}", file=sys.stderr)
             continue
         page = e["data"]["jobs"]
@@ -405,6 +413,10 @@ def main():
         if hot and not old and os.environ.get("SKIP_FIRST_RUN_ALERTS") != "1":
             new_hot.append(rec)
     print(f"analyzed {fetched} new postings (cap {cap})")
+    kept = [r for k, r in seen.items() if k.split(":")[0] in INCOMPLETE and r.get("last_seen") != run_id]
+    for r in kept:
+        r["last_seen"] = run_id
+    print(f"  portals with errors: {sorted(INCOMPLETE) or 'none'}; postings kept as open: {len(kept)}", flush=True)
     mine = set(CFG["profile"].get("languages", ["english", "spanish"]))
     for rec in seen.values():
         if "blocker" not in rec:

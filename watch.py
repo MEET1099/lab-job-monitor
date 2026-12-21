@@ -359,18 +359,23 @@ def main():
     all_jobs = []
     runner = os.environ.get("RUNNER", "")
     mine = lambda s: (runner != "actions" or s.get("run_on") != "pc") and (runner != "pc" or s.get("run_on") == "pc")
-    for s in filter(mine, CFG["workday"]):
-        all_jobs += fetch_workday(s, CFG["queries"])
+    sources = [(fetch, s) for kind, fetch in (("workday", fetch_workday), ("oracle", fetch_oracle), ("phenom", fetch_phenom), ("html", fetch_html))
+               for s in filter(mine, CFG.get(kind, []))]
+    for fetch, s in sources:
+        all_jobs += fetch(s, CFG["queries"])
         print(f"  {s['name']}: total so far {len(all_jobs)}", flush=True)
-    for s in filter(mine, CFG["oracle"]):
-        all_jobs += fetch_oracle(s, CFG["queries"])
-        print(f"  {s['name']}: total so far {len(all_jobs)}", flush=True)
-    for s in filter(mine, CFG.get("phenom", [])):
-        all_jobs += fetch_phenom(s, CFG["queries"])
-        print(f"  {s['name']}: total so far {len(all_jobs)}", flush=True)
-    for s in filter(mine, CFG.get("html", [])):
-        all_jobs += fetch_html(s, CFG["queries"])
-        print(f"  {s['name']}: total so far {len(all_jobs)}", flush=True)
+    retry = [(fetch, s) for fetch, s in sources if s["name"] in INCOMPLETE]
+    if retry:
+        pause = CFG.get("retry_pause_s", 120)
+        print(f"  retrying {len(retry)} portals with errors after {pause}s", flush=True)
+        time.sleep(pause)
+        have = {j["id"] for j in all_jobs}
+        for fetch, s in retry:
+            INCOMPLETE.discard(s["name"])
+            more = [j for j in fetch(s, CFG["queries"]) if j["id"] not in have]
+            all_jobs += more
+            have.update(j["id"] for j in more)
+            print(f"  {s['name']} retry: +{len(more)}{' (still failing)' if s['name'] in INCOMPLETE else ''}", flush=True)
     alerts = mail.fetch_linkedin_mail() if runner != "pc" else []
     print(f"  LinkedIn alerts in Gmail: {len(alerts)}", flush=True)
     portal = {(j["company"], _norm(j["title"])) for j in all_jobs}

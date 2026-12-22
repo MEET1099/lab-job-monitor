@@ -321,7 +321,7 @@ def analyze(title, text, listing_remote, loc, profile, posted=None, today=None, 
             pass
     if age is not None:
         if age <= 3:
-            add(8, "publicada hace pocos días"); points.append(f"Publicada hace {age} días")
+            add(8, "publicada hace pocos días"); points.append("Publicada " + {0: "hoy", 1: "ayer"}.get(age, f"hace {age} días"))
         elif age <= 10:
             add(3, "reciente")
         elif age > 30:

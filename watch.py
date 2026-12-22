@@ -351,50 +351,98 @@ def line(r):
 SKIP_POINT = re.compile(r"^(Palabras clave|Remoto confirmado|No dice remoto|Soporte de 2do nivel)")
 
 
+WATCH_POINT = re.compile(r"te falta|muy por encima|^NO patrocina|no mencionado|^Exige|^Pide idioma|^Viaje|^Turnos|^Abierta hace|^Híbrido|^No dice")
+BUTTON = "display:inline-block;padding:9px 16px;border-radius:6px;background:#0969da;color:#fff;font-size:14px;font-weight:600;text-decoration:none"
+
+
+def esc(t):
+    return _html.escape(_html.unescape(str(t or "")))
+
+
+def job_head(r, size=16):
+    """Title, company, place and score badge."""
+    color = "#1a7f37" if r["pct"] >= 30 else "#9a6700" if r["pct"] >= 20 else "#57606a"
+    return (f'<table width="100%" cellpadding="0" cellspacing="0"><tr>'
+            f'<td valign="top"><a href="{esc(r["url"])}" style="color:#111;font-size:{size}px;font-weight:600;text-decoration:none">{esc(r["title"])}</a>'
+            f'<div style="color:#57606a;font-size:13px;margin-top:2px">{esc(r["company"])} · {esc(r["loc"] or "Sin ubicación")}</div></td>'
+            f'<td valign="top" align="right" width="56"><span style="display:inline-block;padding:4px 8px;border-radius:8px;'
+            f'background:{color};color:#fff;font-weight:700;font-size:14px">{r["pct"]}%</span></td></tr></table>')
+
+
+def job_chips(tags):
+    return "".join(f'<span style="display:inline-block;margin:0 4px 4px 0;padding:2px 8px;border-radius:10px;'
+                   f'background:#f1f3f5;color:#444;font-size:12px">{esc(t)}</span>' for t in tags)
+
+
+def job_kind(r):
+    return [t for t, on in (("Consultoría", r.get("role") == "consultoria"), ("IT de laboratorio", r.get("domain") == "lab_it")) if on]
+
+
+def job_buttons(r):
+    search = ""
+    if "linkedin.com" in r["url"]:
+        q = urllib.parse.quote(f'"{r["title"]}" {r["company"]} careers OR jobs OR workday')
+        search = (f' <a href="https://www.google.com/search?q={q}" style="color:#0969da;font-size:13px;'
+                  f'text-decoration:none;margin-left:12px">Buscar en la empresa</a>')
+    return f'<div style="margin-top:12px"><a href="{esc(r["url"])}" style="{BUTTON}">Ver vacante</a>{search}</div>'
+
+
+def job_box(inner):
+    return f'<tr><td style="padding:14px 16px;border:1px solid #e5e7eb;border-radius:10px;background:#fff">{inner}</td></tr><tr><td height="10"></td></tr>'
+
+
+def email_page(title, subtitle, body, dashboard):
+    link = (f'<a href="{dashboard}" style="color:#0969da;text-decoration:none;font-weight:600">Abrir el dashboard</a> · ' if dashboard else "")
+    return (f'<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"></head><body style="margin:0;background:#f6f8fa;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif">'
+            f'<table width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:24px 12px">'
+            f'<table width="100%" cellpadding="0" cellspacing="0" style="max-width:620px">'
+            f'<tr><td style="font-size:22px;font-weight:700;color:#111">{title}</td></tr>'
+            f'<tr><td style="color:#57606a;font-size:14px;padding:4px 0 14px">{subtitle}</td></tr>'
+            f'{body}<tr><td style="padding-top:12px;color:#8c959f;font-size:12px">{link}'
+            f'El porcentaje es una estimación por reglas, no una estadística.</td></tr>'
+            f'</table></td></tr></table></body></html>')
+
+
+def alert_html(r, dashboard):
+    """Email for one new posting: what fits, what to check first, and the full summary."""
+    points = r.get("points", [])
+    pay = [p for p in points if p.startswith("Salario")]
+    watch = [p for p in points if WATCH_POINT.search(p)]
+    good = [p for p in points if p not in pay + watch]
+    def block(name, items, color):
+        rows = "".join(f'<div style="color:#333;font-size:14px;line-height:1.5;padding:3px 0 3px 10px;border-left:3px solid {color};margin-top:4px">{esc(p)}</div>' for p in items)
+        return f'<div style="margin-top:16px;color:#111;font-size:13px;font-weight:700">{name}</div>{rows}' if items else ""
+    kind = job_kind(r)
+    summary = esc(r.get("summary"))
+    inner = (job_head(r, 18)
+             + (f'<div style="margin-top:8px">{job_chips(kind)}</div>' if kind else "")
+             + "".join(f'<div style="margin-top:10px;color:#111;font-size:15px;font-weight:600">{esc(p)}</div>' for p in pay)
+             + block("Por qué encaja contigo", good, "#1a7f37") + block("Revisa antes de aplicar", watch, "#bf8700")
+             + (f'<div style="margin-top:16px;color:#111;font-size:13px;font-weight:700">Resumen</div><div style="color:#333;font-size:14px;line-height:1.5;margin-top:4px">{summary}</div>' if summary else "")
+             + job_buttons(r))
+    where = "Remota" if r["tier"] == "A" else "Presencial o híbrida, de 2do nivel o global"
+    return email_page("Nueva vacante para ti", where, job_box(inner), dashboard)
+
+
 def digest_html(rows, dashboard):
-    esc = lambda t: _html.escape(_html.unescape(str(t or "")))
     def card(r):
-        color = "#1a7f37" if r["pct"] >= 30 else "#9a6700" if r["pct"] >= 20 else "#57606a"
-        tags = [t for t, on in (("Consultoría", r.get("role") == "consultoria"), ("IT de laboratorio", r.get("domain") == "lab_it")) if on]
-        tags += [p for p in r.get("points", []) if not SKIP_POINT.match(p)][:5]
-        chips = "".join(f'<span style="display:inline-block;margin:0 4px 4px 0;padding:2px 8px;border-radius:10px;'
-                        f'background:#f1f3f5;color:#444;font-size:12px">{esc(t)}</span>' for t in tags)
         summary = esc(r.get("summary"))
         summary = summary[:260].rsplit(" ", 1)[0] + "…" if len(summary) > 260 else summary
-        search = ""
-        if "linkedin.com" in r["url"]:
-            q = urllib.parse.quote(f'"{r["title"]}" {r["company"]} careers OR jobs OR workday')
-            search = (f' <a href="https://www.google.com/search?q={q}" style="color:#0969da;font-size:13px;'
-                      f'text-decoration:none;margin-left:12px">Buscar en la empresa</a>')
-        return (f'<tr><td style="padding:14px 16px;border:1px solid #e5e7eb;border-radius:10px;background:#fff">'
-                f'<table width="100%" cellpadding="0" cellspacing="0"><tr>'
-                f'<td valign="top"><a href="{esc(r["url"])}" style="color:#111;font-size:16px;font-weight:600;text-decoration:none">{esc(r["title"])}</a>'
-                f'<div style="color:#57606a;font-size:13px;margin-top:2px">{esc(r["company"])} · {esc(r["loc"] or "Sin ubicación")}</div></td>'
-                f'<td valign="top" align="right" width="56"><span style="display:inline-block;padding:4px 8px;border-radius:8px;'
-                f'background:{color};color:#fff;font-weight:700;font-size:14px">{r["pct"]}%</span></td></tr></table>'
-                f'<div style="margin-top:8px">{chips}</div>'
-                + (f'<div style="color:#333;font-size:13px;line-height:1.45;margin-top:4px">{summary}</div>' if summary else "")
-                + f'<div style="margin-top:10px"><a href="{esc(r["url"])}" style="display:inline-block;padding:7px 14px;border-radius:6px;'
-                f'background:#0969da;color:#fff;font-size:13px;font-weight:600;text-decoration:none">Ver vacante</a>{search}</div>'
-                f'</td></tr><tr><td height="10"></td></tr>')
+        tags = job_kind(r) + [p for p in r.get("points", []) if not SKIP_POINT.match(p)][:5]
+        return job_box(job_head(r) + f'<div style="margin-top:8px">{job_chips(tags)}</div>'
+                       + (f'<div style="color:#333;font-size:13px;line-height:1.45;margin-top:4px">{summary}</div>' if summary else "")
+                       + job_buttons(r))
     def section(name, group):
         if not group:
             return ""
-        return (f'<tr><td style="padding:18px 0 8px;font-size:13px;font-weight:700;letter-spacing:.04em;color:#57606a;'
+        return (f'<tr><td style="padding:4px 0 8px;font-size:13px;font-weight:700;letter-spacing:.04em;color:#57606a;'
                 f'text-transform:uppercase">{name} ({len(group)})</td></tr>' + "".join(card(r) for r in group))
     remote = [r for r in rows if r["tier"] == "A"]
     onsite = [r for r in rows if r["tier"] == "B"]
     body = (section("Remotas", remote) + section("Presenciales o híbridas, de 2do nivel o global", onsite)
             or '<tr><td style="padding:24px 0;color:#57606a">Sin vacantes nuevas esta semana.</td></tr>')
-    link = (f'<a href="{dashboard}" style="color:#0969da;text-decoration:none;font-weight:600">Abrir el dashboard</a> · ' if dashboard else "")
-    return (f'<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"></head><body style="margin:0;background:#f6f8fa;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif">'
-            f'<table width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:24px 12px">'
-            f'<table width="100%" cellpadding="0" cellspacing="0" style="max-width:620px">'
-            f'<tr><td style="font-size:22px;font-weight:700;color:#111">Resumen semanal de vacantes</td></tr>'
-            f'<tr><td style="color:#57606a;font-size:14px;padding-top:4px">{len(remote)} remotas · {len(onsite)} presenciales o híbridas de 2do nivel · nuevas en los últimos 7 días</td></tr>'
-            f'{body}<tr><td style="padding-top:12px;color:#8c959f;font-size:12px">{link}'
-            f'El porcentaje es una estimación por reglas, no una estadística.</td></tr>'
-            f'</table></td></tr></table></body></html>')
+    return email_page("Resumen semanal de vacantes",
+                      f"{len(remote)} remotas · {len(onsite)} presenciales o híbridas de 2do nivel · nuevas en los últimos 7 días", body, dashboard)
 
 
 def write_report(seen, run_id):
@@ -509,9 +557,11 @@ def main():
     mark_applications(seen, apps)
     print(f"  application emails: {len(apps)}, postings marked: {sum(1 for r in seen.values() if r.get('app'))}", flush=True)
 
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    dashboard = f"https://{repo.split('/')[0].lower()}.github.io/{repo.split('/')[1]}/" if "/" in repo else ""
     for r in new_hot:
         tag = "REMOTA" if r["tier"] == "A" else "NO remota, 2do nivel o global"
-        notify(f"{tag} {r['pct']}% {r['company']}: {r['title']}", line(r), r["url"], high=(r["tier"] == "A" and r["pct"] >= 35), email=(r["tier"] == "A"))
+        notify(f"{tag} {r['pct']}% {r['company']}: {r['title']}", line(r), r["url"], high=(r["tier"] == "A" and r["pct"] >= 35), email=(r["tier"] == "A"), html=alert_html(r, dashboard))
 
     if weekly or os.environ.get("FORCE_DIGEST") == "1":
         cut = (now - timedelta(days=7)).isoformat()
@@ -520,8 +570,6 @@ def main():
         rows.sort(key=lambda r: (r["tier"], -r["pct"]))
         rows = rows[:10]
         body = "\n\n".join(("[REMOTA] " if r["tier"] == "A" else "[no remota] ") + line(r) for r in rows) or "Sin vacantes nuevas esta semana."
-        repo = os.environ.get("GITHUB_REPOSITORY", "")
-        dashboard = f"https://{repo.split('/')[0].lower()}.github.io/{repo.split('/')[1]}/" if "/" in repo else ""
         notify("Resumen semanal de vacantes", body, email=True, html=digest_html(rows, dashboard))
         state["last_digest"] = now.isoformat()
 

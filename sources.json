@@ -16,7 +16,7 @@
       "run_on": "pc"
     },
     {
-      "name": "Danaher",
+      "name": "Danaher", "by_date": false,
       "host": "danaher.wd1.myworkdayjobs.com",
       "tenant": "danaher",
       "site": "DanaherJobs",

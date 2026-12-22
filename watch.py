@@ -475,7 +475,8 @@ def main():
     full = weekly or state.get("rules", analyze.RULES) != analyze.RULES
     read = state.setdefault("read", {})  # portal -> last run that listed all its new postings
     if not full:
-        for s in CFG["workday"]:
+        # Danaher lists several blocks, each newest first, so stopping early would skip the later ones.
+        for s in (s for s in CFG["workday"] if s.get("by_date", True)):
             last = read.get(s["name"])
             s["days"] = min(30, (now - datetime.fromisoformat(last)).days + 1) if last else 7
     print(f"workday: {'every query' if full else 'only new postings'}", flush=True)

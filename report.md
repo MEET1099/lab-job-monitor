@@ -2,7 +2,7 @@
 
 El porcentaje es una estimación por reglas. No es una estadística.
 
-# Remotas (prioridad) (6)
+# Remotas (prioridad) (10)
 
 ## 35% Roche: Laboratory Workflow & Automation Consultant
 - Ubicación: Washington, District of Columbia, United States of America | Remoto: remote
@@ -22,11 +22,29 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: We’re looking for an AlinIQ Informatics Technical Specialist to deliver and support complex IT infrastructure solutions spanning Abbott's Digital Health applications. In this field-based position, you’ll play a key role throughout the full project lifecycle — from implementation and configuration to optimisation, training, and ongoing customer support.
 - Puntos: Remoto confirmado; Patrocinio no mencionado; Palabras clave: LIS, diagnostic, hardware, middleware
 
+## 28% Thermo Fisher: North America Remote Service Engineer III (Dual Beam) US Remote
+- Ubicación: 14 Locations | Remoto: remote
+- Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Remote-Massachusetts-USA/North-America-Remote-Service-Engineer-III--Dual-Beam--US-Remote_R-01379121
+- Resumen: supports North America and requires travel of up to 20% annually for on-site Field Service activities, meetings, and training. Day-to-day activities include: Provide first-line remote technical support to customers.
+- Puntos: Remoto confirmado; Patrocinio no mencionado; Palabras clave: connectivity, diagnostic, escalation, hardware, remote support, troubleshoot; Viaje 20%; Publicada hace 0 días; Soporte de 2do nivel o global
+
 ## 21% Thermo Fisher: Technical Support Specialist, Trace Elemental Analysis - REMOTE
 - Ubicación: Remote, Florida, USA | Remoto: remote
 - Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Remote-Florida-USA/Technical-Support-Specialist--Trace-Elemental-Analysis---REMOTE_R-01375949-1
 - Resumen: DESCRIPTION: Join our Technical Support team at Thermo Fisher Scientific as a Technical Support Specialist III supporting our Trace Elemental Analysis (TEA) portfolio. You'll serve as a trusted technical resource for customers and internal teams, diagnosing complex hardware, software, application, and instrument performance issues through remote support technologies and systema
 - Puntos: Remoto confirmado; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: chemistry, diagnostic, hardware, remote support, troubleshoot; Viaje 30%; Soporte de 2do nivel o global
+
+## 21% Repligen Corporation: Technical Support Engineer II
+- Ubicación: Massachusetts, Estados Unidos | Remoto: remote
+- Enlace: https://www.linkedin.com/jobs/view/4479637576
+- Resumen: Repligen is seeking a motivated and detail-oriented Technical Support Engineer II to join our dedicated Service team. This role is responsible for providing technical support to customers, field service engineers, commercial teams, and internal stakeholders using Repligen bioprocessing products and technologies.
+- Puntos: Remoto confirmado; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: chemistry, escalation, hardware, remote support, troubleshoot
+
+## 21% Repligen Corporation: Technical Support Engineer II
+- Ubicación: Bridgewater, NJ | Remoto: remote
+- Enlace: https://www.linkedin.com/jobs/view/4479649013
+- Resumen: Repligen is seeking a motivated and detail-oriented Technical Support Engineer II to join our dedicated Service team. This role is responsible for providing technical support to customers, field service engineers, commercial teams, and internal stakeholders using Repligen bioprocessing products and technologies.
+- Puntos: Remoto confirmado; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: chemistry, escalation, hardware, remote support, troubleshoot
 
 ## 14% Bio-Rad: Technical Support Engineer – Clinical Diagnostics (Remote)
 - Ubicación: - | Remoto: remote
@@ -39,6 +57,12 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Colorado---Remote/Acute-Product-Consultant_31163062-2
 - Resumen: Contributor to the overall Acute Business including latest competitive selling arguments, product development suggestions and sales support materials. Clinical experience in areas relevant to acute mechanical circulatory support Bachelor’s degree or equivalent combination of education/experience.
 - Puntos: Remoto confirmado; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: diagnostic, molecular; Salario USD 83,300; Abierta hace 81 días
+
+## 2% BD: Sr. Interoperability Consultant
+- Ubicación: San Diego | Remoto: remote
+- Enlace: https://jobs.bd.com/en/job/san-diego/sr-interoperability-consultant/159/104912035392
+- Resumen: Provides leadership to BD customers post implementation of EMR interoperability and integrated solutions products. Provides advanced HL7 message interpretation and failure resolution to customers and ability to escalate to technical SME when appropriate.
+- Puntos: Remoto confirmado; Pide 6 años (muy por encima); Patrocinio no mencionado; Palabras clave: escalation; Viaje 100%; Turnos, fines de semana o guardias; Salario USD 115,000; Soporte de 2do nivel o global
 
 # No remotas pero de 2do nivel o global (8)
 
@@ -97,6 +121,12 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Enlace: https://qiagen.wd502.myworkdayjobs.com/QIAGEN/job/Sao-Paulo/Customer-Care-Representative--Sao-Paulo-_JR00001357
 - Resumen: Working closely with the commercial team and colleagues across QIAGEN, you will help the region meet its targets while building strong, lasting relationships with the customers you support. What we offer Bonus/Commission Local benefits Referral Program Volunteer Day Internal Academy ( QIALearn ) Employee Assistance Program Hybrid work (conditional to your role) Our people are t
 - Puntos: Híbrido o presencial (no es 100% remoto); Menciona LATAM o global; Pide español e inglés (los hablas); Publicada hace 0 días
+
+## 37% Roche: Associate Clinical & Economic Value Consultant
+- Ubicación: Rotkreuz, Zug, Switzerland | Remoto: unknown
+- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Rotkreuz/Associate-Clinical---Economic-Value-Consultant_202612-132610-2
+- Resumen: The solutions will range from supporting the global adoption and implementation of new clinical pathways to delivering strategic insights that help healthcare providers improve productivity and quality of care. You will be empowered and supported to lead the development of analysis with a wide variety of stakeholders globally who will look to you as an expert in economics.
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: Roche, network; Conoces la plataforma: Roche; Publicada hace 0 días
 
 ## 26% Roche: Field Solutions Specialist - South
 - Ubicación: Tbilisi, Georgia | Remoto: unknown
@@ -241,12 +271,6 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Enlace: https://www.linkedin.com/jobs/view/4503954740
 - Resumen: Respond to customer inquiries via phone and other communication channels during the 2nd shift hours. Resolve hardware, software, assay, and training-related issues for Clinical Chemistry instruments.
 - Puntos: No dice remoto en el texto; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: chemistry, diagnostic, hardware; Turnos, fines de semana o guardias
-
-## 5% Roche: Team Lead Solution Workflow Simulation
-- Ubicación: Sant Cugat del Vallès, Barcelona, Spain | Remoto: unknown
-- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Sant-Cugat-del-Valls/Team-Lead-Solution-Workflow-Simulation_202608-121377-1
-- Resumen: will be fostering a culture defined by high performance, continuous improvement, and clear accountability. Resource Management: You plan, direct, and monitor team resources and costs, focusing on short-term subchapter goals and tool planning.
-- Puntos: No dice remoto en el texto; Pide 5 años (te faltan 3); Patrocinio no mencionado; Pide español e inglés (los hablas); Palabras clave: Roche, automation, coagulation, mass spec; Conoces la plataforma: Roche; Abierta hace 46 días
 
 ## 4% Roche: Technology Consultant
 - Ubicación: Madrid, Spain | Remoto: unknown

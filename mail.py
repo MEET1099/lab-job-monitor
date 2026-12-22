@@ -38,15 +38,23 @@ def _body(msg):
     return ""
 
 
-def fetch_linkedin_mail(days=3):
-    user, pw = os.environ.get("GMAIL_USER"), os.environ.get("GMAIL_APP_PASSWORD")
+def _open():
+    """Logged-in Gmail IMAP box, or None without Gmail secrets. App passwords are shown with spaces; Gmail wants them without."""
+    user, pw = (os.environ.get("GMAIL_USER") or "").strip(), (os.environ.get("GMAIL_APP_PASSWORD") or "").replace(" ", "").strip()
     if not user or not pw:
-        return []
+        return None
+    box = imaplib.IMAP4_SSL("imap.gmail.com")
+    box.login(user, pw)
+    return box
+
+
+def fetch_linkedin_mail(days=3):
     since = (datetime.now(timezone.utc) - timedelta(days=days)).strftime("%d-%b-%Y")
     found = {}
     try:
-        box = imaplib.IMAP4_SSL("imap.gmail.com")
-        box.login(user, pw)
+        box = _open()
+        if not box:
+            return []
         box.select("INBOX", readonly=True)
         for sender in SENDERS:
             _, data = box.search(None, f'(FROM "{sender}" SINCE {since})')
@@ -97,13 +105,11 @@ def parse_application(subject, body):
 
 def fetch_applications():
     """Your application emails from the last year: [{'title', 'status', 'date', 'who'}]. Empty without Gmail secrets."""
-    user, pw = os.environ.get("GMAIL_USER"), os.environ.get("GMAIL_APP_PASSWORD")
-    if not user or not pw:
-        return []
     out = []
     try:
-        box = imaplib.IMAP4_SSL("imap.gmail.com")
-        box.login(user.strip(), pw.replace(" ", "").strip())
+        box = _open()
+        if not box:
+            return []
         _, boxes = box.list()
         every = next((re.search(rb'"([^"]+)"$', b).group(1).decode() for b in boxes if b"\\All" in b), "INBOX")
         box.select(f'"{every}"', readonly=True)

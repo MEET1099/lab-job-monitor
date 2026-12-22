@@ -12,6 +12,8 @@ on:
         description: "Enviar prueba de celular y correo (1 = si)"
         required: false
         default: "0"
+concurrency:
+  group: job-watch
 permissions:
   contents: write
 jobs:

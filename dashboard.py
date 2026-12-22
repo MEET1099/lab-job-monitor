@@ -106,11 +106,13 @@ select.ord{width:100%;border:1px solid var(--ln);background:var(--sf2);border-ra
 .runbar{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:10px 14px;margin-bottom:14px;font-size:13px;color:var(--mu)}
 .rbar{height:6px;border-radius:3px;background:var(--ln);margin-top:8px;overflow:hidden}
 .rbar i{display:block;height:100%;background:var(--ac);border-radius:3px;transition:width 1s linear}
-.pop{position:absolute;right:48px;top:62px;width:min(340px,92vw);z-index:25;background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:14px;box-shadow:0 12px 32px -8px rgba(0,0,0,.3)}
+.pop{position:absolute;right:50px;top:calc(100% - 8px);width:min(340px,92vw);z-index:35;background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:14px;box-shadow:0 12px 32px -8px rgba(0,0,0,.3)}
 .pop h2{margin:0 0 8px;font-size:14px}
 .ru{display:grid;grid-template-columns:10px 1fr auto 52px;gap:10px;align-items:center;padding:8px 4px;border-top:1px solid var(--ln);text-decoration:none;color:var(--ink);font-size:13px}
 .ru i{width:8px;height:8px;border-radius:50%;background:var(--mu)}.ru.ok i{background:var(--hi)}.ru.bad i{background:var(--lo)}.ru.run i{background:var(--ac)}
 .ru em{font-style:normal;color:var(--mu)}.ru b{font-weight:600;text-align:right;color:var(--mu)}
+.go2{display:block;margin-top:12px;padding:10px;border-radius:10px;background:var(--ac);color:#fff;text-align:center;text-decoration:none;font-size:14px;font-weight:650}
+.go2.off{background:var(--sf2);color:var(--mu)}
 .nx{margin:10px 0 0;color:var(--mu);font-size:13px}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:40;background:var(--ink);color:var(--bg);border-radius:12px;padding:10px 12px 10px 16px;display:flex;gap:14px;align-items:center;font-size:14px;max-width:92vw;box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .toast button{border:0;background:var(--ac);color:#fff;border-radius:8px;padding:7px 12px;font-weight:650}
@@ -140,8 +142,8 @@ dialog input{width:100%;border:1px solid var(--ln);background:var(--sf2);border-
 <header class="top"><div class="logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></svg></div>
 <h1>Radar de vacantes</h1><span class="upd" id="upd"></span>
 <button class="st" id="st" aria-haspopup="true"><i class="dot"></i><span id="stt">Comprobando</span></button>
-<button class="ib" id="gear" aria-label="Notificaciones"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0112 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 003.4 0"/></svg></button></header>
-<div class="pop" id="pop" hidden></div>
+<button class="ib" id="gear" aria-label="Notificaciones"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0112 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 003.4 0"/></svg></button>
+<div class="pop" id="pop" hidden></div></header>
 <div class="runbar" id="runbar" hidden><div id="runtxt"></div><div class="rbar"><i id="runfill"></i></div></div>
 <section class="kpis" id="kpis"></section>
 <div class="layout">
@@ -313,25 +315,29 @@ async function send(extra){
 $("#tphone").onclick=()=>send({}).catch(()=>$("#msg").textContent="Sin conexión.");
 $("#tmail").onclick=()=>{const m=$("#mail").value.trim();if(!m){$("#msg").textContent="Escribe tu correo.";return}send({"Email":m}).catch(()=>$("#msg").textContent="Sin conexión.")};
 if(window.matchMedia("(min-width:1100px)").matches){const r=rows();if(r.length)S.sel=r[0].url}
-const MIN=17;let RUNS=[],POLL=null,PREV="";
+let RUNS=[],POLL=null,PREV="";
 function repo(){const h=location.hostname,p=location.pathname.split("/")[1];return h.slice(-10)===".github.io"&&p?h.split(".")[0]+"/"+p:"MEET1099/lab-job-monitor"}
 function fmtAgo(ms){const m=Math.floor(ms/6e4);if(m<1)return "hace un momento";if(m<60)return "hace "+m+" min";const h=Math.floor(m/60);return h<24?"hace "+h+" h":"hace "+Math.floor(h/24)+" d"}
 function kind(r){if(r.status!=="completed")return r.status==="queued"?"queue":"run";return r.conclusion==="success"?"ok":(r.conclusion==="cancelled"||r.conclusion==="skipped")?"cancel":"bad"}
 const KT={run:"En curso",queue:"En cola",ok:"Correcta",bad:"Falló",cancel:"Cancelada"};
 function startOf(r){return Date.parse(r.run_started_at||r.created_at)}
 function nextRun(){const n=new Date();let t=Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate(),12,17);if(t<=Date.now())t+=864e5;return new Date(t).toLocaleString("es",{weekday:"long",hour:"2-digit",minute:"2-digit"})}
+function usual(){const d=RUNS.filter(r=>kind(r)==="ok").map(r=>(Date.parse(r.updated_at)-startOf(r))/6e4).sort((a,b)=>a-b);return d.length?Math.round(d[Math.floor(d.length/2)]):45}
 function paintStatus(){
  const b=$("#st"),r=RUNS[0];
  if(!r){b.className="st";$("#stt").textContent="Estado no disponible";$("#runbar").hidden=true;return}
  const k=kind(r),el=Date.now()-startOf(r),mins=Math.max(1,Math.round(el/6e4));
  b.className="st "+(k==="queue"?"run":k);
  $("#stt").textContent=k==="run"?(window.innerWidth<720?"Buscando, ":"Buscando vacantes, ")+mins+" min":k==="queue"?"En cola":k==="ok"?"Al día, "+fmtAgo(Date.now()-Date.parse(r.updated_at)):k==="bad"?(window.innerWidth<720?"Falló la revisión":"Falló la última revisión"):"Revisión cancelada";
- const live=(k==="run"||k==="queue");$("#runbar").hidden=!live;
- if(live){$("#runfill").style.width=Math.min(95,Math.max(4,el/(MIN*6e4)*100))+"%";$("#runtxt").textContent=el>MIN*6e4?"Terminando la revisión de los portales":"Revisando los portales, faltan unos "+Math.max(1,MIN-mins)+" min (estimado)"}
+ const MIN=usual();$("#runbar").hidden=!live();
+ if(live()){$("#runfill").style.width=Math.min(95,Math.max(4,el/(MIN*6e4)*100))+"%";$("#runtxt").textContent=el>MIN*6e4?"Terminando la revisión de los portales":"Revisando los portales, faltan unos "+Math.max(1,MIN-mins)+" min (estimado)"}
 }
+function live(){const k=RUNS[0]?kind(RUNS[0]):"";return k==="run"||k==="queue"}
 function paintPop(){
  const h=RUNS.map(function(r){const k=kind(r);const d=(k==="run"||k==="queue")?"":Math.round((Date.parse(r.updated_at)-startOf(r))/6e4)+" min";return '<a class="ru '+k+'" href="'+esc(r.html_url)+'" target="_blank" rel="noopener"><i></i><span>'+KT[k]+'</span><em>'+esc(new Date(r.created_at).toLocaleString("es",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}))+'</em><b>'+d+'</b></a>'}).join("");
- $("#pop").innerHTML='<h2>Revisiones recientes</h2>'+(h||'<p class="nx">Sin datos todavía.</p>')+'<p class="nx">Próxima revisión automática: '+esc(nextRun())+'</p>';
+ $("#pop").innerHTML='<h2>Revisiones recientes</h2>'+(h||'<p class="nx">GitHub no respondió. Se vuelve a intentar en unos minutos.</p>')+
+  (live()?'<span class="go2 off">Revisión en curso</span>':'<a class="go2" href="https://github.com/'+repo()+'/actions/workflows/watch.yml" target="_blank" rel="noopener">Iniciar revisión en GitHub</a><p class="nx">Ahí pulsa "Run workflow" y confirma con el botón verde.</p>')+
+  '<p class="nx">Próxima revisión automática: '+esc(nextRun())+'</p>';
 }
 function toast(msg,label,fn){$("#toastt").textContent=msg;$("#toastb").textContent=label;$("#toastb").onclick=fn;$("#toast").hidden=false}
 function sched(ms){clearTimeout(POLL);POLL=setTimeout(poll,ms)}
@@ -346,10 +352,11 @@ async function poll(){
    else if(k==="bad"){const u=RUNS[0].html_url;toast("La revisión falló.","Ver detalle",function(){window.open(u,"_blank")})}
   }
   PREV=k;paintStatus();paintPop();sched((k==="run"||k==="queue")?45000:300000);
- }catch(e){paintStatus();sched(300000)}
+ }catch(e){paintStatus();paintPop();sched(300000)}
 }
 $("#st").onclick=function(){$("#pop").hidden=!$("#pop").hidden};
 document.addEventListener("click",function(e){if(!e.target.closest("#pop,#st"))$("#pop").hidden=true});
+document.addEventListener("visibilitychange",function(){if(!document.hidden)sched(3000)});
 setInterval(paintStatus,30000);
 poll();
 if(window.matchMedia("(min-width:720px)").matches)$("#more").open=true;

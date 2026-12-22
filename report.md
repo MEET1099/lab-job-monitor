@@ -2,7 +2,7 @@
 
 El porcentaje es una estimación por reglas. No es una estadística.
 
-# Remotas (prioridad) (10)
+# Remotas (prioridad) (11)
 
 ## 35% Roche: Laboratory Workflow & Automation Consultant
 - Ubicación: Washington, District of Columbia, United States of America | Remoto: remote
@@ -27,6 +27,12 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Remote-Massachusetts-USA/North-America-Remote-Service-Engineer-III--Dual-Beam--US-Remote_R-01379121
 - Resumen: supports North America and requires travel of up to 20% annually for on-site Field Service activities, meetings, and training. Day-to-day activities include: Provide first-line remote technical support to customers.
 - Puntos: Remoto confirmado; Patrocinio no mencionado; Palabras clave: connectivity, diagnostic, escalation, hardware, remote support, troubleshoot; Viaje 20%; Publicada hace 0 días; Soporte de 2do nivel o global
+
+## 28% BD: Technical Support Specialist 2
+- Ubicación: Texas | Remoto: remote
+- Enlace: https://jobs.bd.com/en/job/texas/technical-support-specialist-2/159/104934039136
+- Resumen: Preserves others’ self-confidence and dignity, and shows regard for their opinions Provides progress updates to the customer. Join us and enjoy a culture where face-to-face collaboration supports your learning, your progress, and your success.
+- Puntos: Remoto confirmado; Pide 2 años de experiencia; Patrocinio no mencionado; Palabras clave: troubleshoot; Turnos, fines de semana o guardias; Soporte de 2do nivel o global
 
 ## 21% Thermo Fisher: Technical Support Specialist, Trace Elemental Analysis - REMOTE
 - Ubicación: Remote, Florida, USA | Remoto: remote
@@ -114,7 +120,7 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Supports internal and external customers by ensuring high-quality and timely execution of requests, contributing to an exceptional customer experience. Primary Responsibilities may include: Perform case triage, assignment, and resolve customer cases in Salesforce.
 - Puntos: No dice remoto en el texto; NO patrocina visa; Abierta hace 80 días; Soporte de 2do nivel o global
 
-# Otras de soporte (31)
+# Otras de soporte (37)
 
 ## 38% Qiagen: Customer Care Representative (Sao Paulo)
 - Ubicación: Sao Paulo | Remoto: hybrid
@@ -212,6 +218,30 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: and the necessary skills and education to perform it successfully. Apr 20, 2026 Applicant FAQs Get clear answers to your top questions and confidently navigate every step of your journey.
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado; Salario EUR 37,100
 
+## 14% Abbott: Screening Solutions Specialist- Spokane, WA
+- Ubicación: United States - Washington - Spokane | Remoto: unknown
+- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Washington---Spokane/Screening-Solutions-Specialist--Spokane--WA_31170480
+- Resumen: -
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado
+
+## 14% Abbott: Screening Solutions Specialist- Lawrence, MA
+- Ubicación: 2 Locations | Remoto: unknown
+- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Massachusetts---Lawrence/Screening-Solutions-Specialist--Lawrence--MA_31170179-1
+- Resumen: -
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado
+
+## 14% Abbott: Screening Solutions Specialist - Missoula, MT
+- Ubicación: 2 Locations | Remoto: unknown
+- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Montana---Missoula/Screening-Solutions-Specialist---Missoula--MT_31169552-1
+- Resumen: -
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado
+
+## 14% Thermo Fisher: Program Support Specialist II
+- Ubicación: Pittsburgh, Pennsylvania, USA | Remoto: unknown
+- Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Pittsburgh-Pennsylvania-USA/Program-Support-Specialist-II_R-01378214
+- Resumen: -
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado
+
 ## 13% Roche: Business Development Consultant - Healthcare industry
 - Ubicación: Bucharest, Bucureşti, Romania | Remoto: unknown
 - Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Bucharest/Business-Development-Consultant---Healthcare-industry_202611-130318
@@ -266,17 +296,23 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: -
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado
 
+## 6% Agilent: Senior Global Compensation Consultant EMEA, M/F/D
+- Ubicación: 2 Locations | Remoto: unknown
+- Enlace: https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/Germany-Waldbronn/Senior-Global-Compensation-Consultant-EMEA--M-F-D_4041291-1
+- Resumen: -
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado
+
+## 6% Thermo Fisher: Validation Specialist - Service Support Specialist III
+- Ubicación: Groton, Connecticut, USA | Remoto: unknown
+- Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Groton-Connecticut-USA/Validation-Specialist---Service-Support-Specialist-III_R-01378538
+- Resumen: -
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado
+
 ## 5% Remote Hunter: Senior Customer Technical Support Specialist - 2nd Shift- REMOTE
 - Ubicación: Estados Unidos | Remoto: unknown
 - Enlace: https://www.linkedin.com/jobs/view/4503954740
 - Resumen: Respond to customer inquiries via phone and other communication channels during the 2nd shift hours. Resolve hardware, software, assay, and training-related issues for Clinical Chemistry instruments.
 - Puntos: No dice remoto en el texto; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: chemistry, diagnostic, hardware; Turnos, fines de semana o guardias
-
-## 4% Roche: Technology Consultant
-- Ubicación: Madrid, Spain | Remoto: unknown
-- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Madrid/Technology-Consultant_202611-130118-1
-- Resumen: ● Automation Leadership & Operations: Technically manage the end-to-end delivery and ongoing operations of all automation processes (RPA, BPA, Bots) across the assigned domain. Oversee and manage the Automation Hub, ensuring a robust pipeline of automation opportunities and operational stability of deployed bots.
-- Puntos: No dice remoto en el texto; Pide 8 años (muy por encima); Patrocinio no mencionado; Palabras clave: Roche, automation; Conoces la plataforma: Roche
 
 ## 2% Illumina: Staff Systems Support Engineer
 - Ubicación: England - Cambridge | Remoto: unknown
@@ -301,3 +337,9 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---California---Sacramento/Clinical-Specialist--MCS---East-Bay--CA_31155945-1
 - Resumen: Our portfolio of life-changing technologies spans the spectrum of healthcare, with leading businesses and products in diagnostics, medical devices, nutritionals and branded generic medicines. Our 122,000 colleagues serve people in more than 160 countries.
 - Puntos: No dice remoto en el texto; Pide 3 años (te falta poco); Patrocinio no mencionado; Salario USD 68,000; Abierta hace 45 días
+
+## 2% Agilent: Tax Expert / In-house Tax Consultant (m/f/d)
+- Ubicación: 2 Locations | Remoto: unknown
+- Enlace: https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/Germany-Waldbronn/Tax-Expert---In-house-Tax-Consultant--m-f-d-_4040696-1
+- Resumen: is German tax: you will primarily manage German tax audits and provide German tax advisory , with a primary focus on Corporate Income Tax and a secondary focus on VAT and supporting tax audits in other European countries . You will provide practical advice on tax matters, support tax audits and projects, manage tax risks, and help translate changes in tax legislation into effec
+- Puntos: No dice remoto en el texto; Exige autorización de trabajo en el país; Pide idioma: german; Palabras clave: automation, diagnostic

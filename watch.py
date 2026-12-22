@@ -48,27 +48,39 @@ def strip(html):
 INCOMPLETE = set()  # sources that failed this run: their postings are not closed, only unread
 
 
+def posted_days(text):
+    """Days since Workday's 'Posted Today', 'Posted Yesterday' or 'Posted 5 Days Ago'. None when it gives no date."""
+    m = re.search(r"\d+", text or "")
+    return 0 if "Today" in (text or "") else 1 if "Yesterday" in (text or "") else int(m.group()) if m else None
+
+
 def fetch_workday(src, queries):
+    """Every query, or with src["days"] only what was posted in that many days: no search text lists newest first."""
     base = f"https://{src['host']}/wday/cxs/{src['tenant']}/{src['site']}"
+    days = src.get("days")
     found, fails = {}, 0
-    for q in queries:
+    for q in queries if days is None else [""]:
         if fails >= 2:
             INCOMPLETE.add(src["name"])
             print(f"[blocked] {src['name']}: demasiados 429, se omite el resto de esta fuente en este equipo", file=sys.stderr)
             break
-        for off in (0, 20):
+        off, last = 0, 40 if days is None else 2000
+        while off < last:
             try:
                 j = http(base + "/jobs", {"appliedFacets": {}, "limit": 20, "offset": off, "searchText": q})
                 fails = 0
             except Exception as e:
                 fails += 1
+                print(f"[warn] {src['name']} '{q or off}': {e}", file=sys.stderr)
+                if days is not None and fails < 5:
+                    continue  # blocks are short: ask for the same page again
                 INCOMPLETE.add(src["name"])
-                print(f"[warn] {src['name']} '{q}': {e}", file=sys.stderr)
                 break
             page = j.get("jobPostings", [])
             for p in page:
                 found[p["externalPath"]] = p
-            if len(page) < 20:
+            off += 20
+            if len(page) < 20 or (days is not None and (posted_days(page[-1].get("postedOn")) or 0) > days):
                 break
     jobs = []
     for path, p in found.items():
@@ -411,6 +423,14 @@ def main():
     all_jobs = []
     runner = os.environ.get("RUNNER", "")
     mine = lambda s: (runner != "actions" or s.get("run_on") != "pc") and (runner != "pc" or s.get("run_on") == "pc")
+    weekly = now.weekday() == 0 and state.get("last_digest", "")[:10] != now.date().isoformat()
+    full = weekly or state.get("rules", analyze.RULES) != analyze.RULES
+    read = state.setdefault("read", {})  # portal -> last run that listed all its new postings
+    if not full:
+        for s in CFG["workday"]:
+            last = read.get(s["name"])
+            s["days"] = min(30, (now - datetime.fromisoformat(last)).days + 1) if last else 7
+    print(f"workday: {'every query' if full else 'only new postings'}", flush=True)
     sources = [(fetch, s) for kind, fetch in (("workday", fetch_workday), ("oracle", fetch_oracle), ("phenom", fetch_phenom), ("html", fetch_html))
                for s in filter(mine, CFG.get(kind, []))]
     for fetch, s in sources:
@@ -428,9 +448,13 @@ def main():
             all_jobs += more
             have.update(j["id"] for j in more)
             print(f"  {s['name']} retry: +{len(more)}{' (still failing)' if s['name'] in INCOMPLETE else ''}", flush=True)
+    for _, s in sources:
+        if s["name"] not in INCOMPLETE:
+            read[s["name"]] = run_id
+    state["rules"] = analyze.RULES
     alerts = mail.fetch_linkedin_mail() if runner != "pc" else []
     print(f"  LinkedIn alerts in Gmail: {len(alerts)}", flush=True)
-    portal = {(j["company"], _norm(j["title"])) for j in all_jobs}
+    portal = {(j["company"], _norm(j["title"])) for j in all_jobs + [r for r in seen.values() if r.get("source") != "LinkedIn"]}
     twins = [m for m in alerts if any((name, _norm(m["title"])) in portal for name in portal_names(m["company"]))]
     for m in twins:
         seen.pop(f"LinkedIn:{m['id']}", None)
@@ -470,7 +494,8 @@ def main():
         if hot and not old and os.environ.get("SKIP_FIRST_RUN_ALERTS") != "1":
             new_hot.append(rec)
     print(f"analyzed {fetched} new postings (cap {cap})")
-    kept = [r for k, r in seen.items() if k.split(":")[0] in INCOMPLETE and r.get("last_seen") != run_id]
+    unread = INCOMPLETE | {s["name"] for _, s in sources if s.get("days") is not None}
+    kept = [r for k, r in seen.items() if k.split(":")[0] in unread and r.get("last_seen") != run_id]
     for r in kept:
         r["last_seen"] = run_id
     print(f"  portals with errors: {sorted(INCOMPLETE) or 'none'}; postings kept as open: {len(kept)}", flush=True)
@@ -488,7 +513,6 @@ def main():
         tag = "REMOTA" if r["tier"] == "A" else "NO remota, 2do nivel o global"
         notify(f"{tag} {r['pct']}% {r['company']}: {r['title']}", line(r), r["url"], high=(r["tier"] == "A" and r["pct"] >= 35), email=(r["tier"] == "A"))
 
-    weekly = now.weekday() == 0 and state.get("last_digest", "")[:10] != now.date().isoformat()
     if weekly or os.environ.get("FORCE_DIGEST") == "1":
         cut = (now - timedelta(days=7)).isoformat()
         rows = [r for r in seen.values() if r["first_seen"] >= cut and r.get("tier") in ("A", "B") and r.get("last_seen") == run_id

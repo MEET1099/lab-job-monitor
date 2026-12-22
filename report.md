@@ -2,7 +2,7 @@
 
 El porcentaje es una estimación por reglas. No es una estadística.
 
-# Remotas (prioridad) (5)
+# Remotas (prioridad) (6)
 
 ## 35% Roche: Laboratory Workflow & Automation Consultant
 - Ubicación: Washington, District of Columbia, United States of America | Remoto: remote
@@ -34,7 +34,13 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Communicate all aspects of system operation, assay performance, troubleshooting, and maintenance to customers. This is a remote position that requires providing after-hours support (on-call) as part of a scheduled rotation.
 - Puntos: Remoto confirmado; Pide 5 años (te faltan 3); Patrocinio no mencionado; Palabras clave: chemistry, diagnostic, network, troubleshoot; Turnos, fines de semana o guardias; Salario USD 66,200 a 90,950
 
-# No remotas pero de 2do nivel o global (9)
+## 11% Abbott: Acute Product Consultant
+- Ubicación: 33 Locations | Remoto: remote
+- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Colorado---Remote/Acute-Product-Consultant_31163062-2
+- Resumen: Contributor to the overall Acute Business including latest competitive selling arguments, product development suggestions and sales support materials. Clinical experience in areas relevant to acute mechanical circulatory support Bachelor’s degree or equivalent combination of education/experience.
+- Puntos: Remoto confirmado; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: diagnostic, molecular; Salario USD 83,300; Abierta hace 81 días
+
+# No remotas pero de 2do nivel o global (8)
 
 ## 27% Hologic: Technical Support Specialist 1
 - Ubicación: San Diego, CA, United States | Remoto: hybrid
@@ -66,12 +72,6 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: to accommodate the existing need for Acquisition Software support while accommodating future needs to meet customer diagnostic software expectations. Providing tier 3 technical support, developing/implementing software features and defect resolutions, and creating technical training content.
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: Python, diagnostic; Viaje 20%; Salario USD 163,008; Soporte de 2do nivel o global
 
-## 14% BD: Technical Support Service Desk Specialist - Level 2
-- Ubicación: - | Remoto: unknown
-- Enlace: https://jobs.bd.com/en/job/vienna/technical-support-service-desk-specialist-level-2/159/103201064032
-- Resumen: -
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Soporte de 2do nivel o global
-
 ## 11% Thermo Fisher: Global Technical Support Engineer (m/f/d)
 - Ubicación: Wuppertal, Germany | Remoto: unknown
 - Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Wuppertal-Germany/Global-Technical-Support-Engineer--m-f-d-_R-01378057
@@ -90,7 +90,7 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Supports internal and external customers by ensuring high-quality and timely execution of requests, contributing to an exceptional customer experience. Primary Responsibilities may include: Perform case triage, assignment, and resolve customer cases in Salesforce.
 - Puntos: No dice remoto en el texto; NO patrocina visa; Abierta hace 80 días; Soporte de 2do nivel o global
 
-# Otras de soporte (28)
+# Otras de soporte (31)
 
 ## 38% Qiagen: Customer Care Representative (Sao Paulo)
 - Ubicación: Sao Paulo | Remoto: hybrid
@@ -212,6 +212,12 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: We’re empowering smarter medical and economic decision-making to help transform the way people manage their health at all stages of life. Every day, more than 10 million tests are run on Abbott’s diagnostics instruments, providing lab results for millions of people.
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: diagnostic; Viaje 50%; Abierta hace 239 días
 
+## 10% Roche: ERP Functional Consultant
+- Ubicación: Warsaw, Masovian, Poland | Remoto: hybrid
+- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Warsaw/ERP-Business-Analyst_202607-118518-1
+- Resumen: Evaluating strategic solution options, including functional design, value analysis, and risk assessment, to ensure the delivery of high-performing ERP solutions. SAP PaPM Expertise: Hands-on functional/implementation experience in SAP Profitability and Performance Management (SAP PaPM) ( Required ).
+- Puntos: Híbrido o presencial (no es 100% remoto); Patrocinio no mencionado; Palabras clave: Roche; Conoces la plataforma: Roche; Abierta hace 104 días
+
 ## 6% Revvity: Customer Support Engineer Sacramento, California
 - Ubicación: Sacramento | Remoto: unknown
 - Enlace: https://jobs.revvity.com/job/sacramento/customer-support-engineer/20539/102245860288
@@ -230,11 +236,23 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: -
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado
 
+## 5% Remote Hunter: Senior Customer Technical Support Specialist - 2nd Shift- REMOTE
+- Ubicación: Estados Unidos | Remoto: unknown
+- Enlace: https://www.linkedin.com/jobs/view/4503954740
+- Resumen: Respond to customer inquiries via phone and other communication channels during the 2nd shift hours. Resolve hardware, software, assay, and training-related issues for Clinical Chemistry instruments.
+- Puntos: No dice remoto en el texto; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: chemistry, diagnostic, hardware; Turnos, fines de semana o guardias
+
 ## 5% Roche: Team Lead Solution Workflow Simulation
 - Ubicación: Sant Cugat del Vallès, Barcelona, Spain | Remoto: unknown
 - Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Sant-Cugat-del-Valls/Team-Lead-Solution-Workflow-Simulation_202608-121377-1
 - Resumen: will be fostering a culture defined by high performance, continuous improvement, and clear accountability. Resource Management: You plan, direct, and monitor team resources and costs, focusing on short-term subchapter goals and tool planning.
 - Puntos: No dice remoto en el texto; Pide 5 años (te faltan 3); Patrocinio no mencionado; Pide español e inglés (los hablas); Palabras clave: Roche, automation, coagulation, mass spec; Conoces la plataforma: Roche; Abierta hace 46 días
+
+## 4% Roche: Technology Consultant
+- Ubicación: Madrid, Spain | Remoto: unknown
+- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Madrid/Technology-Consultant_202611-130118-1
+- Resumen: ● Automation Leadership & Operations: Technically manage the end-to-end delivery and ongoing operations of all automation processes (RPA, BPA, Bots) across the assigned domain. Oversee and manage the Automation Hub, ensuring a robust pipeline of automation opportunities and operational stability of deployed bots.
+- Puntos: No dice remoto en el texto; Pide 8 años (muy por encima); Patrocinio no mencionado; Palabras clave: Roche, automation; Conoces la plataforma: Roche
 
 ## 2% Illumina: Staff Systems Support Engineer
 - Ubicación: England - Cambridge | Remoto: unknown

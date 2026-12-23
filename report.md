@@ -242,6 +242,12 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: -
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado
 
+## 14% Thermo Fisher: Technical Support Specialist, Trace Elemental Analysis (ICP-MS, ICP-OES, AA) - REMOTE
+- Ubicación: Pittsburgh, Pennsylvania, USA | Remoto: unknown
+- Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Pittsburgh-Pennsylvania-USA/Technical-Support-Specialist--Trace-Elemental-Analysis--ICP-MS--ICP-OES--AA----REMOTE_R-01379470-1
+- Resumen: -
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado
+
 ## 13% Roche: Business Development Consultant - Healthcare industry
 - Ubicación: Bucharest, Bucureşti, Romania | Remoto: unknown
 - Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Bucharest/Business-Development-Consultant---Healthcare-industry_202611-130318
@@ -272,11 +278,11 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: We’re empowering smarter medical and economic decision-making to help transform the way people manage their health at all stages of life. Every day, more than 10 million tests are run on Abbott’s diagnostics instruments, providing lab results for millions of people.
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: diagnostic; Viaje 50%; Abierta hace 239 días
 
-## 10% Roche: ERP Functional Consultant
-- Ubicación: Warsaw, Masovian, Poland | Remoto: hybrid
-- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Warsaw/ERP-Business-Analyst_202607-118518-1
-- Resumen: Evaluating strategic solution options, including functional design, value analysis, and risk assessment, to ensure the delivery of high-performing ERP solutions. SAP PaPM Expertise: Hands-on functional/implementation experience in SAP Profitability and Performance Management (SAP PaPM) ( Required ).
-- Puntos: Híbrido o presencial (no es 100% remoto); Patrocinio no mencionado; Palabras clave: Roche; Conoces la plataforma: Roche; Abierta hace 104 días
+## 10% Agilent: Senior Global Compensation Consultant EMEA, M/F/D
+- Ubicación: 2 Locations | Remoto: hybrid
+- Enlace: https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/Germany-Waldbronn/Senior-Global-Compensation-Consultant-EMEA--M-F-D_4041291-1
+- Resumen: As a Senior Global Consultant overseeing the EMEA region, you will serve as a trusted advisor and recognized compensation expert to HR Business Partners (HRBPs) and business leaders, applying Agilent’s compensation strategy to real business decisions. You will combine deep compensation expertise with analytical skills to provide practical, strategic recommendations and advice t
+- Puntos: Híbrido o presencial (no es 100% remoto); Patrocinio no mencionado; Palabras clave: network; Publicada hace 2 días
 
 ## 6% Revvity: Customer Support Engineer Sacramento, California
 - Ubicación: Sacramento | Remoto: unknown
@@ -296,23 +302,17 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: -
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado
 
-## 6% Agilent: Senior Global Compensation Consultant EMEA, M/F/D
-- Ubicación: 2 Locations | Remoto: unknown
-- Enlace: https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/Germany-Waldbronn/Senior-Global-Compensation-Consultant-EMEA--M-F-D_4041291-1
-- Resumen: -
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado
-
 ## 6% Thermo Fisher: Validation Specialist - Service Support Specialist III
 - Ubicación: Groton, Connecticut, USA | Remoto: unknown
 - Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Groton-Connecticut-USA/Validation-Specialist---Service-Support-Specialist-III_R-01378538
 - Resumen: -
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado
 
-## 5% Remote Hunter: Senior Customer Technical Support Specialist - 2nd Shift- REMOTE
-- Ubicación: Estados Unidos | Remoto: unknown
-- Enlace: https://www.linkedin.com/jobs/view/4503954740
-- Resumen: Respond to customer inquiries via phone and other communication channels during the 2nd shift hours. Resolve hardware, software, assay, and training-related issues for Clinical Chemistry instruments.
-- Puntos: No dice remoto en el texto; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: chemistry, diagnostic, hardware; Turnos, fines de semana o guardias
+## 4% Roche: Technology Consultant
+- Ubicación: Madrid, Spain | Remoto: unknown
+- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Madrid/Technology-Consultant_202611-130118-1
+- Resumen: ● Automation Leadership & Operations: Technically manage the end-to-end delivery and ongoing operations of all automation processes (RPA, BPA, Bots) across the assigned domain. Oversee and manage the Automation Hub, ensuring a robust pipeline of automation opportunities and operational stability of deployed bots.
+- Puntos: No dice remoto en el texto; Pide 8 años (muy por encima); Patrocinio no mencionado; Palabras clave: Roche, automation; Conoces la plataforma: Roche
 
 ## 2% Illumina: Staff Systems Support Engineer
 - Ubicación: England - Cambridge | Remoto: unknown

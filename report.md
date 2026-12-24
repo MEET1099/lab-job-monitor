@@ -120,7 +120,7 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Supports internal and external customers by ensuring high-quality and timely execution of requests, contributing to an exceptional customer experience. Primary Responsibilities may include: Perform case triage, assignment, and resolve customer cases in Salesforce.
 - Puntos: No dice remoto en el texto; NO patrocina visa; Abierta hace 80 días; Soporte de 2do nivel o global
 
-# Otras de soporte (37)
+# Otras de soporte (39)
 
 ## 38% Qiagen: Customer Care Representative (Sao Paulo)
 - Ubicación: Sao Paulo | Remoto: hybrid
@@ -151,6 +151,12 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Enlace: https://jobs.bd.com/en/job/san-diego/tech-i-product-support-repair-1st-shift-5-30am-to-2-00pm/159/104001573776
 - Resumen: listed are the only duties or responsibilities to be performed or that the position may not change or be eliminated. Employees are always expected to follow their supervisors’ instructions and to perform the tasks requested by their supervisors.
 - Puntos: No dice remoto en el texto; Pide 1 años de experiencia; Patrocinio no mencionado
+
+## 24% Abbott: Screening Solutions Specialist- Spokane, WA
+- Ubicación: United States - Washington - Spokane | Remoto: unknown
+- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Washington---Spokane/Screening-Solutions-Specialist--Spokane--WA_31170480
+- Resumen: Our portfolio of life-changing technologies spans the spectrum of healthcare, with leading businesses and products in diagnostics, medical devices, nutritionals and branded generic medicines. Our 122,000 colleagues serve people in more than 160 countries.
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: diagnostic; Salario USD 61,300; Publicada hace 2 días
 
 ## 22% Abbott: 31144411 Digital Health Solutions Consultant-CRDx- Rungis H/F
 - Ubicación: France > Rungis : Miami Building | Remoto: unknown
@@ -218,12 +224,6 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: and the necessary skills and education to perform it successfully. Apr 20, 2026 Applicant FAQs Get clear answers to your top questions and confidently navigate every step of your journey.
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado; Salario EUR 37,100
 
-## 14% Abbott: Screening Solutions Specialist- Spokane, WA
-- Ubicación: United States - Washington - Spokane | Remoto: unknown
-- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Washington---Spokane/Screening-Solutions-Specialist--Spokane--WA_31170480
-- Resumen: -
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado
-
 ## 14% Abbott: Screening Solutions Specialist- Lawrence, MA
 - Ubicación: 2 Locations | Remoto: unknown
 - Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Massachusetts---Lawrence/Screening-Solutions-Specialist--Lawrence--MA_31170179-1
@@ -245,6 +245,12 @@ El porcentaje es una estimación por reglas. No es una estadística.
 ## 14% Thermo Fisher: Technical Support Specialist, Trace Elemental Analysis (ICP-MS, ICP-OES, AA) - REMOTE
 - Ubicación: Pittsburgh, Pennsylvania, USA | Remoto: unknown
 - Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Pittsburgh-Pennsylvania-USA/Technical-Support-Specialist--Trace-Elemental-Analysis--ICP-MS--ICP-OES--AA----REMOTE_R-01379470-1
+- Resumen: -
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado
+
+## 14% Thermo Fisher: Specialist, Customer Care Invoicing
+- Ubicación: Sofia, Bulgaria | Remoto: unknown
+- Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Sofia-Bulgaria/Specialist--Customer-Care-Billing_R-01367404
 - Resumen: -
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado
 
@@ -277,6 +283,12 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Kazakhstan---Almaty/Regional-Laboratory-Equipment-Business-Development-and-Support-Specialist_31148706
 - Resumen: We’re empowering smarter medical and economic decision-making to help transform the way people manage their health at all stages of life. Every day, more than 10 million tests are run on Abbott’s diagnostics instruments, providing lab results for millions of people.
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: diagnostic; Viaje 50%; Abierta hace 239 días
+
+## 10% Roche: ERP Functional Consultant
+- Ubicación: Warsaw, Masovian, Poland | Remoto: hybrid
+- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Warsaw/ERP-Business-Analyst_202607-118518-1
+- Resumen: Evaluating strategic solution options, including functional design, value analysis, and risk assessment, to ensure the delivery of high-performing ERP solutions. SAP PaPM Expertise: Hands-on functional/implementation experience in SAP Profitability and Performance Management (SAP PaPM) ( Required ).
+- Puntos: Híbrido o presencial (no es 100% remoto); Patrocinio no mencionado; Palabras clave: Roche; Conoces la plataforma: Roche; Abierta hace 104 días
 
 ## 10% Agilent: Senior Global Compensation Consultant EMEA, M/F/D
 - Ubicación: 2 Locations | Remoto: hybrid

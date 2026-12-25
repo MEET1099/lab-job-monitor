@@ -120,7 +120,7 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Supports internal and external customers by ensuring high-quality and timely execution of requests, contributing to an exceptional customer experience. Primary Responsibilities may include: Perform case triage, assignment, and resolve customer cases in Salesforce.
 - Puntos: No dice remoto en el texto; NO patrocina visa; Abierta hace 80 días; Soporte de 2do nivel o global
 
-# Otras de soporte (39)
+# Otras de soporte (40)
 
 ## 38% Qiagen: Customer Care Representative (Sao Paulo)
 - Ubicación: Sao Paulo | Remoto: hybrid
@@ -133,6 +133,12 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Rotkreuz/Associate-Clinical---Economic-Value-Consultant_202612-132610-2
 - Resumen: The solutions will range from supporting the global adoption and implementation of new clinical pathways to delivering strategic insights that help healthcare providers improve productivity and quality of care. You will be empowered and supported to lead the development of analysis with a wide variety of stakeholders globally who will look to you as an expert in economics.
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: Roche, network; Conoces la plataforma: Roche; Publicada hace 0 días
+
+## 34% Roche: Customer Support Specialist
+- Ubicación: Tashkent, Uzbekistan | Remoto: unknown
+- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Uzbekistan/Customer-Support-Specialist_202612-132521
+- Resumen: We are looking for a skilled, mobile, and customer-focused Customer Support Specialist to join our team based in Tashkent. In this role, you will serve as the technical backbone for Roche Diagnostics equipment across 8 countries in Central Asia, the Caucasus, and Mongolia.
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: Roche, diagnostic, hardware; Conoces la plataforma: Roche; Viaje 70%; Publicada hoy
 
 ## 26% Roche: Field Solutions Specialist - South
 - Ubicación: Tbilisi, Georgia | Remoto: unknown

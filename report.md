@@ -2,7 +2,7 @@
 
 El porcentaje es una estimación por reglas. No es una estadística.
 
-# Remotas (prioridad) (11)
+# Remotas (prioridad) (10)
 
 ## 35% Roche: Laboratory Workflow & Automation Consultant
 - Ubicación: Washington, District of Columbia, United States of America | Remoto: remote
@@ -34,23 +34,17 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Preserves others’ self-confidence and dignity, and shows regard for their opinions Provides progress updates to the customer. Join us and enjoy a culture where face-to-face collaboration supports your learning, your progress, and your success.
 - Puntos: Remoto confirmado; Pide 2 años de experiencia; Patrocinio no mencionado; Palabras clave: troubleshoot; Turnos, fines de semana o guardias; Soporte de 2do nivel o global
 
+## 24% Neogen Corporation: Technical Solutions Specialist – Food Safety (Microbiology & Chemistry)
+- Ubicación: Estados Unidos | Remoto: remote
+- Enlace: https://www.linkedin.com/jobs/view/4497337731
+- Resumen: Provide technical guidance and troubleshoot product and application challenges, from routine questions to complex investigations. Provide practical recommendations that help customers get the most value from our solutions.
+- Puntos: Remoto confirmado; Patrocinio no mencionado; Palabras clave: chemistry, troubleshoot; Viaje 50%
+
 ## 21% Thermo Fisher: Technical Support Specialist, Trace Elemental Analysis - REMOTE
 - Ubicación: Remote, Florida, USA | Remoto: remote
 - Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Remote-Florida-USA/Technical-Support-Specialist--Trace-Elemental-Analysis---REMOTE_R-01375949-1
 - Resumen: DESCRIPTION: Join our Technical Support team at Thermo Fisher Scientific as a Technical Support Specialist III supporting our Trace Elemental Analysis (TEA) portfolio. You'll serve as a trusted technical resource for customers and internal teams, diagnosing complex hardware, software, application, and instrument performance issues through remote support technologies and systema
 - Puntos: Remoto confirmado; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: chemistry, diagnostic, hardware, remote support, troubleshoot; Viaje 30%; Soporte de 2do nivel o global
-
-## 21% Repligen Corporation: Technical Support Engineer II
-- Ubicación: Massachusetts, Estados Unidos | Remoto: remote
-- Enlace: https://www.linkedin.com/jobs/view/4479637576
-- Resumen: Repligen is seeking a motivated and detail-oriented Technical Support Engineer II to join our dedicated Service team. This role is responsible for providing technical support to customers, field service engineers, commercial teams, and internal stakeholders using Repligen bioprocessing products and technologies.
-- Puntos: Remoto confirmado; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: chemistry, escalation, hardware, remote support, troubleshoot
-
-## 21% Repligen Corporation: Technical Support Engineer II
-- Ubicación: Bridgewater, NJ | Remoto: remote
-- Enlace: https://www.linkedin.com/jobs/view/4479649013
-- Resumen: Repligen is seeking a motivated and detail-oriented Technical Support Engineer II to join our dedicated Service team. This role is responsible for providing technical support to customers, field service engineers, commercial teams, and internal stakeholders using Repligen bioprocessing products and technologies.
-- Puntos: Remoto confirmado; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: chemistry, escalation, hardware, remote support, troubleshoot
 
 ## 14% Bio-Rad: Technical Support Engineer – Clinical Diagnostics (Remote)
 - Ubicación: - | Remoto: remote
@@ -120,7 +114,7 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Supports internal and external customers by ensuring high-quality and timely execution of requests, contributing to an exceptional customer experience. Primary Responsibilities may include: Perform case triage, assignment, and resolve customer cases in Salesforce.
 - Puntos: No dice remoto en el texto; NO patrocina visa; Abierta hace 80 días; Soporte de 2do nivel o global
 
-# Otras de soporte (40)
+# Otras de soporte (38)
 
 ## 38% Qiagen: Customer Care Representative (Sao Paulo)
 - Ubicación: Sao Paulo | Remoto: hybrid
@@ -194,12 +188,6 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Apply Lean and Six Sigma methodologies to drive improvements in patient flow, resource utilisation and overall departmental performance. Provide expert guidance on observation patient selection criteria, care pathways and operational best practices.
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: diagnostic
 
-## 18% Roche: ERP Solution Consultant - SAP Quality
-- Ubicación: Madrid, Spain | Remoto: unknown
-- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Madrid/ERP-Solution-Consultant---SAP-Quality_202611-129152-1
-- Resumen: You will solve complex problems, make independent product-level decisions, provide technical oversight, and report at the product or product line level. Stakeholder Management Interacts within and across multiple product squads within a domain, working directly with all stakeholders.
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: Roche, connectivity; Conoces la plataforma: Roche; Abierta hace 36 días
-
 ## 17% Thermo Fisher: Senior Automation Specialist II
 - Ubicación: Richmond, Virginia, USA | Remoto: unknown
 - Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Richmond-Virginia-USA/Senior-Automation-Specialist-II_R-01377508
@@ -259,12 +247,6 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Sofia-Bulgaria/Specialist--Customer-Care-Billing_R-01367404
 - Resumen: -
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado
-
-## 13% Roche: Business Development Consultant - Healthcare industry
-- Ubicación: Bucharest, Bucureşti, Romania | Remoto: unknown
-- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Bucharest/Business-Development-Consultant---Healthcare-industry_202611-130318
-- Resumen: Creates a shared vision with the team and helps them with change management implementation. PhD); business management post graduate degree (e.g.
-- Puntos: No dice remoto en el texto; Pide 4 años (te faltan 2); Patrocinio no mencionado; Palabras clave: Roche, chemistry; Conoces la plataforma: Roche
 
 ## 11% Abbott: Technical Support Scientist
 - Ubicación: United States - California - Pomona | Remoto: unknown

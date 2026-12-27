@@ -134,12 +134,6 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: We are looking for a skilled, mobile, and customer-focused Customer Support Specialist to join our team based in Tashkent. In this role, you will serve as the technical backbone for Roche Diagnostics equipment across 8 countries in Central Asia, the Caucasus, and Mongolia.
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: Roche, diagnostic, hardware; Conoces la plataforma: Roche; Viaje 70%; Publicada hoy
 
-## 26% Roche: Field Solutions Specialist - South
-- Ubicación: Tbilisi, Georgia | Remoto: unknown
-- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Georgia/Field-Solutions-Specialist---South_202609-124730-2
-- Resumen: The Opportunity The Roche Support Network is dedicated to providing exceptional support to customers. As a Field Solutions Specialist (FSS) within the Roche Support Network, you serve as the regional automation applications expert responsible for supporting customers throughout the operational lifecycle of Roche automation solutions.
-- Puntos: No dice remoto en el texto; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: Roche, automation, chemistry, cobas, diagnostic, hardware; Conoces la plataforma: cobas, Roche; Viaje 75%; Salario USD 86,800
-
 ## 26% Thermo Fisher: Lab Support Engineer - Client-dedicated
 - Ubicación: Cork Co., Ireland | Remoto: unknown
 - Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Cork-Co-Ireland/Lab-Support-Engineer---Client-dedicated_R-01373618
@@ -247,6 +241,12 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Sofia-Bulgaria/Specialist--Customer-Care-Billing_R-01367404
 - Resumen: -
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado
+
+## 13% Roche: Business Development Consultant - Healthcare industry
+- Ubicación: Bucharest, Bucureşti, Romania | Remoto: unknown
+- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Bucharest/Business-Development-Consultant---Healthcare-industry_202611-130318
+- Resumen: Creates a shared vision with the team and helps them with change management implementation. PhD); business management post graduate degree (e.g.
+- Puntos: No dice remoto en el texto; Pide 4 años (te faltan 2); Patrocinio no mencionado; Palabras clave: Roche, chemistry; Conoces la plataforma: Roche
 
 ## 11% Abbott: Technical Support Scientist
 - Ubicación: United States - California - Pomona | Remoto: unknown

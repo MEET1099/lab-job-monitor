@@ -2,7 +2,7 @@
 
 El porcentaje es una estimación por reglas. No es una estadística.
 
-# Remotas (prioridad) (10)
+# Remotas (prioridad) (11)
 
 ## 35% Roche: Laboratory Workflow & Automation Consultant
 - Ubicación: Washington, District of Columbia, United States of America | Remoto: remote
@@ -33,6 +33,12 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Enlace: https://jobs.bd.com/en/job/texas/technical-support-specialist-2/159/104934039136
 - Resumen: Preserves others’ self-confidence and dignity, and shows regard for their opinions Provides progress updates to the customer. Join us and enjoy a culture where face-to-face collaboration supports your learning, your progress, and your success.
 - Puntos: Remoto confirmado; Pide 2 años de experiencia; Patrocinio no mencionado; Palabras clave: troubleshoot; Turnos, fines de semana o guardias; Soporte de 2do nivel o global
+
+## 28% BD: Technical Support Specialist 2
+- Ubicación: Texas | Remoto: remote
+- Enlace: https://jobs.bd.com/en/job/texas/technical-support-specialist-2/159/105213102784
+- Resumen: Preserves others’ self-confidence and dignity, and shows regard for their opinions Provides progress updates to the customer. Join us and enjoy a culture where face-to-face collaboration supports your learning, your progress, and your success.
+- Puntos: Remoto confirmado; Pide 2 años de experiencia; Patrocinio no mencionado; Palabras clave: troubleshoot; Soporte de 2do nivel o global
 
 ## 24% Neogen Corporation: Technical Solutions Specialist – Food Safety (Microbiology & Chemistry)
 - Ubicación: Estados Unidos | Remoto: remote
@@ -114,7 +120,7 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Supports internal and external customers by ensuring high-quality and timely execution of requests, contributing to an exceptional customer experience. Primary Responsibilities may include: Perform case triage, assignment, and resolve customer cases in Salesforce.
 - Puntos: No dice remoto en el texto; NO patrocina visa; Abierta hace 80 días; Soporte de 2do nivel o global
 
-# Otras de soporte (38)
+# Otras de soporte (41)
 
 ## 38% Qiagen: Customer Care Representative (Sao Paulo)
 - Ubicación: Sao Paulo | Remoto: hybrid
@@ -122,17 +128,17 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Working closely with the commercial team and colleagues across QIAGEN, you will help the region meet its targets while building strong, lasting relationships with the customers you support. What we offer Bonus/Commission Local benefits Referral Program Volunteer Day Internal Academy ( QIALearn ) Employee Assistance Program Hybrid work (conditional to your role) Our people are t
 - Puntos: Híbrido o presencial (no es 100% remoto); Menciona LATAM o global; Pide español e inglés (los hablas); Publicada hace 0 días
 
-## 37% Roche: Associate Clinical & Economic Value Consultant
-- Ubicación: Rotkreuz, Zug, Switzerland | Remoto: unknown
-- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Rotkreuz/Associate-Clinical---Economic-Value-Consultant_202612-132610-2
-- Resumen: The solutions will range from supporting the global adoption and implementation of new clinical pathways to delivering strategic insights that help healthcare providers improve productivity and quality of care. You will be empowered and supported to lead the development of analysis with a wide variety of stakeholders globally who will look to you as an expert in economics.
-- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: Roche, network; Conoces la plataforma: Roche; Publicada hace 0 días
-
 ## 34% Roche: Customer Support Specialist
 - Ubicación: Tashkent, Uzbekistan | Remoto: unknown
 - Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Uzbekistan/Customer-Support-Specialist_202612-132521
 - Resumen: We are looking for a skilled, mobile, and customer-focused Customer Support Specialist to join our team based in Tashkent. In this role, you will serve as the technical backbone for Roche Diagnostics equipment across 8 countries in Central Asia, the Caucasus, and Mongolia.
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: Roche, diagnostic, hardware; Conoces la plataforma: Roche; Viaje 70%; Publicada hoy
+
+## 26% Roche: Field Solutions Specialist - South
+- Ubicación: Tbilisi, Georgia | Remoto: unknown
+- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Georgia/Field-Solutions-Specialist---South_202609-124730-2
+- Resumen: The Opportunity The Roche Support Network is dedicated to providing exceptional support to customers. As a Field Solutions Specialist (FSS) within the Roche Support Network, you serve as the regional automation applications expert responsible for supporting customers throughout the operational lifecycle of Roche automation solutions.
+- Puntos: No dice remoto en el texto; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: Roche, automation, chemistry, cobas, diagnostic, hardware; Conoces la plataforma: cobas, Roche; Viaje 75%; Salario USD 86,800
 
 ## 26% Thermo Fisher: Lab Support Engineer - Client-dedicated
 - Ubicación: Cork Co., Ireland | Remoto: unknown
@@ -182,11 +188,23 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: Apply Lean and Six Sigma methodologies to drive improvements in patient flow, resource utilisation and overall departmental performance. Provide expert guidance on observation patient selection criteria, care pathways and operational best practices.
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: diagnostic
 
+## 18% Roche: ERP Solution Consultant - SAP Quality
+- Ubicación: Madrid, Spain | Remoto: unknown
+- Enlace: https://roche.wd3.myworkdayjobs.com/roche-ext/job/Madrid/ERP-Solution-Consultant---SAP-Quality_202611-129152-1
+- Resumen: You will solve complex problems, make independent product-level decisions, provide technical oversight, and report at the product or product line level. Stakeholder Management Interacts within and across multiple product squads within a domain, working directly with all stakeholders.
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado; Palabras clave: Roche, connectivity; Conoces la plataforma: Roche; Abierta hace 36 días
+
 ## 17% Thermo Fisher: Senior Automation Specialist II
 - Ubicación: Richmond, Virginia, USA | Remoto: unknown
 - Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Richmond-Virginia-USA/Senior-Automation-Specialist-II_R-01377508
 - Resumen: Independently performs program optimization and validation of complex scripts. Performs self and peer review of the data for accuracy and compliance with reporting requirements prior to submission to QA and issuance to customers.
 - Puntos: No dice remoto en el texto; Exige autorización de trabajo en el país; Palabras clave: Python, automation, chemistry, hardware, molecular, troubleshoot; Salario USD 80,000; Publicada hace 2 días
+
+## 17% Abbott: Technical Services Specialist
+- Ubicación: Saudi Arabia  -  Riyadh | Remoto: unknown
+- Enlace: https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Saudi-Arabia-----Riyadh/Technical-Services-Specialist_31170696
+- Resumen: The Opportunity This position works out of our Riyadh location in Core Diagnostic. Divisional Information Diagnostics We’re empowering smarter medical and economic decision-making to help transform the way people manage their health at all stages of life.
+- Puntos: No dice remoto en el texto; Pide 3 años (te falta poco); Patrocinio no mencionado; Palabras clave: diagnostic; Publicada ayer
 
 ## 15% Thermo Fisher: Sr. Lab Support Specialist - Pipette Coordinator
 - Ubicación: Cambridge, Massachusetts, USA | Remoto: unknown
@@ -236,9 +254,15 @@ El porcentaje es una estimación por reglas. No es una estadística.
 - Resumen: -
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado
 
-## 14% Thermo Fisher: Specialist, Customer Care Invoicing
+## 14% Thermo Fisher: Specialist, Customer Care Billing
 - Ubicación: Sofia, Bulgaria | Remoto: unknown
 - Enlace: https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Sofia-Bulgaria/Specialist--Customer-Care-Billing_R-01367404
+- Resumen: -
+- Puntos: No dice remoto en el texto; Patrocinio no mencionado
+
+## 14% Agilent: SLIMS Technical Consultant
+- Ubicación: 2 Locations | Remoto: unknown
+- Enlace: https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/India-Hyderabad-Unit-201/SLIMS-Technical-Consultant_4039679
 - Resumen: -
 - Puntos: No dice remoto en el texto; Patrocinio no mencionado
 

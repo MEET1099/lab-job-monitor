@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Job watcher. Python stdlib only. No LLM, no paid service.
 
-Run daily. It reads public career-site APIs (Workday, Oracle), scores each
-posting with plain rules, alerts on hot ones, and sends a weekly digest.
+Run weekly. It reads public career-site APIs (Workday, Oracle), scores each
+posting with plain rules, alerts on hot ones, and ends with a digest.
 State lives in seen.json so each job alerts once.
 """
 from html.parser import HTMLParser
@@ -78,7 +78,8 @@ def fetch_workday(src, queries):
                 break
             page = j.get("jobPostings", [])
             for p in page:
-                found[p["externalPath"]] = p
+                if p.get("externalPath"):  # Workday sometimes lists a posting that has no page
+                    found[p["externalPath"]] = p
             off += 20
             if len(page) < 20 or (days is not None and (posted_days(page[-1].get("postedOn")) or 0) > days):
                 break
@@ -442,7 +443,7 @@ def digest_html(rows, dashboard):
     body = (section("Remotas", remote) + section("Presenciales o híbridas, de 2do nivel o global", onsite)
             or '<tr><td style="padding:24px 0;color:#57606a">Sin vacantes nuevas esta semana.</td></tr>')
     return email_page("Resumen semanal de vacantes",
-                      f"{len(remote)} remotas · {len(onsite)} presenciales o híbridas de 2do nivel · nuevas en los últimos 7 días", body, dashboard)
+                      f"{len(remote)} remotas · {len(onsite)} presenciales o híbridas de 2do nivel · nuevas desde el último resumen", body, dashboard)
 
 
 def write_report(seen, run_id):
@@ -455,7 +456,17 @@ def write_report(seen, run_id):
         for r in grp:
             out += [f"## {r['pct']}% {r['company']}: {r['title']}", f"- Ubicación: {r['loc'] or '-'} | Remoto: {r['remote_state']}",
                     f"- Enlace: {r['url']}", f"- Resumen: {r['summary'] or '-'}", "- Puntos: " + "; ".join(r["points"]), ""]
-    open(os.path.join(HERE, "report.md"), "w").write("\n".join(out))
+    open(os.path.join(HERE, "report.md"), "w", encoding="utf-8").write("\n".join(out))
+
+
+def read_portal(fetch, src):
+    """One portal's postings. A portal that answers something unexpected is marked unread and the run goes on."""
+    try:
+        return fetch(src, CFG["queries"])
+    except Exception as e:
+        INCOMPLETE.add(src["name"])
+        print(f"[warn] {src['name']}: {type(e).__name__}: {e}", file=sys.stderr)
+        return []
 
 
 def main():
@@ -471,19 +482,27 @@ def main():
     all_jobs = []
     runner = os.environ.get("RUNNER", "")
     mine = lambda s: (runner != "actions" or s.get("run_on") != "pc") and (runner != "pc" or s.get("run_on") == "pc")
-    weekly = now.weekday() == 0 and state.get("last_digest", "")[:10] != now.date().isoformat()
+    last_digest = state.get("last_digest") or (now - timedelta(days=7)).isoformat()
+    gap = (now - datetime.fromisoformat(last_digest)).days
+    # A run started by hand is a weekly one too when the last digest is overdue, for example after a failed run.
+    weekly = os.environ.get("GITHUB_EVENT_NAME") == "schedule" or gap >= 7
     full = weekly or state.get("rules", analyze.RULES) != analyze.RULES
     read = state.setdefault("read", {})  # portal -> last run that listed all its new postings
-    if not full:
+
+    def only_new(s):
         # Danaher lists several blocks, each newest first, so stopping early would skip the later ones.
-        for s in (s for s in CFG["workday"] if s.get("by_date", True)):
+        if s in CFG["workday"] and s.get("by_date", True):
             last = read.get(s["name"])
-            s["days"] = min(30, (now - datetime.fromisoformat(last)).days + 1) if last else 7
+            s["days"] = min(30, (now - datetime.fromisoformat(last)).days + 1) if last else 8
+
+    if not full:
+        for s in CFG["workday"]:
+            only_new(s)
     print(f"workday: {'every query' if full else 'only new postings'}", flush=True)
     sources = [(fetch, s) for kind, fetch in (("workday", fetch_workday), ("oracle", fetch_oracle), ("phenom", fetch_phenom), ("html", fetch_html))
                for s in filter(mine, CFG.get(kind, []))]
     for fetch, s in sources:
-        all_jobs += fetch(s, CFG["queries"])
+        all_jobs += read_portal(fetch, s)
         print(f"  {s['name']}: total so far {len(all_jobs)}", flush=True)
     retry = [(fetch, s) for fetch, s in sources if s["name"] in INCOMPLETE]
     if retry:
@@ -493,7 +512,8 @@ def main():
         have = {j["id"] for j in all_jobs}
         for fetch, s in retry:
             INCOMPLETE.discard(s["name"])
-            more = [j for j in fetch(s, CFG["queries"]) if j["id"] not in have]
+            only_new(s)  # far fewer requests than every query, so a portal that blocks us is likelier to finish
+            more = [j for j in read_portal(fetch, s) if j["id"] not in have]
             all_jobs += more
             have.update(j["id"] for j in more)
             print(f"  {s['name']} retry: +{len(more)}{' (still failing)' if s['name'] in INCOMPLETE else ''}", flush=True)
@@ -501,7 +521,7 @@ def main():
         if s["name"] not in INCOMPLETE:
             read[s["name"]] = run_id
     state["rules"] = analyze.RULES
-    alerts = mail.fetch_linkedin_mail() if runner != "pc" else []
+    alerts = mail.fetch_linkedin_mail(days=min(30, max(8, gap + 2))) if runner != "pc" else []
     print(f"  LinkedIn alerts in Gmail: {len(alerts)}", flush=True)
     portal = {(j["company"], _norm(j["title"])) for j in all_jobs + [r for r in seen.values() if r.get("source") != "LinkedIn"]}
     twins = [m for m in alerts if any((name, _norm(m["title"])) in portal for name in portal_names(m["company"]))]
@@ -565,8 +585,8 @@ def main():
         notify(f"{tag} {r['pct']}% {r['company']}: {r['title']}", line(r), r["url"], high=(r["tier"] == "A" and r["pct"] >= 35), email=(r["tier"] == "A"), html=alert_html(r, dashboard))
 
     if weekly or os.environ.get("FORCE_DIGEST") == "1":
-        cut = (now - timedelta(days=7)).isoformat()
-        rows = [r for r in seen.values() if r["first_seen"] >= cut and r.get("tier") in ("A", "B") and r.get("last_seen") == run_id
+        cut = last_digest if weekly else (now - timedelta(days=7)).isoformat()
+        rows = [r for r in seen.values() if r["first_seen"] > cut and r.get("tier") in ("A", "B") and r.get("last_seen") == run_id
                 and not analyze.hidden(r) and r.get("domain") != "lab_rel"]
         rows.sort(key=lambda r: (r["tier"], -r["pct"]))
         rows = rows[:10]

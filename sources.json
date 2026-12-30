@@ -203,6 +203,6 @@
     "R1319141",
     "R1318513"
   ],
-  "max_detail_per_run": 80,
+  "max_detail_per_run": 300,
   "alert_min_pct_b": 15
 }

@@ -48,7 +48,7 @@ def _open():
     return box
 
 
-def fetch_linkedin_mail(days=3):
+def fetch_linkedin_mail(days):
     since = (datetime.now(timezone.utc) - timedelta(days=days)).strftime("%d-%b-%Y")
     found = {}
     try:

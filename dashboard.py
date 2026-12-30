@@ -321,7 +321,7 @@ function fmtAgo(ms){const m=Math.floor(ms/6e4);if(m<1)return "hace un momento";i
 function kind(r){if(r.status!=="completed")return r.status==="queued"?"queue":"run";return r.conclusion==="success"?"ok":(r.conclusion==="cancelled"||r.conclusion==="skipped")?"cancel":"bad"}
 const KT={run:"En curso",queue:"En cola",ok:"Correcta",bad:"Falló",cancel:"Cancelada"};
 function startOf(r){return Date.parse(r.run_started_at||r.created_at)}
-function nextRun(){const n=new Date();let t=Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate(),12,17);if(t<=Date.now())t+=864e5;return new Date(t).toLocaleString("es",{weekday:"long",hour:"2-digit",minute:"2-digit"})}
+function nextRun(){const n=new Date();let t=Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate()+(8-n.getUTCDay())%7,12,17);if(t<=Date.now())t+=6048e5;return new Date(t).toLocaleString("es",{weekday:"long",day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"})}
 function usual(){const d=RUNS.filter(r=>kind(r)==="ok").map(r=>(Date.parse(r.updated_at)-startOf(r))/6e4).sort((a,b)=>a-b);return d.length?Math.round(d[Math.floor(d.length/2)]):45}
 function paintStatus(){
  const b=$("#st"),r=RUNS[0];

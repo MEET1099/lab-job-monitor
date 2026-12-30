@@ -3,10 +3,10 @@
 Monitor gratis de vacantes remotas de soporte de laboratorio. 
 
 **Qué hace**
-- Cada día lee las APIs públicas de empleo de Roche, Danaher, Abbott, Agilent, Thermo Fisher, Illumina, Qiagen (Workday) y Hologic (Oracle).
+- Cada lunes lee las APIs públicas de empleo de Roche, Danaher, Abbott, Agilent, Thermo Fisher, Illumina, Qiagen (Workday) y Hologic (Oracle).
 - Filtra por título (soporte, asistencia técnica, GCS, nivel 2) y descarta ventas, gerencia, campo y aplicaciones.
 - Si la vacante es remota, o es de Global Customer Support, te manda un aviso al celular.
-- Cada lunes te manda un resumen de lo nuevo de la semana.
+- Al terminar te manda un resumen de lo nuevo desde el resumen anterior.
 - Guarda lo ya visto en `seen.json`, así que cada vacante avisa una sola vez.
 
 **Instalación (10 minutos, todo gratis)**
@@ -14,9 +14,9 @@ Monitor gratis de vacantes remotas de soporte de laboratorio.
 2. Crea un repositorio **privado** en GitHub y sube estos archivos tal cual (incluida la carpeta `.github`).
 3. En el repositorio, ve a Settings > Secrets and variables > Actions > New repository secret. Nombre `NTFY_TOPIC`, valor tu tema de ntfy.
 4. Ve a la pestaña Actions, abre "job-watch" y pulsa **Run workflow**. La primera corrida solo guarda lo existente y no avisa. Para probar el resumen, ejecútalo con `force_digest` en `1`.
-5. Desde ahí corre solo cada día a las 7:17 a. m. hora de Panamá.
+5. Desde ahí corre solo cada lunes después de las 12:17 UTC. GitHub puede atrasarlo varias horas.
 
-**Costo.** Una corrida dura unos 5 minutos, o sea unos 150 minutos al mes. El plan gratis de GitHub da 2,000 en repositorios privados.
+**Costo.** Es gratis en un repositorio público. Una corrida dura cerca de una hora, o sea unas 4 o 5 horas al mes. El plan gratis de GitHub da 2,000 minutos al mes en repositorios privados.
 
 **Ajustes.** Todo está en `sources.json`. Agrega una empresa copiando una línea de Workday (host, tenant y site salen de la dirección de su portal). Cambia las palabras de `queries`, `support_title`, `bad_title` y `lab_hint` para afinar.
 
@@ -44,7 +44,7 @@ Para cada una saca:
 Dónde verlo:
 - La notificación de cada alerta trae el porcentaje, el resumen y los puntos.
 - El resumen semanal trae las 8 mejores por porcentaje.
-- El archivo `report.md` del repo lista todas las vacantes vigentes ordenadas. Se actualiza cada día.
+- El archivo `report.md` del repo lista todas las vacantes vigentes ordenadas. Se actualiza en cada corrida.
 
 Ajustes en `sources.json`:
 - `profile`: tus años de experiencia, idiomas y palabras clave. Cambia `years` cuando acumules más.
@@ -57,11 +57,11 @@ Más posibilidades:
 - Penaliza idiomas que no hablas, falta de patrocinio y años por encima de los tuyos.
 - Premia vacantes publicadas hace pocos días, porque las recientes tienen más chance de respuesta.
 - Solo muestra en `report.md` vacantes que siguen apareciendo en la última corrida, así se ocultan las cerradas.
-- Si pasa el tope de 80 análisis por corrida, el resto se analiza al día siguiente.
+- Si pasa el tope de 300 análisis por corrida, el resto se analiza en la corrida siguiente.
 
 ## Perfil tomado de tu CV (dic 2026)
 - `profile.platforms` lista tus plataformas (cobas, Roche, VENTANA BenchMark, Sysmex XN y SP-50). Una vacante que las nombra sube hasta 10 puntos.
-- `profile.years` está en 2 (unos 1.7 años en BMA Group Global más pasantías).
+- `profile.years` está en 2.
 - `open_to_travel` está activo, porque tu carta dice que viajas si el rol lo pide. El viaje alto ya no resta puntos.
 
 ## Prioridad: remotas primero (dic 2026)
@@ -75,7 +75,7 @@ El resumen semanal pone primero las remotas. El `report.md` tiene tres secciones
 ## ntfy, correo, LinkedIn y página web (dic 2026)
 - **Celular (iPhone):** instala la app ntfy, pulsa +, escribe tu tema y suscríbete. Las alertas remotas llegan con prioridad alta.
 - **Correo:** el secreto `NOTIFY_EMAIL` hace que las alertas remotas y el resumen semanal también lleguen a tu correo, usando el envío de ntfy.
-- **Alertas de LinkedIn:** con los secretos `GMAIL_USER` y `GMAIL_APP_PASSWORD` el programa lee tus correos de `jobs-noreply@linkedin.com` de los últimos 3 días. Pasan por el mismo análisis. Solo las remotas alertan al instante. Las demás van al resumen semanal y a la página.
+- **Alertas de LinkedIn:** con los secretos `GMAIL_USER` y `GMAIL_APP_PASSWORD` el programa lee tus correos de `jobs-noreply@linkedin.com` desde el último resumen (mínimo 8 días). Pasan por el mismo análisis. Solo las remotas alertan al instante. Las demás van al resumen semanal y a la página.
 - **Página web:** `docs/index.html` se regenera cada corrida. Filtra por remotas, 2do nivel o global, porcentaje y fuente. Trae un panel para probar celular y correo.
 - **Prueba completa:** Actions, Run workflow, `test_notify` en 1. Envía una notificación al celular y otra al correo.
 
